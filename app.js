@@ -472,7 +472,7 @@ function renderHeritage() {
             : (isEn ? "History & Full Details →" : "বিস্তারিত ইতিহাস ও তথ্য →");
 
         const sweetPill = isSweet ? `
-            <div class="mb-2 inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[10px] font-bold bg-amber-100 text-amber-900 border border-amber-300 dark:bg-amber-950 dark:text-amber-200 dark:border-amber-800">
+            <div class="mb-2 inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-amber-100 text-amber-900 border border-amber-300 dark:bg-amber-950 dark:text-amber-200 dark:border-amber-800">
                 <i data-lucide="store" class="w-3 h-3 text-amber-600"></i>
                 <span>${item.id === "porabari-chomchom" ? (isEn ? "7 Famous Shops & Live GPS" : "৭টি বিখ্যাত দোকান ও গুগল ম্যাপ") : (isEn ? "Mirzapur Modak Heritage & Map" : "মির্জাপুর মোদক মিষ্টি ও ম্যাপ")}</span>
             </div>
@@ -494,7 +494,7 @@ function renderHeritage() {
                 <div class="pt-3 border-t border-slate-200 dark:border-slate-700">
                     <span class="text-[11px] font-semibold text-slate-500 dark:text-slate-400 block mb-1">${labelPlaces}</span>
                     <div class="flex flex-wrap gap-1 mb-3">
-                        ${places.map(p => `<span class="text-[10px] bg-white dark:bg-slate-900 text-slate-700 dark:text-slate-300 px-2 py-0.5 rounded-md border border-slate-200 dark:border-slate-700 font-medium">${p}</span>`).join('')}
+                        ${places.map(p => `<span class="text-[11px] bg-white dark:bg-slate-900 text-slate-700 dark:text-slate-300 px-2 py-0.5 rounded-md border border-slate-200 dark:border-slate-700 font-medium">${p}</span>`).join('')}
                     </div>
                     <button onclick="event.stopPropagation(); openHeritageModal('${item.id}')" class="w-full py-2.5 ${isSweet ? 'bg-gradient-to-r from-amber-500 to-orange-500 hover:from-amber-600 hover:to-orange-600 text-white shadow-md' : 'bg-white dark:bg-slate-900 hover:bg-emerald-50 dark:hover:bg-slate-800 text-emerald-700 dark:text-emerald-400 border border-slate-200 dark:border-slate-700 hover:border-emerald-500'} font-bold text-xs rounded-xl transition flex items-center justify-center gap-1.5 min-h-[40px]">
                         <span>${btnText}</span>
@@ -529,7 +529,7 @@ function renderSweets() {
                     <img src="${shop.image}" alt="${name}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy">
                     <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/30 to-transparent"></div>
                     <div class="absolute bottom-3 left-4 right-4">
-                        <span class="text-[10px] font-bold uppercase tracking-wider bg-amber-500 text-white px-2.5 py-0.5 rounded-full backdrop-blur shadow-sm">
+                        <span class="text-[11px] font-bold uppercase tracking-wider bg-amber-500 text-white px-2.5 py-0.5 rounded-full backdrop-blur shadow-sm">
                             ${shopType}
                         </span>
                         <h3 class="font-bold text-lg text-white mt-1 leading-snug">${name}</h3>
@@ -548,10 +548,10 @@ function renderSweets() {
                         </p>
 
                         <div class="mb-3">
-                            <span class="text-[10px] font-bold text-slate-400 uppercase tracking-wider block mb-1">${labelItems}</span>
+                            <span class="text-[11px] font-bold text-slate-400 uppercase tracking-wider block mb-1">${labelItems}</span>
                             <div class="flex flex-wrap gap-1">
                                 ${items.map(item => `
-                                    <span class="text-[10px] bg-amber-50 dark:bg-amber-950/60 text-amber-900 dark:text-amber-200 font-medium px-2 py-0.5 rounded border border-amber-200 dark:border-amber-900/60">
+                                    <span class="text-[11px] bg-amber-50 dark:bg-amber-950/60 text-amber-900 dark:text-amber-200 font-medium px-2 py-0.5 rounded border border-amber-200 dark:border-amber-900/60">
                                         ${item}
                                     </span>
                                 `).join('')}
@@ -671,10 +671,10 @@ function renderTouristSpots(category = 'all') {
                     
                     <!-- Serial Badge & Category Tag -->
                     <div class="absolute top-2.5 left-2.5 right-2.5 flex items-center justify-between">
-                        <span class="px-2 py-0.5 rounded-md text-[10px] font-black bg-slate-900/80 text-emerald-400 border border-emerald-500/40 backdrop-blur-md shadow-xs">
+                        <span class="px-2 py-0.5 rounded-md text-[11px] font-black bg-slate-900/80 text-emerald-400 border border-emerald-500/40 backdrop-blur-md shadow-xs">
                             ${serialBadge}
                         </span>
-                        <span class="hidden sm:inline text-[9px] font-bold uppercase tracking-wider bg-emerald-600/95 text-white px-2 py-0.5 rounded shadow-xs backdrop-blur-sm">
+                        <span class="hidden sm:inline text-[11px] font-bold uppercase tracking-wider bg-emerald-600/95 text-white px-2 py-0.5 rounded shadow-xs backdrop-blur-sm">
                             ${cat}
                         </span>
                     </div>
@@ -1194,7 +1194,7 @@ function renderSearchResults(results, dropdown) {
     dropdown.innerHTML = results.slice(0, 8).map((item, index) => `
         <div onclick="handleSearchSelect(${index})" class="p-3.5 hover:bg-slate-50 dark:hover:bg-slate-800/80 cursor-pointer transition flex items-center justify-between group">
             <div>
-                <span class="text-[10px] font-bold uppercase tracking-wider text-emerald-600 dark:text-emerald-400 bg-emerald-50 dark:bg-emerald-950/60 px-2 py-0.5 rounded mr-1">
+                <span class="text-[11px] font-bold uppercase tracking-wider text-emerald-600 dark:text-emerald-400 bg-emerald-50 dark:bg-emerald-950/60 px-2 py-0.5 rounded mr-1">
                     ${item.type}
                 </span>
                 <span class="font-semibold text-sm text-slate-900 dark:text-white group-hover:text-emerald-600 transition">${item.title}</span>
@@ -1340,11 +1340,11 @@ function openUpazilasOverviewModal() {
                     <div>
                         <div class="flex items-start justify-between gap-2 mb-1.5">
                             <div>
-                                <span class="text-[10px] font-bold text-emerald-600 dark:text-emerald-400 font-mono">#${i + 1}</span>
+                                <span class="text-[11px] font-bold text-emerald-600 dark:text-emerald-400 font-mono">#${i + 1}</span>
                                 <h3 class="font-bold text-base text-slate-900 dark:text-white leading-tight">${isEn ? u.enName : u.name}</h3>
                                 <span class="text-[11px] text-slate-400">${isEn ? u.name : u.enName}</span>
                             </div>
-                            <span class="text-[10px] font-semibold bg-white dark:bg-slate-900 text-slate-700 dark:text-slate-300 px-2 py-0.5 rounded-full border border-slate-200 dark:border-slate-700 shrink-0">
+                            <span class="text-[11px] font-semibold bg-white dark:bg-slate-900 text-slate-700 dark:text-slate-300 px-2 py-0.5 rounded-full border border-slate-200 dark:border-slate-700 shrink-0">
                                 ${isEn ? (u.enArea || u.area) : u.area}
                             </span>
                         </div>
@@ -1353,7 +1353,7 @@ function openUpazilasOverviewModal() {
                         </p>
                     </div>
                     <div class="pt-2 border-t border-slate-200/60 dark:border-slate-700/60 flex items-center justify-between">
-                        <span class="text-[10px] text-slate-400">${isEn ? (u.enUnions || u.unions) : u.unions}</span>
+                        <span class="text-[11px] text-slate-400">${isEn ? (u.enUnions || u.unions) : u.unions}</span>
                         <button onclick="openUpazilaModal('${u.id}')" class="px-3 py-1 rounded-lg bg-emerald-600 hover:bg-emerald-700 text-white font-medium text-xs flex items-center gap-1 transition shadow-sm">
                             <span>${isEn ? "View Profile" : "বিস্তারিত দেখুন"}</span>
                             <i data-lucide="arrow-right" class="w-3 h-3"></i>
@@ -1419,19 +1419,19 @@ function openDemographicsModal() {
                 <div class="p-2.5 rounded-xl bg-blue-50/80 dark:bg-blue-950/40 border border-blue-200/70 dark:border-blue-900/60">
                     <span class="text-[11px] text-blue-700 dark:text-blue-300 font-semibold block">${isEn ? (d.male.enName || "👨 Boys / Men") : "👨 ছেলে / পুরুষ"}</span>
                     <span class="text-base font-extrabold text-blue-900 dark:text-blue-200 block mt-0.5">${d.male.percentage}</span>
-                    <span class="text-[10px] text-slate-500 dark:text-slate-400 font-mono">${isEn ? (d.male.enCount || "1,953,800") : d.male.count}</span>
+                    <span class="text-[11px] text-slate-500 dark:text-slate-400 font-mono">${isEn ? (d.male.enCount || "1,953,800") : d.male.count}</span>
                 </div>
 
                 <div class="p-2.5 rounded-xl bg-pink-50/80 dark:bg-pink-950/40 border border-pink-200/70 dark:border-pink-900/60">
                     <span class="text-[11px] text-pink-700 dark:text-pink-300 font-semibold block">${isEn ? (d.female.enName || "👩 Girls / Women") : "👩 মেয়ে / নারী"}</span>
                     <span class="text-base font-extrabold text-pink-900 dark:text-pink-200 block mt-0.5">${d.female.percentage}</span>
-                    <span class="text-[10px] text-slate-500 dark:text-slate-400 font-mono">${isEn ? (d.female.enCount || "2,083,016") : d.female.count}</span>
+                    <span class="text-[11px] text-slate-500 dark:text-slate-400 font-mono">${isEn ? (d.female.enCount || "2,083,016") : d.female.count}</span>
                 </div>
 
                 <div class="p-2.5 rounded-xl bg-purple-50/80 dark:bg-purple-950/40 border border-purple-200/70 dark:border-purple-900/60">
                     <span class="text-[11px] text-purple-700 dark:text-purple-300 font-semibold block">${isEn ? (d.transgender.enName || "⚧️ Third Gender") : "⚧️ তৃতীয় লিঙ্গ"}</span>
                     <span class="text-base font-extrabold text-purple-900 dark:text-purple-200 block mt-0.5">${d.transgender.percentage}</span>
-                    <span class="text-[10px] text-slate-500 dark:text-slate-400 font-mono">${isEn ? (d.transgender.enCount || "200") : d.transgender.count}</span>
+                    <span class="text-[11px] text-slate-500 dark:text-slate-400 font-mono">${isEn ? (d.transgender.enCount || "200") : d.transgender.count}</span>
                 </div>
             </div>
         </div>
@@ -1494,7 +1494,7 @@ function openDemographicsModal() {
                             </div>
                             <span class="text-base font-extrabold ${r.textCol} block">${r.percentage}</span>
                         </div>
-                        <span class="text-[10px] text-slate-400 font-mono mt-1 block">${isEn ? (r.enCount || r.count) : r.count}</span>
+                        <span class="text-[11px] text-slate-400 font-mono mt-1 block">${isEn ? (r.enCount || r.count) : r.count}</span>
                     </div>
                 `).join('')}
             </div>
@@ -1503,14 +1503,14 @@ function openDemographicsModal() {
         <!-- Other Metrics -->
         <div class="grid grid-cols-2 gap-2.5 mb-6 text-xs">
             <div class="p-3 bg-slate-50 dark:bg-slate-800/60 rounded-xl border border-slate-200/80 dark:border-slate-800">
-                <span class="text-slate-400 block text-[10px]">${isEn ? "Rural vs Urban Ratio:" : "পল্লি বনাম শহর অনুপাত:"}</span>
+                <span class="text-slate-400 block text-[11px]">${isEn ? "Rural vs Urban Ratio:" : "পল্লি বনাম শহর অনুপাত:"}</span>
                 <span class="font-bold text-slate-800 dark:text-white mt-0.5 block">${isEn ? "76.50% Rural" : d.areaType.rural}</span>
-                <span class="text-[10px] text-slate-500">${isEn ? "23.50% Urban" : d.areaType.urban}</span>
+                <span class="text-[11px] text-slate-500">${isEn ? "23.50% Urban" : d.areaType.urban}</span>
             </div>
             <div class="p-3 bg-slate-50 dark:bg-slate-800/60 rounded-xl border border-slate-200/80 dark:border-slate-800">
-                <span class="text-slate-400 block text-[10px]">${isEn ? "Annual Growth Rate:" : "বার্ষিক জনসংখ্যা বৃদ্ধির হার:"}</span>
+                <span class="text-slate-400 block text-[11px]">${isEn ? "Annual Growth Rate:" : "বার্ষিক জনসংখ্যা বৃদ্ধির হার:"}</span>
                 <span class="font-bold text-emerald-600 dark:text-emerald-400 mt-0.5 block">${d.annualGrowthRate}</span>
-                <span class="text-[10px] text-slate-500">${isEn ? "Total Voters: ~60%" : "মোট ভোটার অনুপাত প্রায় ৬০%"}</span>
+                <span class="text-[11px] text-slate-500">${isEn ? "Total Voters: ~60%" : "মোট ভোটার অনুপাত প্রায় ৬০%"}</span>
             </div>
         </div>
 
@@ -1568,19 +1568,19 @@ function openTangailMapModal() {
             </h3>
             <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 text-xs">
                 <div class="p-3 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200/70 dark:border-slate-800">
-                    <span class="text-[10px] font-bold text-amber-600 dark:text-amber-400 block mb-0.5">⬆️ ${isEn ? "North" : "উত্তরে"}</span>
+                    <span class="text-[11px] font-bold text-amber-600 dark:text-amber-400 block mb-0.5">⬆️ ${isEn ? "North" : "উত্তরে"}</span>
                     <strong class="text-slate-900 dark:text-white text-xs">${isEn ? "Jamalpur District" : "জামালপুর জেলা"}</strong>
                 </div>
                 <div class="p-3 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200/70 dark:border-slate-800">
-                    <span class="text-[10px] font-bold text-amber-600 dark:text-amber-400 block mb-0.5">⬇️ ${isEn ? "South" : "দক্ষিণে"}</span>
+                    <span class="text-[11px] font-bold text-amber-600 dark:text-amber-400 block mb-0.5">⬇️ ${isEn ? "South" : "দক্ষিণে"}</span>
                     <strong class="text-slate-900 dark:text-white text-xs">${isEn ? "Dhaka & Manikganj" : "ঢাকা ও মানিকগঞ্জ"}</strong>
                 </div>
                 <div class="p-3 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200/70 dark:border-slate-800">
-                    <span class="text-[10px] font-bold text-amber-600 dark:text-amber-400 block mb-0.5">➡️ ${isEn ? "East" : "পূর্বে"}</span>
+                    <span class="text-[11px] font-bold text-amber-600 dark:text-amber-400 block mb-0.5">➡️ ${isEn ? "East" : "পূর্বে"}</span>
                     <strong class="text-slate-900 dark:text-white text-xs">${isEn ? "Mymensingh & Gazipur" : "ময়মনসিংহ ও গাজীপুর"}</strong>
                 </div>
                 <div class="p-3 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200/70 dark:border-slate-800">
-                    <span class="text-[10px] font-bold text-amber-600 dark:text-amber-400 block mb-0.5">⬅️ ${isEn ? "West" : "পশ্চিমে"}</span>
+                    <span class="text-[11px] font-bold text-amber-600 dark:text-amber-400 block mb-0.5">⬅️ ${isEn ? "West" : "পশ্চিমে"}</span>
                     <strong class="text-slate-900 dark:text-white text-xs">${isEn ? "Jamuna River & Sirajganj" : "যমুনা নদী ও সিরাজগঞ্জ"}</strong>
                 </div>
             </div>
@@ -1657,13 +1657,13 @@ function openGIProductsOverviewModal() {
                         <div>
                             <div class="relative h-32 rounded-xl overflow-hidden mb-3 bg-slate-200 dark:bg-slate-700">
                                 <img src="${item.image}" alt="${title}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy">
-                                <span class="absolute top-2 left-2 px-2 py-0.5 text-[10px] font-bold rounded-md border backdrop-blur-md ${item.badgeColor}">
+                                <span class="absolute top-2 left-2 px-2 py-0.5 text-[11px] font-bold rounded-md border backdrop-blur-md ${item.badgeColor}">
                                     ${tag}
                                 </span>
                             </div>
                             <div class="flex items-start justify-between gap-1 mb-1">
                                 <h3 class="font-bold text-base text-slate-900 dark:text-white">${title}</h3>
-                                <span class="text-[10px] font-bold text-purple-600 dark:text-purple-400 bg-purple-50 dark:bg-purple-950/70 px-2 py-0.5 rounded-full shrink-0">
+                                <span class="text-[11px] font-bold text-purple-600 dark:text-purple-400 bg-purple-50 dark:bg-purple-950/70 px-2 py-0.5 rounded-full shrink-0">
                                     GI #${i === 0 ? "54" : i === 1 ? "42" : i === 2 ? "41" : "64"}
                                 </span>
                             </div>
@@ -1672,7 +1672,7 @@ function openGIProductsOverviewModal() {
                             </p>
                         </div>
                         <div class="pt-2 border-t border-slate-200/60 dark:border-slate-700/60 flex items-center justify-between">
-                            <span class="text-[10px] text-slate-400 line-clamp-1 max-w-[50%]">${place}</span>
+                            <span class="text-[11px] text-slate-400 line-clamp-1 max-w-[50%]">${place}</span>
                             <button onclick="openHeritageModal('${item.id}')" class="px-3 py-1 rounded-lg bg-purple-600 hover:bg-purple-700 text-white font-medium text-xs flex items-center gap-1 transition shadow-sm">
                                 <span>${isEn ? "View Story & Info" : "ইতিহাস ও বিস্তারিত"}</span>
                                 <i data-lucide="arrow-right" class="w-3 h-3"></i>
@@ -1769,7 +1769,7 @@ function openTouristModal(id) {
             <img src="${s.image}" alt="${isEn ? (s.enName || s.name) : s.name}" class="w-full h-full object-cover" decoding="async" loading="lazy" onerror="this.onerror=null; this.src='images/mohera_palace.jpg';">
             <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/30 to-transparent"></div>
             <div class="absolute bottom-3 left-4 right-4 text-white">
-                <span class="text-[10px] font-bold uppercase tracking-wider bg-emerald-600 px-2 py-0.5 rounded shadow-sm">${isEn ? (s.enCategory || s.category) : s.category}</span>
+                <span class="text-[11px] font-bold uppercase tracking-wider bg-emerald-600 px-2 py-0.5 rounded shadow-sm">${isEn ? (s.enCategory || s.category) : s.category}</span>
                 <h2 class="text-xl sm:text-2xl font-bold mt-1 leading-tight">${isEn ? (s.enName || s.name) : s.name}</h2>
                 <p class="text-xs text-slate-200 flex items-center gap-1 mt-0.5"><i data-lucide="map-pin" class="w-3.5 h-3.5 text-emerald-400"></i> ${isEn ? (s.enLocation || s.location) : s.location}</p>
             </div>
@@ -1883,7 +1883,7 @@ function renderGISweetModalBody() {
             <img src="${heroImg}" alt="${heroTitle}" class="w-full h-full object-cover opacity-90">
             <div class="absolute inset-0 bg-gradient-to-t from-black/95 via-black/45 to-black/20"></div>
             <div class="absolute bottom-3 left-4 right-4 text-white">
-                <span class="inline-flex items-center gap-1 text-[10px] font-extrabold uppercase tracking-wider bg-amber-500 text-slate-950 px-2.5 py-0.5 rounded-full shadow-sm">
+                <span class="inline-flex items-center gap-1 text-[11px] font-extrabold uppercase tracking-wider bg-amber-500 text-slate-950 px-2.5 py-0.5 rounded-full shadow-sm">
                     <i data-lucide="award" class="w-3 h-3"></i> ${heroTag}
                 </span>
                 <h2 class="text-xl sm:text-2xl font-black mt-1 leading-tight text-white drop-shadow">${heroTitle}</h2>
@@ -1956,7 +1956,7 @@ function renderShopsTab(shops, activeShop, isEn) {
                             <img src="${s.image}" alt="${sName}" class="w-10 h-10 rounded-lg object-cover shadow-xs shrink-0">
                             <div class="pr-2">
                                 <h4 class="text-xs font-bold text-slate-900 dark:text-white line-clamp-1">${sName}</h4>
-                                <span class="text-[10px] text-slate-500 dark:text-slate-400 line-clamp-1 flex items-center gap-0.5">
+                                <span class="text-[11px] text-slate-500 dark:text-slate-400 line-clamp-1 flex items-center gap-0.5">
                                     <i data-lucide="map-pin" class="w-2.5 h-2.5 text-amber-500 shrink-0"></i> ${sLoc}
                                 </span>
                             </div>
@@ -1972,7 +1972,7 @@ function renderShopsTab(shops, activeShop, isEn) {
             <!-- Shop Header -->
             <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-3 mb-4 border-b border-slate-200 dark:border-slate-700">
                 <div>
-                    <span class="inline-flex items-center gap-1 text-[10px] font-bold uppercase tracking-wider bg-amber-500 text-white px-2 py-0.5 rounded-md mb-1 shadow-xs">
+                    <span class="inline-flex items-center gap-1 text-[11px] font-bold uppercase tracking-wider bg-amber-500 text-white px-2 py-0.5 rounded-md mb-1 shadow-xs">
                         ${isEn ? (activeShop.enShopType || activeShop.shopType) : activeShop.shopType}
                     </span>
                     <h3 class="text-lg sm:text-xl font-black text-slate-900 dark:text-white">
@@ -2039,13 +2039,13 @@ function renderShopsTab(shops, activeShop, isEn) {
                     <!-- Price & Best Places -->
                     <div class="grid grid-cols-2 gap-2 pt-1">
                         <div class="p-2.5 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700">
-                            <span class="text-[10px] text-slate-400 block">${isEn ? "Price Range:" : "মূল্য পরিসর:"}</span>
+                            <span class="text-[11px] text-slate-400 block">${isEn ? "Price Range:" : "মূল্য পরিসর:"}</span>
                             <span class="font-extrabold text-amber-700 dark:text-amber-400 text-xs mt-0.5 block">
                                 ${isEn ? (activeShop.enPriceRange || activeShop.priceRange) : activeShop.priceRange}
                             </span>
                         </div>
                         <div class="p-2.5 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700">
-                            <span class="text-[10px] text-slate-400 block">${isEn ? "Where to Buy:" : "প্রাপ্তিস্থান:"}</span>
+                            <span class="text-[11px] text-slate-400 block">${isEn ? "Where to Buy:" : "প্রাপ্তিস্থান:"}</span>
                             <span class="font-bold text-slate-800 dark:text-slate-200 text-xs mt-0.5 block line-clamp-1">
                                 ${isEn ? (activeShop.enBestPlaces || activeShop.bestPlaces) : activeShop.bestPlaces}
                             </span>
@@ -2061,7 +2061,7 @@ function renderShopsTab(shops, activeShop, isEn) {
                                 <i data-lucide="compass" class="w-3.5 h-3.5 text-amber-500"></i>
                                 ${isEn ? "Live Google Maps Location:" : "গুগল ম্যাপে সরাসরি লোকেশন:"}
                             </span>
-                            <span class="text-[10px] text-emerald-600 dark:text-emerald-400 font-bold bg-emerald-50 dark:bg-emerald-950/70 px-2 py-0.5 rounded-full">
+                            <span class="text-[11px] text-emerald-600 dark:text-emerald-400 font-bold bg-emerald-50 dark:bg-emerald-950/70 px-2 py-0.5 rounded-full">
                                 ● GPS Active
                             </span>
                         </div>
@@ -2210,17 +2210,17 @@ function renderMapsDirectoryTab(shops, isEn) {
                             <div>
                                 <div class="flex items-start justify-between gap-1 mb-1">
                                     <h4 class="font-bold text-xs text-slate-900 dark:text-white line-clamp-1">${sName}</h4>
-                                    <span class="text-[9px] font-bold text-amber-700 dark:text-amber-300 bg-amber-100 dark:bg-amber-950 px-1.5 py-0.5 rounded shrink-0">${sType}</span>
+                                    <span class="text-[11px] font-bold text-amber-700 dark:text-amber-300 bg-amber-100 dark:bg-amber-950 px-1.5 py-0.5 rounded shrink-0">${sType}</span>
                                 </div>
                                 <p class="text-[11px] text-slate-500 dark:text-slate-400 flex items-center gap-1 mb-2.5 line-clamp-1">
                                     <i data-lucide="map-pin" class="w-3 h-3 text-amber-500 shrink-0"></i> ${sLoc}
                                 </p>
                             </div>
                             <div class="flex items-center gap-1.5 pt-2 border-t border-slate-100 dark:border-slate-700/60">
-                                <button onclick="window.switchGISweetShop('${s.id}')" class="flex-1 py-1.5 bg-slate-100 dark:bg-slate-700 hover:bg-amber-500 hover:text-white text-slate-700 dark:text-slate-200 text-[10px] font-bold rounded-lg transition text-center">
+                                <button onclick="window.switchGISweetShop('${s.id}')" class="flex-1 py-1.5 bg-slate-100 dark:bg-slate-700 hover:bg-amber-500 hover:text-white text-slate-700 dark:text-slate-200 text-[11px] font-bold rounded-lg transition text-center">
                                     ${isEn ? "View Details" : "বিস্তারিত দেখুন"}
                                 </button>
-                                <a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(s.mapQuery)}" target="_blank" rel="noopener noreferrer" class="px-2.5 py-1.5 bg-amber-500 hover:bg-amber-600 text-white text-[10px] font-bold rounded-lg transition flex items-center gap-1 shrink-0">
+                                <a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(s.mapQuery)}" target="_blank" rel="noopener noreferrer" class="px-2.5 py-1.5 bg-amber-500 hover:bg-amber-600 text-white text-[11px] font-bold rounded-lg transition flex items-center gap-1 shrink-0">
                                     <i data-lucide="navigation" class="w-3 h-3"></i>
                                     <span>${isEn ? "Maps" : "গুগল ম্যাপ"}</span>
                                 </a>
@@ -2254,7 +2254,7 @@ function openHeritageModal(id) {
             <img src="${item.image}" alt="${isEn ? (item.enTitle || item.title) : item.title}" class="w-full h-full object-cover">
             <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent"></div>
             <div class="absolute bottom-3 left-4 right-4 text-white">
-                <span class="text-[10px] font-bold uppercase tracking-wider bg-amber-500 px-2 py-0.5 rounded">${isEn ? (item.enTag || item.tag) : item.tag}</span>
+                <span class="text-[11px] font-bold uppercase tracking-wider bg-amber-500 px-2 py-0.5 rounded">${isEn ? (item.enTag || item.tag) : item.tag}</span>
                 <h2 class="text-2xl font-bold mt-1">${isEn ? (item.enTitle || item.title) : item.title}</h2>
             </div>
         </div>
@@ -2380,7 +2380,7 @@ function renderAdministration(filterCategory = 'all', searchQuery = '') {
                     <strong class="text-slate-900 dark:text-white group-hover:text-emerald-600 dark:group-hover:text-emerald-400 transition font-semibold text-xs sm:text-sm block">
                         ${branchName}
                     </strong>
-                    <span class="text-[10px] text-slate-400 block mt-0.5">${category}</span>
+                    <span class="text-[11px] text-slate-400 block mt-0.5">${category}</span>
                 </td>
 
                 <td class="py-3.5 px-3.5 border-r border-slate-100 dark:border-slate-800 max-w-xs">
@@ -2403,10 +2403,10 @@ function renderAdministration(filterCategory = 'all', searchQuery = '') {
 
                 <td class="py-3.5 px-3.5 border-r border-slate-100 dark:border-slate-800 max-w-sm">
                     <p class="text-xs text-slate-600 dark:text-slate-300 line-clamp-1 mb-1">
-                        <strong class="text-[10px] text-slate-400 uppercase tracking-wider">${isEn ? "Staff:" : "কর্মচারী:"}</strong> ${staff}
+                        <strong class="text-[11px] text-slate-400 uppercase tracking-wider">${isEn ? "Staff:" : "কর্মচারী:"}</strong> ${staff}
                     </p>
                     <p class="text-[11px] text-slate-500 dark:text-slate-400 line-clamp-1">
-                        <strong class="text-[10px] text-slate-400 uppercase tracking-wider">${isEn ? "Services:" : "সেবা:"}</strong> ${services}
+                        <strong class="text-[11px] text-slate-400 uppercase tracking-wider">${isEn ? "Services:" : "সেবা:"}</strong> ${services}
                     </p>
                 </td>
 
@@ -2482,7 +2482,7 @@ function openAdminModal(branchId) {
         <div class="p-4 rounded-2xl bg-emerald-50/70 dark:bg-emerald-950/40 border border-emerald-200/80 dark:border-emerald-800 mb-4">
             <div class="flex items-start justify-between gap-2 mb-2">
                 <div>
-                    <span class="text-[10px] font-bold uppercase tracking-wider text-emerald-700 dark:text-emerald-300 block mb-0.5">
+                    <span class="text-[11px] font-bold uppercase tracking-wider text-emerald-700 dark:text-emerald-300 block mb-0.5">
                         ${isEn ? "Designated Official in Charge" : "শাখার দায়িত্বপ্রাপ্ত কর্মকর্তা"}
                     </span>
                     <h3 class="font-bold text-base text-slate-900 dark:text-white">${isEn ? b.enOfficer : b.officer}</h3>
@@ -2631,19 +2631,19 @@ window.openDCOfficeModal = function() {
                 <!-- KEY HIGHLIGHTS ROW -->
                 <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 mt-4 pt-3 border-t border-white/10 text-xs text-slate-200">
                     <div class="p-2 rounded-xl bg-white/5 border border-white/10">
-                        <span class="text-[10px] text-emerald-300 block font-semibold">${isEn ? "Head of District" : "জেলা প্রশাসন প্রধান:"}</span>
+                        <span class="text-[11px] text-emerald-300 block font-semibold">${isEn ? "Head of District" : "জেলা প্রশাসন প্রধান:"}</span>
                         <span class="font-bold text-white text-[11px] line-clamp-1">${isEn ? admin.enDcName : admin.dcName}</span>
                     </div>
                     <div class="p-2 rounded-xl bg-white/5 border border-white/10">
-                        <span class="text-[10px] text-teal-300 block font-semibold">${isEn ? "Main Office Room" : "প্রধান দপ্তর কক্ষ:"}</span>
+                        <span class="text-[11px] text-teal-300 block font-semibold">${isEn ? "Main Office Room" : "প্রধান দপ্তর কক্ষ:"}</span>
                         <span class="font-bold text-white text-[11px] font-mono">কক্ষ ২০২ (২য় তলা)</span>
                     </div>
                     <div class="p-2 rounded-xl bg-white/5 border border-white/10">
-                        <span class="text-[10px] text-amber-300 block font-semibold">${isEn ? "Citizen Front Desk" : "নাগরিক ফ্রন্ট ডেস্ক:"}</span>
+                        <span class="text-[11px] text-amber-300 block font-semibold">${isEn ? "Citizen Front Desk" : "নাগরিক ফ্রন্ট ডেস্ক:"}</span>
                         <span class="font-bold text-white text-[11px] font-mono">কক্ষ ১০১ (নিচতলা)</span>
                     </div>
                     <div class="p-2 rounded-xl bg-white/5 border border-white/10">
-                        <span class="text-[10px] text-purple-300 block font-semibold">${isEn ? "Office Hours" : "অফিস সময়সূচি:"}</span>
+                        <span class="text-[11px] text-purple-300 block font-semibold">${isEn ? "Office Hours" : "অফিস সময়সূচি:"}</span>
                         <span class="font-bold text-white text-[11px]">রবি-বৃহঃ ৯:০০ - ৫:০০</span>
                     </div>
                 </div>
@@ -2762,7 +2762,7 @@ window.renderDCOfficeModalBranches = function(category = 'all', query = '') {
                             <i data-lucide="door-open" class="w-3 h-3 text-emerald-600 shrink-0"></i>
                             <span>${room}</span>
                         </span>
-                        <span class="text-[10px] text-slate-500 dark:text-slate-400 font-medium bg-slate-100 dark:bg-slate-700/60 px-2 py-0.5 rounded-md">
+                        <span class="text-[11px] text-slate-500 dark:text-slate-400 font-medium bg-slate-100 dark:bg-slate-700/60 px-2 py-0.5 rounded-md">
                             ${cat}
                         </span>
                     </div>
@@ -2775,7 +2775,7 @@ window.renderDCOfficeModalBranches = function(category = 'all', query = '') {
                     <!-- Officer Profile -->
                     <div class="p-2.5 rounded-xl bg-slate-50 dark:bg-slate-900/60 border border-slate-100 dark:border-slate-800 my-2 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
                         <div>
-                            <span class="text-[9px] uppercase tracking-wider text-slate-400 block font-bold">${isEn ? "Designated Official:" : "দায়িত্বপ্রাপ্ত কর্মকর্তা:"}</span>
+                            <span class="text-[11px] uppercase tracking-wider text-slate-400 block font-bold">${isEn ? "Designated Official:" : "দায়িত্বপ্রাপ্ত কর্মকর্তা:"}</span>
                             <span class="font-bold text-xs sm:text-sm text-slate-800 dark:text-slate-200">${officer}</span>
                             <span class="text-[11px] text-emerald-600 dark:text-emerald-400 block">${designation}</span>
                         </div>
@@ -2795,8 +2795,8 @@ window.renderDCOfficeModalBranches = function(category = 'all', query = '') {
 
                     <!-- Staff & Services -->
                     <div class="space-y-1.5 text-xs text-slate-600 dark:text-slate-300">
-                        <p class="leading-relaxed"><strong class="text-[10px] text-slate-400 uppercase tracking-wider">${isEn ? "Staff Members:" : "কর্মচারীবৃন্দ:"}</strong> ${staff}</p>
-                        <p class="leading-relaxed"><strong class="text-[10px] text-emerald-600 dark:text-emerald-400 uppercase tracking-wider">${isEn ? "Citizen Services:" : "নাগরিক সেবা:"}</strong> ${services}</p>
+                        <p class="leading-relaxed"><strong class="text-[11px] text-slate-400 uppercase tracking-wider">${isEn ? "Staff Members:" : "কর্মচারীবৃন্দ:"}</strong> ${staff}</p>
+                        <p class="leading-relaxed"><strong class="text-[11px] text-emerald-600 dark:text-emerald-400 uppercase tracking-wider">${isEn ? "Citizen Services:" : "নাগরিক সেবা:"}</strong> ${services}</p>
                     </div>
                 </div>
             </div>

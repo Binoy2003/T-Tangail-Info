@@ -317,3 +317,12 @@ html:has(#detail-modal:not(.hidden)) {
     .admin-table td:nth-child(7) button { width: 100%; min-height: 2.5rem; }
     .admin-table tbody.is-short tr:nth-child(n + 7) { display: none; }
 }
+
+/* Comfortable touch targets below the desktop layout */
+@media screen and (max-width: 1023px) {
+    button[onclick^="quickSearch"], .tourist-filter-btn, .admin-tab-btn, #chat-widget-btn,
+    #administration button[onclick^="exportOrPrint"], #administration a[data-i18n="admin_portal_btn"] { min-height: 2.5rem; }
+    #tourist-category-filters { flex-wrap: nowrap; overflow-x: auto; max-width: 100%; scrollbar-width: none; }
+    #tourist-category-filters > button { flex-shrink: 0; }
+    footer li a { display: inline-block; padding: 0.375rem 0; }
+}
