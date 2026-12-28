@@ -1505,17 +1505,6 @@ function openUpazilaModal(id, showUnions = false) {
         <h2 class="text-2xl font-bold text-slate-900 dark:text-white pr-12">${isEn ? `${u.enName} Upazila` : `${u.name} উপজেলা`}</h2>
         <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed mt-2 mb-4">${field("desc")}</p>
 
-        <div class="relative rounded-2xl overflow-hidden glass-tile h-64 sm:h-80 mb-4">
-            <span class="absolute inset-0 flex items-center justify-center text-xs text-slate-500 dark:text-slate-400">${isEn ? "Loading map..." : "ম্যাপ আসছে..."}</span>
-            <iframe title="${isEn ? `Map of ${u.enName}` : `${u.name} উপজেলার ম্যাপ`}" src="https://www.google.com/maps?q=${place}&z=11&hl=${isEn ? "en" : "bn"}&output=embed" class="relative w-full h-full border-0" allowfullscreen referrerpolicy="no-referrer-when-downgrade"></iframe>
-        </div>
-
-        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-4">
-            ${row("ruler", isEn ? "Total area" : "মোট আয়তন", field("area"))}
-            ${row("shield", isEn ? "Police station" : "থানা", phone ? `<a href="tel:${phone.replace(/-/g, "")}" class="hover:underline">${field("police")}</a>` : field("police"))}
-            <div class="sm:col-span-2">${row("hospital", isEn ? "Health care" : "স্বাস্থ্যসেবা", field("hospital"))}</div>
-        </div>
-
         <details id="upazila-unions" class="union-list glass-tile rounded-2xl mb-4" ${showUnions ? "open" : ""}>
             <summary class="flex items-center gap-3 p-3.5 min-h-[56px] cursor-pointer rounded-2xl">
                 <i data-lucide="layers" class="w-5 h-5 text-emerald-600 dark:text-emerald-400 shrink-0"></i>
@@ -1530,6 +1519,17 @@ function openUpazilaModal(id, showUnions = false) {
                 ${nameList(isEn ? `Unions: ${u.unionNames.length}` : `ইউনিয়ন: ${digits(u.unionNames.length)}টি`, u.unionNames, "Union", "unions")}
             </div>
         </details>
+
+        <div class="relative rounded-2xl overflow-hidden glass-tile h-64 sm:h-80 mb-4">
+            <span class="absolute inset-0 flex items-center justify-center text-xs text-slate-500 dark:text-slate-400">${isEn ? "Loading map..." : "ম্যাপ আসছে..."}</span>
+            <iframe title="${isEn ? `Map of ${u.enName}` : `${u.name} উপজেলার ম্যাপ`}" src="https://www.google.com/maps?q=${place}&z=11&hl=${isEn ? "en" : "bn"}&output=embed" loading="lazy" class="relative w-full h-full border-0" allowfullscreen referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-4">
+            ${row("ruler", isEn ? "Total area" : "মোট আয়তন", field("area"))}
+            ${row("shield", isEn ? "Police station" : "থানা", phone ? `<a href="tel:${phone.replace(/-/g, "")}" class="hover:underline">${field("police")}</a>` : field("police"))}
+            <div class="sm:col-span-2">${row("hospital", isEn ? "Health care" : "স্বাস্থ্যসেবা", field("hospital"))}</div>
+        </div>
 
         <div class="glass-tile p-4 rounded-2xl mb-4">
             <h3 class="text-sm font-bold text-slate-900 dark:text-white mb-3">${isEn ? "Highlights" : "প্রধান আকর্ষণ"}</h3>
