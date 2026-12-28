@@ -974,6 +974,16 @@ const TANGAIL_DATA = {
             { icon: "megaphone", name: "টাঙ্গাইল নিউজ ২৪", enName: "Tangail News24.com", note: "ফেসবুক পেজ", enNote: "Facebook page", link: "https://www.facebook.com/nationalpublicwelfarebangladesh" },
             { icon: "users", name: "টাঙ্গাইল সিটিজেন জার্নালিস্ট গ্রুপ", enName: "Tangail Citizen Journalist Group", note: "ফেসবুক গ্রুপ", enNote: "Facebook group", link: "https://www.facebook.com/groups/tangail.citizen.journalist/" },
             { icon: "users", name: "আমাদের টাঙ্গাইল", enName: "Amader Tangail", note: "ফেসবুক গ্রুপ", enNote: "Facebook group", link: "https://www.facebook.com/groups/200326300472783/" }
+        ],
+        news: [
+            { icon: "newspaper", name: "নিউজ টাঙ্গাইল", enName: "News Tangail", note: "নিউজ পোর্টাল", enNote: "News portal", link: "https://www.newstangail.com/" },
+            { icon: "newspaper", name: "টাঙ্গাইল নিউজ বিডি", enName: "Tangail News BD", note: "নিউজ পোর্টাল", enNote: "News portal", link: "https://tangailnewsbd.com/" },
+            { icon: "newspaper", name: "একতার কণ্ঠ", enName: "Ekotar Kantho", note: "নিউজ পোর্টাল", enNote: "News portal", link: "https://www.ekotarkantho.com/" },
+            { icon: "newspaper", name: "টাঙ্গাইল ২৪", enName: "Tangail24.com", note: "নিউজ পোর্টাল", enNote: "News portal", link: "https://tangail24.com/" },
+            { icon: "newspaper", name: "টাঙ্গাইল দর্পণ", enName: "Tangail Darpan", note: "নিউজ পোর্টাল", enNote: "News portal", link: "https://tangaildarpan.com/" },
+            { icon: "newspaper", name: "টাঙ্গাইল প্রতিদিন", enName: "Tangail Pratidin", note: "নিউজ পোর্টাল", enNote: "News portal", link: "https://tangailpratidin.com/" },
+            { icon: "newspaper", name: "প্রথম আলো", enName: "Prothom Alo", note: "জাতীয় দৈনিক, টাঙ্গাইলের খবর", enNote: "National daily, Tangail news", link: "https://www.prothomalo.com/topic/%E0%A6%9F%E0%A6%BE%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%BE%E0%A6%87%E0%A6%B2" },
+            { icon: "newspaper", name: "দৈনিক ইত্তেফাক", enName: "The Daily Ittefaq", note: "জাতীয় দৈনিক, টাঙ্গাইলের খবর", enNote: "National daily, Tangail news", link: "https://www.ittefaq.com.bd/topic/%E0%A6%9F%E0%A6%BE%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%BE%E0%A6%87%E0%A6%B2" }
         ]
     },
     jobsAndNotices: [
