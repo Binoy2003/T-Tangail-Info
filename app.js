@@ -423,6 +423,9 @@ function initTheme() {
     });
 }
 
+// Cards show a smaller copy of the photo; details show the full one
+const smallImage = path => path.replace("images/", "images/small/");
+
 // Several renderers ask for icons in a row; scan the page once for all of them
 if (window.lucide) {
     const drawIcons = window.lucide.createIcons;
@@ -487,7 +490,7 @@ function renderHeritage() {
             <div onclick="openHeritageModal('${item.id}')" role="button" tabindex="0" class="bg-slate-50 dark:bg-slate-800/60 rounded-3xl p-5 border border-slate-200/80 dark:border-slate-800 flex flex-col justify-between hover:shadow-xl hover:border-amber-500/60 transition-all duration-300 group cursor-pointer">
                 <div>
                     <div class="relative h-40 sm:h-44 rounded-2xl overflow-hidden mb-4 bg-slate-200 dark:bg-slate-700">
-                        <img src="${item.image}" alt="${title}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy">
+                        <img src="${smallImage(item.image)}" alt="${title}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy">
                         <span class="absolute top-3 left-3 px-2.5 py-1 text-xs font-bold rounded-lg border backdrop-blur-md ${item.badgeColor}">
                             ${tag}
                         </span>
@@ -531,7 +534,7 @@ function renderSweets() {
         return `
             <div class="bg-white dark:bg-slate-900 rounded-3xl overflow-hidden border border-slate-200 dark:border-slate-800 hover:shadow-xl transition-all flex flex-col group">
                 <div class="relative h-48 bg-slate-200 dark:bg-slate-800 overflow-hidden">
-                    <img src="${shop.image}" alt="${name}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy">
+                    <img src="${smallImage(shop.image)}" alt="${name}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy">
                     <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/30 to-transparent"></div>
                     <div class="absolute bottom-3 left-4 right-4">
                         <span class="text-[11px] font-bold uppercase tracking-wider bg-amber-500 text-white px-2.5 py-0.5 rounded-full backdrop-blur shadow-sm">
@@ -669,7 +672,7 @@ function renderTouristSpots(category = 'all') {
         return `
             <div onclick="${openCard}" role="button" tabindex="0" class="bg-white dark:bg-slate-900 rounded-2xl overflow-hidden border border-slate-200/90 dark:border-slate-800 hover:border-emerald-500/60 shadow-sm hover:shadow-lg transition-all duration-300 flex flex-col group cursor-pointer active:scale-[0.98] select-none touch-manipulation">
                 <div class="relative h-28 sm:h-32 bg-slate-200 dark:bg-slate-800 overflow-hidden">
-                    <img src="${s.image}" alt="${name}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" decoding="async" onerror="this.onerror=null; this.src='images/mohera_palace.jpg';">
+                    <img src="${smallImage(s.image)}" alt="${name}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" decoding="async" onerror="this.onerror=null; this.src='images/mohera_palace.webp';">
                     <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/25 to-transparent"></div>
                     
                     <!-- Serial Badge & Category Tag -->
@@ -1791,7 +1794,7 @@ function openTouristModal(id) {
     const modalContent = document.getElementById("modal-content");
     modalContent.innerHTML = `
         <div class="relative h-48 sm:h-60 rounded-2xl overflow-hidden mb-4 bg-slate-200 dark:bg-slate-800 shadow-inner">
-            <img src="${s.image}" alt="${isEn ? (s.enName || s.name) : s.name}" class="w-full h-full object-cover" decoding="async" loading="lazy" onerror="this.onerror=null; this.src='images/mohera_palace.jpg';">
+            <img src="${s.image}" alt="${isEn ? (s.enName || s.name) : s.name}" class="w-full h-full object-cover" decoding="async" loading="lazy" onerror="this.onerror=null; this.src='images/mohera_palace.webp';">
             <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/30 to-transparent"></div>
             <div class="absolute bottom-3 left-4 right-4 text-white">
                 <span class="text-[11px] font-bold uppercase tracking-wider bg-emerald-600 px-2 py-0.5 rounded shadow-sm">${isEn ? (s.enCategory || s.category) : s.category}</span>
@@ -1891,7 +1894,7 @@ function renderGISweetModalBody() {
     const shops = TANGAIL_DATA.famousSweets || [];
     const activeShop = shops.find(s => s.id === state.shopId) || shops[0];
 
-    const heroImg = isSondesh ? "images/jamurki_sondesh.jpg" : "images/porabari_chomchom.jpg";
+    const heroImg = isSondesh ? "images/jamurki_sondesh.webp" : "images/porabari_chomchom.webp";
     const heroTitle = isSondesh 
         ? (isEn ? "Jamurki Sondesh & Traditional Sweets Guide" : "মির্জাপুরের জামুর্কির সন্দেশ ও ঐতিহ্যবাহী মিষ্টান্ন")
         : (isEn ? "Porabari Chomchom & Traditional Confectioneries" : "পোড়াবাড়ির আসল চমচম ও ঐতিহ্যবাহী মিষ্টির প্রতিষ্ঠানসমূহ");
@@ -1978,7 +1981,7 @@ function renderShopsTab(shops, activeShop, isEn) {
                     const sLoc = isEn ? (s.enLocation || s.location) : s.location;
                     return `
                         <button onclick="window.switchGISweetShop('${s.id}')" class="sweet-shop-chip snap-start shrink-0 text-left p-2.5 rounded-xl border flex items-center gap-2.5 transition-all ${isActive ? 'active border-amber-500 bg-amber-50/90 dark:bg-amber-950/60 shadow-sm' : 'border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 hover:border-amber-400 dark:hover:border-amber-600'}">
-                            <img src="${s.image}" alt="${sName}" class="w-10 h-10 rounded-lg object-cover shadow-xs shrink-0">
+                            <img src="${smallImage(s.image)}" alt="${sName}" class="w-10 h-10 rounded-lg object-cover shadow-xs shrink-0">
                             <div class="pr-2">
                                 <h4 class="text-xs font-bold text-slate-900 dark:text-white line-clamp-1">${sName}</h4>
                                 <span class="text-[11px] text-slate-500 dark:text-slate-400 line-clamp-1 flex items-center gap-0.5">

@@ -105,7 +105,7 @@ const TANGAIL_DATA = {
             enFullDesc: "Masterfully handwoven by the historic weavers of Pathrail, Bajitpur, Korotia, and Balla, Tangail sarees come in Jamdani, Baluchari, Half Silk, Cotton, and Linen varieties. Cherished by fashion lovers worldwide, it is one of Bangladesh's most prestigious international GI items.",
             bestPlaces: ["পাথরাইল তাঁত পল্লী", "করটিয়া শাড়ির হাট", "বাজিতপুর হাট", "বল্লা বাজার"],
             enBestPlaces: ["Pathrail Weaver Village", "Korotia Saree Haat", "Bajitpur Haat", "Balla Market"],
-            image: "images/tangail_saree.jpg"
+            image: "images/tangail_saree.webp"
         },
         {
             id: "porabari-chomchom",
@@ -121,7 +121,7 @@ const TANGAIL_DATA = {
             enFullDesc: "Originated in the early 19th century by Dasharath Gour in Porabari using sweet water from the Dhaleshwari river and pure cow milk chhana. Coated in caramelized mawa, its golden brownish crust and juicy soft core melt effortlessly in the mouth.",
             bestPlaces: ["টাঙ্গাইল শহরের পাঁচআনি বাজার", "পোড়াবাড়ি বাজার", "নিরালা মোড়"],
             enBestPlaces: ["Panchani Bazar, Tangail", "Porabari Bazar", "Nirala Mor"],
-            image: "images/porabari_chomchom.jpg"
+            image: "images/porabari_chomchom.webp"
         },
         {
             id: "modhupur-pineapple",
@@ -153,7 +153,7 @@ const TANGAIL_DATA = {
             enFullDesc: "Originated during the British colonial period by the skilled Modak sweetmakers of Jamurki Bazar in Mirzapur. Crafted from fresh cow milk chhana and cane sugar without any artificial flavoring, its melt-in-mouth texture makes it one of Tangail's four official GI icons.",
             bestPlaces: ["মির্জাপুরের জামুর্কি বাজার", "জামুর্কি প্রাচীন মিষ্টি পট্টি", "টাঙ্গাইল শহর"],
             enBestPlaces: ["Jamurki Bazar, Mirzapur", "Ancient Sweet Hub", "Tangail Town"],
-            image: "images/jamurki_sondesh.jpg"
+            image: "images/jamurki_sondesh.webp"
         }
     ],
 
@@ -521,7 +521,7 @@ const TANGAIL_DATA = {
             enEntryFee: "100 BDT (Per person)",
             time: "সকাল ৯:০০ - বিকেল ৫:০০",
             enTime: "9:00 AM - 5:00 PM",
-            image: "images/mohera_palace.jpg",
+            image: "images/mohera_palace.webp",
             summary: "১৮৯০ সালের দিকে প্রতিষ্ঠিত প্রায় আট একর জমির ওপর নির্মিত অনিন্দ্য সুন্দর ইউরোপীয় স্থাপত্যের চারটি সুবিশাল প্রাসাদ।",
             enSummary: "Established around 1890 across 8 acres, featuring four majestic neoclassical European-styled grand white palaces.",
             details: "কালীচরণ সাহা ও আনন্দ সাহা জমিদারির সূচনা করেন। এখানে রয়েছে আনন্দ ভবন, মহারাজ লজ, চৌধুরী লজ ও কালীচরণ লজ। সুবিশাল বিশাখা সাগর দীঘি, সুন্দর ফোয়ারা ও বাগান বাড়িটিকে মনোমুগ্ধকর রূপ দিয়েছে। বর্তমানে এটি পুলিশ ট্রেনিং সেন্টার হিসেবে সংরক্ষিত।",
@@ -542,7 +542,7 @@ const TANGAIL_DATA = {
             enEntryFee: "100 BDT (Tour & Heritage Ticket)",
             time: "সকাল ৯:০০ - বিকেল ৫:০০",
             enTime: "9:00 AM - 5:00 PM",
-            image: "images/dhanbari_nawab_palace.jpg",
+            image: "images/dhanbari_nawab_palace.webp",
             summary: "ঢাকা বিশ্ববিদ্যালয়ের অন্যতম প্রতিষ্ঠাতা নওয়াব আলী চৌধুরীর ঐতিহ্যবাহী মোঘল নির্মাণশৈলীর দৃষ্টিনন্দন প্রাসাদ ও নবাব মঞ্জিল।",
             enSummary: "The grand historic palace of Nawab Ali Chowdhury (co-founder of Dhaka University), blending Mughal architecture with vintage luxury.",
             details: "মোঘল স্থাপত্যে নির্মিত এই নীল ও সাদা খিলানযুক্ত সুবিশাল প্রাসাদে রয়েছে প্রাচীন বৈঠকখানা, বিরল আসবাবপত্র এবং ঐতিহাসিক নবাব মসজিদ যেখানে ৭০০ বছরের প্রাচীন মোঘল ঝাড়বাতি আজও আলো ছড়ায় ও ২৪ ঘণ্টা অবিরাম কুরআন তিলাওয়াত চলে।",
@@ -563,7 +563,7 @@ const TANGAIL_DATA = {
             enEntryFee: "Free Entry",
             time: "সার্বক্ষণিক উন্মুক্ত",
             enTime: "Open 24/7",
-            image: "images/201_dome_mosque.jpg",
+            image: "images/201_dome_mosque.webp",
             summary: "বিশ্বের সবচেয়ে বেশি গম্বুজ এবং ৪৫১ ফুট সুউচ্চ একক মিনার বিশিষ্ট দৃষ্টিনন্দন আধুনিক স্থাপত্যশৈলীর মসজিদ।",
             enSummary: "World-record mosque featuring the highest number of domes (201) and a towering 451-foot single minaret.",
             details: "রফিকুল ইসলাম কল্যাণ ট্রাস্টের উদ্যোগে ঝিনাই নদীর তীরে নির্মিত এই মসজিদে একসাথে প্রায় ১৫ হাজার মুসল্লি নামাজ আদায় করতে পারেন। মসজিদের দেয়ালে সম্পূর্ণ পবিত্র কুরআন খচিত রয়েছে পিতলের হরফে।",
@@ -584,7 +584,7 @@ const TANGAIL_DATA = {
             enEntryFee: "Free Entry",
             time: "সার্বক্ষণিক উন্মুক্ত",
             enTime: "Open 24/7",
-            image: "images/atiya_mosque.jpg",
+            image: "images/atiya_mosque.webp",
             summary: "১৬০৯ খ্রিস্টাব্দে নির্মিত সুলতানি ও মোঘল স্থাপত্যের সংমিশ্রণে তৈরি চার গম্বুজবিশিষ্ট ঐতিহ্যবাহী লাল ইটের প্রত্নতাত্ত্বিক মসজিদ।",
             enSummary: "Erected in 1609 AD, this four-domed terracotta brick monument blends Sultanate and Mughal architectural styles.",
             details: "সাঈদ খান পন্নী সুফি শাহ বাবা আদম কাশ্মিরীর সম্মানে লৌহজং নদীর তীরে এই অনুপম মসজিদটি নির্মাণ করেন। বাংলাদেশের পুরোনো ১০ টাকার কাগজের নোটে এই ঐতিহাসিক মসজিদের ছবি অঙ্কিত ছিল।",
@@ -605,7 +605,7 @@ const TANGAIL_DATA = {
             enEntryFee: "Free Entry",
             time: "সকাল ৯:০০ - বিকেল ৫:০০",
             enTime: "9:00 AM - 5:00 PM",
-            image: "images/korotia_palace.jpg",
+            image: "images/korotia_palace.webp",
             summary: "পন্নি বংশের ঐতিহ্যবাহী রোকেয়া মঞ্জিল, সুরম্য প্রাসাদ ও সুপ্রাচীন করটিয়া জামে মসজিদ।",
             enSummary: "The historic Rokeya Manzil estate of the illustrious Panni dynasty and home to the historic Korotia Jame Mosque.",
             details: "ওয়াজেদ আলী খান পন্নী (চাঁদ মিয়া)-র স্মৃতিবিজড়িত এই ঐতিহাসিক বাড়িটি এককালে অবিভক্ত বাংলার শিক্ষা ও সংস্কৃতির প্রাণকেন্দ্র ছিল। কাঠের নিপুণ কারুকাজসমৃদ্ধ রোকেয়া মঞ্জিল পর্যটকদের মুগ্ধ করে। কাছেই অবস্থিত ঐতিহ্যবাহী সরকারি সা'দত কলেজ।",
@@ -626,7 +626,7 @@ const TANGAIL_DATA = {
             enEntryFee: "Free Viewing / Resort fees apply",
             time: "সার্বক্ষণিক উন্মুক্ত",
             enTime: "Open 24/7",
-            image: "images/jamuna_bridge.jpg",
+            image: "images/jamuna_bridge.webp",
             summary: "সাবেক বঙ্গবন্ধু সেতু। দক্ষিণ এশিয়ার দীর্ঘতম সেতুর অন্যতম বঙ্গবন্ধু বহুমুখী সেতু এবং যমুনা নদীর দিগন্ত বিস্তৃত মোহনীয় জলরাশি ও সূর্যাস্ত।",
             enSummary: "Formerly Bangabandhu Bridge. One of South Asia's longest iconic bridges stretching over the majestic Jamuna River, with stunning sunset views.",
             details: "১৯৯৮ সালে যমুনা নদীর ওপর নির্মিত ৪.৮ কিলোমিটার দীর্ঘ এই সেতু উত্তরবঙ্গ ও ঢাকাকে সংযুক্ত করেছে। যমুনার উত্তাল বাতাস, সূর্যাস্ত এবং নদীর তীরে যমুনা রিসোর্ট ও পার্ক পর্যটকদের প্রধান আকর্ষণ।",
@@ -647,7 +647,7 @@ const TANGAIL_DATA = {
             enEntryFee: "Free Entry",
             time: "সকাল ৯:০০ - সন্ধ্যা ৬:০০",
             enTime: "9:00 AM - 6:00 PM",
-            image: "images/pakutia_palace.jpg",
+            image: "images/pakutia_palace.webp",
             summary: "পাশ্চাত্য ক্লাসিক্যাল শিল্পরীতি ও ভারতীয় শিল্পশৈলীর মিশেলে তৈরি নয়নাভিরাম তিনটি অট্টালিকা।",
             enSummary: "Three breathtaking neoclassical edifices combining European Renaissance motifs with traditional Indian artistry.",
             details: "১৯১৫ সালে রামকৃষ্ণ সাহা পোদ্দার এই প্রাসাদ গড়ে তোলেন। লতাপাতা, গ্রিক দেবী এবং রাজকীয় খিলানের কারুকাজ প্রাসাদের দেয়ালে সুস্পষ্ট। বর্তমানে এখানে বিসিআরজি ডিগ্রি কলেজ পরিচালিত হচ্ছে।",
@@ -668,7 +668,7 @@ const TANGAIL_DATA = {
             enEntryFee: "Free (Boat hire negotiable)",
             time: "সকাল থেকে সূর্যাস্ত",
             enTime: "Morning to Sunset",
-            image: "images/basulia_chapra_beel.jpg",
+            image: "images/basulia_chapra_beel.webp",
             summary: "বর্ষার মৌসুমে বিশাল জলরাশির মায়াবী রূপ এবং পানিতে নিমজ্জিত হিজল করচের বন।",
             enSummary: "Famed as Tangail's Mini Cox's Bazar, featuring vast shimmering water and submerged Hijol tree groves in monsoon.",
             details: "টাঙ্গাইলের মিনি কক্সবাজার খ্যাত বাসুলিয়া চাপড়া বিল বর্ষাকালে দিগন্ত বিস্তৃত জলরাশিতে রূপ নেয়। দর্শনার্থীরা নৌকায় চড়ে মুক্ত বাতাস ও সূর্যাস্ত উপভোগ করতে দূর-দূরান্ত থেকে আসেন।",
@@ -689,7 +689,7 @@ const TANGAIL_DATA = {
             enEntryFee: "50 BDT (Adult)",
             time: "সকাল ৮:০০ - বিকেল ৫:৩০",
             enTime: "8:00 AM - 5:30 PM",
-            image: "images/madhupur_national_park.jpg",
+            image: "images/madhupur_national_park.webp",
             summary: "বিশাল প্রাকৃতিক শাল-গজারির বনভূমি, হরিণ প্রজনন কেন্দ্র এবং বৈচিত্র্যময় বন্যপ্রাণী ও পাখির অভয়ারণ্য।",
             enSummary: "Vast primeval deciduous Sal forest featuring deer breeding centers, scenic watchtowers, and diverse wildlife.",
             details: "১৯৬২ সালে উদ্যান হিসেবে ঘোষিত এই বনে রয়েছে মায়াহরিণ, বানর, বুনো শুয়োর, চিতা বাঘ ও শত শত প্রজাতির পাখি। বনের মাঝে অবস্থিত দোখলা ভিআইপি রেস্ট হাউস ও ওয়াচ টাওয়ার থেকে শালবনের অপার সৌন্দর্য উপভোগ করা যায়।",
@@ -946,7 +946,7 @@ const TANGAIL_DATA = {
             enYears: "1880-1976",
             desc: "কৃষক ও মেহনতি মানুষের নেতা। ১৯৫৭ সালের ঐতিহাসিক কাগমারী সম্মেলনের আয়োজক। জীবনের বড় অংশ কেটেছে টাঙ্গাইলের সন্তোষে, সেখানেই তাঁর মাজার।",
             enDesc: "Leader of peasants and workers, and convener of the historic 1957 Kagmari Conference. He spent much of his life at Santosh in Tangail, where he is buried.",
-            image: "images/people/bhashani.jpg",
+            image: "images/people/bhashani.webp",
             credit: "পাবলিক ডোমেইন, Wikimedia Commons",
             creditLink: "https://commons.wikimedia.org/wiki/File:Maulana_Bhasani_in_Havana,_Cuba.jpg"
         },
@@ -960,7 +960,7 @@ const TANGAIL_DATA = {
             enYears: "1918-1965",
             desc: "দেলদুয়ারের সন্তান। আওয়ামী মুসলিম লীগের প্রতিষ্ঠাতা সাধারণ সম্পাদক। ভাষা আন্দোলনে বাংলার পক্ষে সংগ্রাম করেছেন।",
             enDesc: "Born in Delduar. Founding general secretary of the Awami Muslim League, who campaigned for the recognition of Bengali during the Language Movement.",
-            image: "images/people/shamsul-huq.jpg",
+            image: "images/people/shamsul-huq.webp",
             credit: "CC0, Wikimedia Commons",
             creditLink: "https://commons.wikimedia.org/wiki/File:Shamsul_Haque.jpg"
         },
@@ -974,7 +974,7 @@ const TANGAIL_DATA = {
             enYears: "1921-1987",
             desc: "কালিহাতীর নাগবাড়ীতে জন্ম। ১৯৭১ সালে মুক্তিযুদ্ধের পক্ষে বিশ্বজনমত গড়ে তোলেন, পরে বাংলাদেশের রাষ্ট্রপতি হন।",
             enDesc: "Born in Nagbari, Kalihati. He built international support for the Liberation War in 1971 and later became President of Bangladesh.",
-            image: "images/people/abu-sayeed-chowdhury.jpg",
+            image: "images/people/abu-sayeed-chowdhury.webp",
             credit: "পাবলিক ডোমেইন, Wikimedia Commons",
             creditLink: "https://commons.wikimedia.org/wiki/File:Abu_Sayeed_Chowdhury_1960.jpg"
         },
@@ -988,7 +988,7 @@ const TANGAIL_DATA = {
             enYears: "1863-1929",
             desc: "ধনবাড়ীর নবাব। ঢাকা বিশ্ববিদ্যালয় প্রতিষ্ঠার অন্যতম অগ্রদূত ও অবিভক্ত বাংলার প্রথম মুসলিম মন্ত্রী।",
             enDesc: "Nawab of Dhanbari. A pioneer behind the founding of the University of Dhaka and the first Muslim minister of undivided Bengal.",
-            image: "images/people/nawab-ali-chowdhury.jpg",
+            image: "images/people/nawab-ali-chowdhury.webp",
             credit: "পাবলিক ডোমেইন, Wikimedia Commons",
             creditLink: "https://commons.wikimedia.org/wiki/File:Syed_Nawab_Ali_Chowdhury.JPG"
         },
@@ -1002,7 +1002,7 @@ const TANGAIL_DATA = {
             enYears: "Freedom Fighter",
             desc: "১৯৭১ সালের মুক্তিযুদ্ধে টাঙ্গাইলে কাদেরিয়া বাহিনী গড়ে তুলে নেতৃত্ব দেন। বীরত্বের জন্য বীর উত্তম খেতাব পান।",
             enDesc: "Raised and led the Kaderia Bahini in Tangail during the 1971 Liberation War and was awarded the gallantry title Bir Uttam.",
-            image: "images/people/kader-siddique.jpg",
+            image: "images/people/kader-siddique.webp",
             credit: "SazzadHossain, CC BY-SA 4.0",
             creditLink: "https://commons.wikimedia.org/wiki/File:Abdul_Kader_Siddique_cropped).jpg"
         },
@@ -1016,7 +1016,7 @@ const TANGAIL_DATA = {
             enYears: "Born 1948",
             desc: "স্বাধীনতার পর বাংলাদেশের মঞ্চনাটক আন্দোলনের পথিকৃৎ। তাঁর নাটকে সাধারণ মানুষের সংগ্রাম ফুটে ওঠে। ২০১২ সালে একুশে পদক পান।",
             enDesc: "A pioneer of Bangladesh's post-independence theatre movement whose plays portray the struggles of ordinary people. Ekushey Padak, 2012.",
-            image: "images/people/mamunur-rashid.jpg",
+            image: "images/people/mamunur-rashid.webp",
             credit: "Nahid.rajbd, CC BY-SA 4.0",
             creditLink: "https://commons.wikimedia.org/wiki/File:Mamunur_Rashid_(cropped).jpg"
         },
@@ -1030,7 +1030,7 @@ const TANGAIL_DATA = {
             enYears: "1964-2008",
             desc: "ঢাকাই চলচ্চিত্রের তুমুল জনপ্রিয় নায়ক। বীর সৈনিক ছবির জন্য সেরা অভিনেতার জাতীয় চলচ্চিত্র পুরস্কার পান।",
             enDesc: "One of the most popular heroes of Dhallywood cinema. He won the National Film Award for Best Actor for Bir Soinik.",
-            image: "images/people/manna.jpg",
+            image: "images/people/manna.webp",
             credit: "Boss.Mohib, CC BY 4.0",
             creditLink: "https://commons.wikimedia.org/wiki/File:SM_Aslam_Talukder_Manna.jpg"
         },
@@ -1044,7 +1044,7 @@ const TANGAIL_DATA = {
             enYears: "1896-1971",
             desc: "মির্জাপুরের কুমুদিনী হাসপাতাল ও ভারতেশ্বরী হোমসের প্রতিষ্ঠাতা। ১৯৭১ সালে পাকিস্তানি বাহিনী তাঁকে ধরে নিয়ে যায়। ১৯৭৮ সালে মরণোত্তর স্বাধীনতা পুরস্কার পান।",
             enDesc: "Founder of Kumudini Hospital and Bharateswari Homes in Mirzapur. He was abducted by the Pakistan army in 1971 and honoured with the Independence Award in 1978.",
-            image: "images/people/rp-saha.jpg",
+            image: "images/people/rp-saha.webp",
             credit: "সংগৃহীত",
             creditLink: ""
         },
@@ -1058,7 +1058,7 @@ const TANGAIL_DATA = {
             enYears: "1894-1978",
             desc: "করটিয়া সা'দত কলেজের প্রতিষ্ঠাতা অধ্যক্ষ। নাটক, প্রবন্ধ ও শিক্ষাবিস্তারে অবদানের জন্য স্মরণীয়।",
             enDesc: "Founding principal of Saadat College, Korotia, remembered for his plays, essays and work in spreading education.",
-            image: "images/people/ibrahim-khan.jpg",
+            image: "images/people/ibrahim-khan.webp",
             credit: "সংগৃহীত",
             creditLink: ""
         }
@@ -1347,7 +1347,7 @@ const TANGAIL_DATA = {
             enPriceRange: "350 - 550 BDT / kg",
             bestPlaces: "পোড়াবাড়ি বাজার মূল ঘাট ও টাঙ্গাইল পাঁচআনি বাজার",
             enBestPlaces: "Porabari Bazar Ghat & Panchani Bazar, Tangail",
-            image: "images/porabari_chomchom.jpg",
+            image: "images/porabari_chomchom.webp",
             mapQuery: "Porabari Bazar, Tangail"
         },
         {
@@ -1473,7 +1473,7 @@ const TANGAIL_DATA = {
             enPriceRange: "450 - 650 BDT / kg",
             bestPlaces: "জামুর্কি বাজার মোদক মিষ্টি পট্টি, মির্জাপুর",
             enBestPlaces: "Jamurki Bazar Modak Patti, Mirzapur",
-            image: "images/jamurki_sondesh.jpg",
+            image: "images/jamurki_sondesh.webp",
             mapQuery: "Jamurki Bazar, Mirzapur, Tangail"
         }
     ],
