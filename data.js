@@ -17,7 +17,7 @@ const TANGAIL_DATA = {
         upazilaCount: 12,
         thanaCount: 14,
         municipalityCount: 11,
-        unionCount: 118,
+        unionCount: 120,
         rivers: ["যমুনা", "ধলেশ্বরী", "লৌহজং", "বংশী", "ঝিনাই", "এলেংজানি", "খিল্লাই"],
         enRivers: ["Jamuna", "Dhaleshwari", "Louhajang", "Bangshi", "Jhinai", "Elengjani", "Khillai"],
         tagline: "নদী, চর, খাল, বিল, গজারির বন — টাঙ্গাইলের শাড়ি, তার গরবের ধন।",
@@ -164,10 +164,25 @@ const TANGAIL_DATA = {
             enName: "Tangail Sadar",
             area: "৩৩৪.২৬ বর্গ কিমি",
             enArea: "334.26 sq km",
-            unions: "১২টি ইউনিয়ন, ১টি পৌরসভা",
+            unions: "১২টি ইউনিয়ন, ১টি পৌরসভা",
             enUnions: "12 Unions, 1 Municipality",
-            highlights: "জেলা সদর, করটিয়া জমিদার বাড়ি, সন্তোষে মওলানা ভাসানীর মাজার, এমবিএসটিইউ, পোড়াবাড়ি, লৌহজং নদী পার্ক।",
-            enHighlights: "District Headquarters, Korotia Palace, Shrine of Mawlana Bhashani at Santosh, MBSTU Campus, Porabari.",
+            // [Bangla, English]
+            municipalityNames: [["টাঙ্গাইল", "Tangail"]],
+            unionNames: [["মগড়া", "Mogra"], ["গালা", "Gala"], ["ঘারিন্দা", "Gharinda"], ["করটিয়া", "Karatia"], ["সিলিমপুর", "Silimpur"], ["পোড়াবাড়ী", "Porabari"], ["দাইন্যা", "Dainna"], ["বাঘিল", "Baghil"], ["কাকুয়া", "Kakua"], ["হুগড়া", "Hugra"], ["কাতুলী", "Katuli"], ["মাহমুদনগর", "Mahmudnagar"]],
+            highlights: "করটিয়া জমিদার বাড়ি, জেলা পরিষদ কার্যালয়, টাঙ্গাইল ডিসি লেক, টাঙ্গাইল এসপি লেক, শ্রী শ্রী বড় কালীবাড়ি, মডেল মসজিদ, মনতলা, মওলানা ভাসানীর মাজার, সন্তোষ, মাভাবিপ্রবি ক্যাম্পাস।",
+            enHighlights: "Korotia Palace, Zila Parishad Office, Tangail DC Lake, Tangail SP Lake, Sri Sri Boro Kalibari, Model Mosque, Montola, Shrine of Mawlana Bhashani, Santosh, MBSTU Campus.",
+            // [Bangla, English, id of a place on this site or a map search]
+            attractions: [
+                ["করটিয়া জমিদার বাড়ি", "Korotia Palace", "korotia-zamindar-bari"],
+                ["জেলা পরিষদ কার্যালয়", "Zila Parishad Office", "Tangail Zila Parishad"],
+                ["টাঙ্গাইল ডিসি লেক", "Tangail DC Lake", "DC Lake Tangail"],
+                ["টাঙ্গাইল এসপি লেক", "Tangail SP Lake", "SP Lake Tangail"],
+                ["শ্রী শ্রী বড় কালীবাড়ি", "Sri Sri Boro Kalibari", "boro-kali-bari"],
+                ["মডেল মসজিদ", "Model Mosque", "Model Mosque Tangail Sadar"],
+                ["মনতলা", "Montola", "Montola Tangail"],
+                ["মওলানা ভাসানীর মাজার, সন্তোষ", "Shrine of Mawlana Bhashani, Santosh", "Mawlana Bhashani Mazar Santosh Tangail"],
+                ["মাভাবিপ্রবি ক্যাম্পাস", "MBSTU Campus", "Mawlana Bhashani Science and Technology University"]
+            ],
             officers: "উপজেলা নির্বাহী কর্মকর্তার (UNO) কার্যালয়",
             enOfficers: "Upazila Nirbahi Officer (UNO) Office",
             police: "টাঙ্গাইল সদর থানা: ০১৩২০-০৯৬৩৯১",
@@ -183,10 +198,21 @@ const TANGAIL_DATA = {
             enName: "Mirzapur",
             area: "৩৭৩.৮৯ বর্গ কিমি",
             enArea: "373.89 sq km",
-            unions: "১৪টি ইউনিয়ন, ১টি পৌরসভা",
+            unions: "১৪টি ইউনিয়ন, ১টি পৌরসভা",
             enUnions: "14 Unions, 1 Municipality",
-            highlights: "মহেরা জমিদার বাড়ি, কুমুদিনী কমপ্লেক্স ও হাসপাতাল, মির্জাপুর ক্যাডেট কলেজ, ভারতেশ্বরী হোমস, জামুর্কির সন্দেশ।",
+            // [Bangla, English]
+            municipalityNames: [["মির্জাপুর", "Mirzapur"]],
+            unionNames: [["মহেড়া", "Mahera"], ["জামুর্কী", "Jamurki"], ["ফতেপুর", "Fatepur"], ["বানাইল", "Banail"], ["আনাইতারা", "Anaitara"], ["ওয়ার্শী", "Warshi"], ["ভাতগ্রাম", "Bhatgram"], ["বহুরিয়া", "Bahuria"], ["গোড়াই", "Gorai"], ["আজগানা", "Ajgana"], ["তরফপুর", "Tarafpur"], ["বাঁশতৈল", "Banshtail"], ["ভাওড়া", "Bhaora"], ["লতিফপুর", "Latifpur"]],
+            highlights: "মহেরা জমিদার বাড়ি, কুমুদিনী হাসপাতাল ও কমপ্লেক্স, মির্জাপুর ক্যাডেট কলেজ, ভারতেশ্বরী হোমস, জামুর্কির সন্দেশ।",
             enHighlights: "Mohera Palace, Kumudini Hospital & Complex, Mirzapur Cadet College, Bharateswari Homes, Jamurki Sondesh.",
+            // [Bangla, English, id of a place on this site or a map search]
+            attractions: [
+                ["মহেরা জমিদার বাড়ি", "Mohera Palace", "mohera-zamindar-bari"],
+                ["কুমুদিনী হাসপাতাল ও কমপ্লেক্স", "Kumudini Hospital & Complex", "Kumudini Hospital Mirzapur"],
+                ["মির্জাপুর ক্যাডেট কলেজ", "Mirzapur Cadet College", "Mirzapur Cadet College"],
+                ["ভারতেশ্বরী হোমস", "Bharateswari Homes", "Bharateswari Homes Mirzapur"],
+                ["জামুর্কির সন্দেশ", "Jamurki Sondesh", "Jamurki Bazar Mirzapur Tangail"]
+            ],
             officers: "উপজেলা নির্বাহী কর্মকর্তার (UNO) কার্যালয়",
             enOfficers: "Upazila Nirbahi Officer (UNO) Office",
             police: "মির্জাপুর থানা: ০১৩২০-০৯৬৪৬৯",
@@ -202,10 +228,20 @@ const TANGAIL_DATA = {
             enName: "Madhupur",
             area: "৩৭০.৪৭ বর্গ কিমি",
             enArea: "370.47 sq km",
-            unions: "১১টি ইউনিয়ন, ১টি পৌরসভা",
+            unions: "১১টি ইউনিয়ন, ১টি পৌরসভা",
             enUnions: "11 Unions, 1 Municipality",
-            highlights: "মধুপুর জাতীয় উদ্যান (শালবন), দোখলা রেস্ট হাউস, আনারসের বাগান, রাবার বাগান, গারো ও কোচ আদিবাসী সংস্কৃতি।",
-            enHighlights: "Madhupur National Park (Sal Forest), Dokhla VIP Rest House, Pineapple Orchards, Rubber Gardens, Garo & Koch Culture.",
+            // [Bangla, English]
+            municipalityNames: [["মধুপুর", "Madhupur"]],
+            unionNames: [["আলোকদিয়া", "Alokdia"], ["আউশনারা", "Aushnara"], ["অরণখোলা", "Arankhola"], ["শোলাকুড়ি", "Sholakuri"], ["গোলাবাড়ী", "Golabari"], ["মির্জাবাড়ী", "Mirzabari"], ["মহিষমারা", "Mohishmara"], ["ফুলবাগচালা", "Fulbagchala"], ["বেরীবাইদ", "Beribaid"], ["কুড়ালিয়া", "Kuralia"], ["কুড়াগাছা", "Kuragachha"]],
+            highlights: "মধুপুর জাতীয় উদ্যান (শালবন), দোখলা রেস্ট হাউস, আনারসের বাগান, রাবার বাগান।",
+            enHighlights: "Madhupur National Park (Sal Forest), Dokhla Rest House, Pineapple Orchards, Rubber Gardens.",
+            // [Bangla, English, id of a place on this site or a map search]
+            attractions: [
+                ["মধুপুর জাতীয় উদ্যান (শালবন)", "Madhupur National Park (Sal Forest)", "modhupur-national-park"],
+                ["দোখলা রেস্ট হাউস", "Dokhla Rest House", "Dokhla Rest House Madhupur"],
+                ["আনারসের বাগান", "Pineapple Orchards", "Pineapple garden Madhupur Tangail"],
+                ["রাবার বাগান", "Rubber Gardens", "Rubber garden Madhupur Tangail"]
+            ],
             officers: "উপজেলা নির্বাহী কর্মকর্তার (UNO) কার্যালয়",
             enOfficers: "Upazila Nirbahi Officer (UNO) Office",
             police: "মধুপুর থানা: ০১৩২০-০৯৬৫৯৯",
@@ -221,10 +257,18 @@ const TANGAIL_DATA = {
             enName: "Dhanbari",
             area: "১২৭.৯৫ বর্গ কিমি",
             enArea: "127.95 sq km",
-            unions: "৭টি ইউনিয়ন, ১টি পৌরসভা",
+            unions: "৭টি ইউনিয়ন, ১টি পৌরসভা",
             enUnions: "7 Unions, 1 Municipality",
-            highlights: "ধনবাড়ী ঐতিহাসিক নবাব প্যালেস (রয়্যাল রিসোর্ট), প্রাচীন নবাব মসজিদ ও ৭০০ বছরের ঝাড়বাতি।",
-            enHighlights: "Historic Dhanbari Nawab Palace (Royal Resort), Ancient Nawab Mosque with 700-year-old chandelier.",
+            // [Bangla, English]
+            municipalityNames: [["ধনবাড়ী", "Dhanbari"]],
+            unionNames: [["ধোপাখালী", "Dhopakhali"], ["পাইস্কা", "Paiska"], ["মুশুদ্দি", "Mushuddi"], ["বলিভদ্র", "Balibhadra"], ["বীরতারা", "Birtara"], ["বানিয়াজান", "Baniajan"], ["যদুনাথপুর", "Jadunathpur"]],
+            highlights: "ধনবাড়ী নবাব প্যালেস, ধনবাড়ী নবাব মসজিদ।",
+            enHighlights: "Dhanbari Nawab Palace, Dhanbari Nawab Mosque.",
+            // [Bangla, English, id of a place on this site or a map search]
+            attractions: [
+                ["ধনবাড়ী নবাব প্যালেস", "Dhanbari Nawab Palace", "dhanbari-nawab-palace"],
+                ["ধনবাড়ী নবাব মসজিদ", "Dhanbari Nawab Mosque", "Dhanbari Nawab Mosque"]
+            ],
             officers: "উপজেলা নির্বাহী কর্মকর্তার (UNO) কার্যালয়",
             enOfficers: "Upazila Nirbahi Officer (UNO) Office",
             police: "ধনবাড়ী থানা: ০১৩২০-০৯৬৬২৫",
@@ -240,10 +284,19 @@ const TANGAIL_DATA = {
             enName: "Gopalpur",
             area: "১৯৩.৩৭ বর্গ কিমি",
             enArea: "193.37 sq km",
-            unions: "৭টি ইউনিয়ন, ১টি পৌরসভা",
+            unions: "৭টি ইউনিয়ন, ১টি পৌরসভা",
             enUnions: "7 Unions, 1 Municipality",
-            highlights: "বিশ্বখ্যাত ২০১ গম্বুজ মসজিদ (দক্ষিণ পাথালিয়া), খাকড়ানা প্রাচীন মসজিদ, হেমনগর জমিদার বাড়ি।",
-            enHighlights: "World-record 201 Dome Mosque (South Pathalia), Khakrana Ancient Mosque, Hemnagar Palace.",
+            // [Bangla, English]
+            municipalityNames: [["গোপালপুর", "Gopalpur"]],
+            unionNames: [["হাদিরা", "Hadira"], ["ঝাওয়াইল", "Jhawail"], ["নগদাশিমলা", "Nagda Shimla"], ["ধোপাকান্দি", "Dhopakandi"], ["আলমনগর", "Alamnagar"], ["হেমনগর", "Hemnagar"], ["মির্জাপুর", "Mirzapur"]],
+            highlights: "২০১ গম্বুজ মসজিদ, হেমনগর জমিদার বাড়ি, খাকড়ানা প্রাচীন মসজিদ।",
+            enHighlights: "201 Dome Mosque, Hemnagar Palace, Khakrana Ancient Mosque.",
+            // [Bangla, English, id of a place on this site or a map search]
+            attractions: [
+                ["২০১ গম্বুজ মসজিদ", "201 Dome Mosque", "201-gombuj-mosque"],
+                ["হেমনগর জমিদার বাড়ি", "Hemnagar Palace", "Hemnagar Zamindar Bari"],
+                ["খাকড়ানা প্রাচীন মসজিদ", "Khakrana Ancient Mosque", "Khakrana Mosque Gopalpur Tangail"]
+            ],
             officers: "উপজেলা নির্বাহী কর্মকর্তার (UNO) কার্যালয়",
             enOfficers: "Upazila Nirbahi Officer (UNO) Office",
             police: "গোপালপুর থানা: ০১৩২০-০৯৬৬৫১",
@@ -259,10 +312,20 @@ const TANGAIL_DATA = {
             enName: "Bhuapur",
             area: "২২৫.০২ বর্গ কিমি",
             enArea: "225.02 sq km",
-            unions: "৬টি ইউনিয়ন, ১টি পৌরসভা",
+            unions: "৬টি ইউনিয়ন, ১টি পৌরসভা",
             enUnions: "6 Unions, 1 Municipality",
-            highlights: "যমুনা সেতু পূর্ব সংযোগ, যমুনা নদী তীর, যমুনা রিসোর্ট, সিরাজকান্দী ঘাট।",
-            enHighlights: "Jamuna Bridge East Terminal, Jamuna Riverbank, Jamuna Resort, Sirajkandi Ghat.",
+            // [Bangla, English]
+            municipalityNames: [["ভূঞাপুর", "Bhuapur"]],
+            unionNames: [["অর্জুনা", "Arjuna"], ["গাবসারা", "Gabsara"], ["ফলদা", "Falda"], ["গোবিন্দাসী", "Gobindasi"], ["অলোয়া", "Aloa"], ["নিকরাইল", "Nikrail"]],
+            highlights: "যমুনা সেতু, যমুনা রিসোর্ট, যমুনা নদীর তীর, সিরাজকান্দী ঘাট।",
+            enHighlights: "Jamuna Bridge, Jamuna Resort, Jamuna Riverbank, Sirajkandi Ghat.",
+            // [Bangla, English, id of a place on this site or a map search]
+            attractions: [
+                ["যমুনা সেতু", "Jamuna Bridge", "bangabandhu-bridge-resort"],
+                ["যমুনা রিসোর্ট", "Jamuna Resort", "Jamuna Resort Bhuapur"],
+                ["যমুনা নদীর তীর", "Jamuna Riverbank", "Jamuna river Gobindasi Bhuapur"],
+                ["সিরাজকান্দী ঘাট", "Sirajkandi Ghat", "Sirajkandi Bhuapur Tangail"]
+            ],
             officers: "উপজেলা নির্বাহী কর্মকর্তার (UNO) কার্যালয়",
             enOfficers: "Upazila Nirbahi Officer (UNO) Office",
             police: "ভূঞাপুর থানা: ০১৩২০-০৯৬৬৭৭",
@@ -278,10 +341,20 @@ const TANGAIL_DATA = {
             enName: "Ghatail",
             area: "৪৫০.৭১ বর্গ কিমি",
             enArea: "450.71 sq km",
-            unions: "১৪টি ইউনিয়ন, ১টি পৌরসভা",
+            unions: "১৪টি ইউনিয়ন, ১টি পৌরসভা",
             enUnions: "14 Unions, 1 Municipality",
-            highlights: "সাগরদীঘি, গুপ্তবৃন্দাবন, ধলাপাড়া চৌধুরী বাড়ি প্রাচীন মসজিদ, ঘাটাইল সেনানিবাস ও গলফ ক্লাব।",
-            enHighlights: "Sagardighi Lake, Guptabrindaban, Dhalapara Ancient Mosque, Ghatail Cantonment & Golf Club.",
+            // [Bangla, English]
+            municipalityNames: [["ঘাটাইল", "Ghatail"]],
+            unionNames: [["দেউলাবাড়ী", "Deulabari"], ["ঘাটাইল", "Ghatail"], ["জামুরিয়া", "Jamuria"], ["লোকেরপাড়া", "Lokerpara"], ["আনেহলা", "Anehola"], ["দিঘলকান্দি", "Dighalkandi"], ["দিগড়", "Digar"], ["দেওপাড়া", "Deopara"], ["সন্ধানপুর", "Sandhanpur"], ["রসুলপুর", "Rasulpur"], ["ধলাপাড়া", "Dhalapara"], ["সংগ্রামপুর", "Sangrampur"], ["সাগরদিঘি", "Sagardighi"], ["লক্ষিন্দর", "Lakshindar"]],
+            highlights: "সাগরদীঘি, গুপ্তবৃন্দাবন, ধলাপাড়া চৌধুরী বাড়ি মসজিদ, ঘাটাইল সেনানিবাস।",
+            enHighlights: "Sagardighi Lake, Guptabrindaban, Dhalapara Chowdhury Bari Mosque, Ghatail Cantonment.",
+            // [Bangla, English, id of a place on this site or a map search]
+            attractions: [
+                ["সাগরদীঘি", "Sagardighi Lake", "Sagardighi Ghatail Tangail"],
+                ["গুপ্তবৃন্দাবন", "Guptabrindaban", "Guptabrindaban Ghatail Tangail"],
+                ["ধলাপাড়া চৌধুরী বাড়ি মসজিদ", "Dhalapara Chowdhury Bari Mosque", "Dhalapara Chowdhury Bari Mosque"],
+                ["ঘাটাইল সেনানিবাস", "Ghatail Cantonment", "Ghatail Cantonment"]
+            ],
             officers: "উপজেলা নির্বাহী কর্মকর্তার (UNO) কার্যালয়",
             enOfficers: "Upazila Nirbahi Officer (UNO) Office",
             police: "ঘাটাইল থানা: ০১৩২০-০৯৬৫৭৩",
@@ -297,10 +370,20 @@ const TANGAIL_DATA = {
             enName: "Kalihati",
             area: "২৯৫.৬০ বর্গ কিমি",
             enArea: "295.60 sq km",
-            unions: "১৩টি ইউনিয়ন, ২টি পৌরসভা",
+            unions: "১৩টি ইউনিয়ন, ২টি পৌরসভা",
             enUnions: "13 Unions, 2 Municipalities",
-            highlights: "বল্লা তাঁত পল্লী, এলেঙ্গা রিসোর্ট, কাদিমহামজানি মাজার শরীফ, কালিহাতী আর এস হাই স্কুল।",
-            enHighlights: "Balla Handloom Village, Elenga Resorts, Kadimhamzani Mazar Sharif, Charana Beel.",
+            // [Bangla, English]
+            municipalityNames: [["কালিহাতী", "Kalihati"], ["এলেঙ্গা", "Elenga"]],
+            unionNames: [["কোকডহরা", "Kokdahara"], ["গোহালিয়াবাড়ী", "Gohaliabari"], ["দশকিয়া", "Dashkia"], ["বীরবাসিন্দা", "Birbasinda"], ["দুর্গাপুর", "Durgapur"], ["নাগবাড়ী", "Nagbari"], ["নারান্দিয়া", "Narandia"], ["পাইকড়া", "Paikora"], ["পারখী", "Parkhi"], ["বল্লা", "Balla"], ["বাংড়া", "Bangra"], ["সল্লা", "Salla"], ["সহদেবপুর", "Sahadebpur"]],
+            highlights: "বল্লা তাঁত পল্লী, এলেঙ্গা রিসোর্ট, এলেঙ্গা শিব মন্দির, কদিমহামজানী মাজার শরীফ।",
+            enHighlights: "Balla Handloom Village, Elenga Resort, Elenga Shib Temple, Kadimhamzani Mazar Sharif.",
+            // [Bangla, English, id of a place on this site or a map search]
+            attractions: [
+                ["বল্লা তাঁত পল্লী", "Balla Handloom Village", "Balla Bazar Kalihati Tangail"],
+                ["এলেঙ্গা রিসোর্ট", "Elenga Resort", "Elenga Resort Tangail"],
+                ["এলেঙ্গা শিব মন্দির", "Elenga Shib Temple", "elenga-shib-mandir"],
+                ["কদিমহামজানী মাজার শরীফ", "Kadimhamzani Mazar Sharif", "Kadimhamzani Kalihati Tangail"]
+            ],
             officers: "উপজেলা নির্বাহী কর্মকর্তার (UNO) কার্যালয়",
             enOfficers: "Upazila Nirbahi Officer (UNO) Office",
             police: "কালিহাতী থানা: ০১৩২০-০৯৬৫৪৭",
@@ -316,10 +399,20 @@ const TANGAIL_DATA = {
             enName: "Nagarpur",
             area: "২৬৬.৮৪ বর্গ কিমি",
             enArea: "266.84 sq km",
-            unions: "১২টি ইউনিয়ন",
+            unions: "১২টি ইউনিয়ন",
             enUnions: "12 Unions",
-            highlights: "পাকুটিয়া জমিদার বাড়ি, নাগরপুর চৌধুরী বাড়ি, উপেন্দ্র সরোবর (বারো শিবালয়), গয়হাটা ঐতিহাসিক মঠ।",
-            enHighlights: "Pakutia Palace, Nagarpur Chowdhury Bari, Upendra Sarobar (12 Shibaloy Temples), Gayhata Math.",
+            // [Bangla, English]
+            municipalityNames: [],
+            unionNames: [["ভারড়া", "Bharra"], ["সহবতপুর", "Sahabatpur"], ["গয়হাটা", "Gayhata"], ["সলিমাবাদ", "Salimabad"], ["নাগরপুর", "Nagarpur"], ["মামুদনগর", "Mamudnagar"], ["মোকনা", "Mokna"], ["পাকুটিয়া", "Pakutia"], ["বেকড়া আটগ্রাম", "Bekra Atgram"], ["ধুবড়িয়া", "Dhubaria"], ["ভাদ্রা", "Bhadra"], ["দপ্তিয়র", "Daptiar"]],
+            highlights: "পাকুটিয়া জমিদার বাড়ি, নাগরপুর চৌধুরী বাড়ি, উপেন্দ্র সরোবর (বারো শিবালয়), গয়হাটা মঠ।",
+            enHighlights: "Pakutia Palace, Nagarpur Chowdhury Bari, Upendra Sarobar (12 Shibaloy), Gayhata Math.",
+            // [Bangla, English, id of a place on this site or a map search]
+            attractions: [
+                ["পাকুটিয়া জমিদার বাড়ি", "Pakutia Palace", "pakutia-zamindar-bari"],
+                ["নাগরপুর চৌধুরী বাড়ি", "Nagarpur Chowdhury Bari", "Nagarpur Chowdhury Bari Tangail"],
+                ["উপেন্দ্র সরোবর (বারো শিবালয়)", "Upendra Sarobar (12 Shibaloy)", "baro-shibaloy-mandir"],
+                ["গয়হাটা মঠ", "Gayhata Math", "Gayhata Math Nagarpur Tangail"]
+            ],
             officers: "উপজেলা নির্বাহী কর্মকর্তার (UNO) কার্যালয়",
             enOfficers: "Upazila Nirbahi Officer (UNO) Office",
             police: "নাগরপুর থানা: ০১৩২০-০৯৬৪৪৩",
@@ -335,10 +428,20 @@ const TANGAIL_DATA = {
             enName: "Delduar",
             area: "১৮৪.৫৪ বর্গ কিমি",
             enArea: "184.54 sq km",
-            unions: "৮টি ইউনিয়ন",
+            unions: "৮টি ইউনিয়ন",
             enUnions: "8 Unions",
-            highlights: "আতিয়া ঐতিহাসিক মসজিদ (১৬০৯ খ্রি.), দেলদুয়ার জমিদার বাড়ি, এলাসিন ধলেশ্বরী সেতু।",
-            enHighlights: "Historic Atiya Mosque (1609 AD), Delduar Palace, Elasin Dhaleshwari Bridge.",
+            // [Bangla, English]
+            municipalityNames: [],
+            unionNames: [["দেউলী", "Deuli"], ["লাউহাটি", "Lauhati"], ["পাথরাইল", "Pathrail"], ["দেলদুয়ার", "Delduar"], ["ফাজিলহাটি", "Fazilhati"], ["এলাসিন", "Elasin"], ["আটিয়া", "Atia"], ["ডুবাইল", "Dubail"]],
+            highlights: "আতিয়া মসজিদ, দেলদুয়ার জমিদার বাড়ি, এলাসিন ধলেশ্বরী সেতু, পাথরাইল তাঁত পল্লী।",
+            enHighlights: "Atiya Mosque, Delduar Palace, Elasin Dhaleshwari Bridge, Pathrail Handloom Village.",
+            // [Bangla, English, id of a place on this site or a map search]
+            attractions: [
+                ["আতিয়া মসজিদ", "Atiya Mosque", "atiya-mosque"],
+                ["দেলদুয়ার জমিদার বাড়ি", "Delduar Palace", "Delduar Zamindar Bari"],
+                ["এলাসিন ধলেশ্বরী সেতু", "Elasin Dhaleshwari Bridge", "Elasin Bridge Delduar Tangail"],
+                ["পাথরাইল তাঁত পল্লী", "Pathrail Handloom Village", "Pathrail Bazar Delduar Tangail"]
+            ],
             officers: "উপজেলা নির্বাহী কর্মকর্তার (UNO) কার্যালয়",
             enOfficers: "Upazila Nirbahi Officer (UNO) Office",
             police: "দেলদুয়ার থানা: ০১৩২০-০৯৬৪১৭",
@@ -354,10 +457,18 @@ const TANGAIL_DATA = {
             enName: "Basail",
             area: "১৫৭.৭৮ বর্গ কিমি",
             enArea: "157.78 sq km",
-            unions: "৪টি ইউনিয়ন, ১টি পৌরসভা",
-            enUnions: "4 Unions, 1 Municipality",
-            highlights: "বাসুলিয়া (চাপড়া বিলের প্রাকৃতিক সৌন্দর্য ও হিজল বাগান), আইসরা প্রাচীন বটবৃক্ষ।",
-            enHighlights: "Basulia (Chapra Beel wetland scenery & Hijol forest), Ancient Banyan Tree of Aisra.",
+            unions: "৬টি ইউনিয়ন, ১টি পৌরসভা",
+            enUnions: "6 Unions, 1 Municipality",
+            // [Bangla, English]
+            municipalityNames: [["বাসাইল", "Basail"]],
+            unionNames: [["বাসাইল", "Basail"], ["কাঞ্চনপুর", "Kanchanpur"], ["হাবলা", "Habla"], ["কাশিল", "Kashil"], ["ফুলকি", "Fulki"], ["কাউলজানী", "Kauljani"]],
+            highlights: "বাসুলিয়া (চাপড়া বিল), আইসরার প্রাচীন বটগাছ।",
+            enHighlights: "Basulia (Chapra Beel), Ancient Banyan Tree of Aisra.",
+            // [Bangla, English, id of a place on this site or a map search]
+            attractions: [
+                ["বাসুলিয়া (চাপড়া বিল)", "Basulia (Chapra Beel)", "basulia-chapra-beel"],
+                ["আইসরার প্রাচীন বটগাছ", "Ancient Banyan Tree of Aisra", "Aisra Basail Tangail"]
+            ],
             officers: "উপজেলা নির্বাহী কর্মকর্তার (UNO) কার্যালয়",
             enOfficers: "Upazila Nirbahi Officer (UNO) Office",
             police: "বাসাইল থানা: ০১৩২০-০৯৬৪৯৫",
@@ -373,10 +484,19 @@ const TANGAIL_DATA = {
             enName: "Sakhipur",
             area: "৪২৯.০২ বর্গ কিমি",
             enArea: "429.02 sq km",
-            unions: "৮টি ইউনিয়ন, ১টি পৌরসভা",
-            enUnions: "8 Unions, 1 Municipality",
-            highlights: "বহেড়াতৈল মুক্তিযোদ্ধা স্মৃতিসৌধ, ড্রাগন ফলের বিস্তীর্ণ বাগান, শাল গজারির পাহাড়ি উপত্যকা।",
-            enHighlights: "Boheratoil Liberation War Monument, Dragon Fruit Orchards, Rolling Sal Forest Hills.",
+            unions: "১০টি ইউনিয়ন, ১টি পৌরসভা",
+            enUnions: "10 Unions, 1 Municipality",
+            // [Bangla, English]
+            municipalityNames: [["সখীপুর", "Sakhipur"]],
+            unionNames: [["কাকড়াজান", "Kakrajan"], ["বহেড়াতৈল", "Baheratoil"], ["গজারিয়া", "Gajaria"], ["যাদবপুর", "Jadabpur"], ["হাতীবান্ধা", "Hatibandha"], ["কালিয়া", "Kalia"], ["দাড়িয়াপুর", "Dariapur"], ["বহুরিয়া", "Bahuria"], ["বড়চওনা", "Barachowna"], ["হতেয়া রাজাবাড়ী", "Hateya Rajabari"]],
+            highlights: "বহেড়াতৈল মুক্তিযুদ্ধ স্মৃতিসৌধ, ড্রাগন ফলের বাগান, শাল-গজারির বন।",
+            enHighlights: "Baheratoil Liberation War Monument, Dragon Fruit Orchards, Sal Forest Hills.",
+            // [Bangla, English, id of a place on this site or a map search]
+            attractions: [
+                ["বহেড়াতৈল মুক্তিযুদ্ধ স্মৃতিসৌধ", "Baheratoil Liberation War Monument", "Baheratoil Sakhipur Tangail"],
+                ["ড্রাগন ফলের বাগান", "Dragon Fruit Orchards", "Dragon fruit garden Sakhipur Tangail"],
+                ["শাল-গজারির বন", "Sal Forest Hills", "Sal forest Sakhipur Tangail"]
+            ],
             officers: "উপজেলা নির্বাহী কর্মকর্তার (UNO) কার্যালয়",
             enOfficers: "Upazila Nirbahi Officer (UNO) Office",
             police: "সখীপুর থানা: ০১৩২০-০৯৬৫২১",
@@ -1504,7 +1624,7 @@ const TANGAIL_DATA = {
                 staff: "প্রশাসনিক কর্মকর্তা, সাঁট মুদ্রাক্ষরিক, প্রসেস সার্ভার",
                 enStaff: "Administrative Officer, Typist, Process Server",
                 services: "টাঙ্গাইলের ১১টি পৌরসভা ও ১১৮টি ইউনিয়ন পরিষদের কার্যক্রম তদারকি, গ্রাম আদালত ও স্থানীয় সরকার বাজেট অনুমোদন।",
-                enServices: "Inspection of 11 municipalities and 118 union parishads, village courts, and local government grants."
+                enServices: "Inspection of 11 municipalities and 120 union parishads, village courts, and local government grants."
             },
             {
                 id: "ndc-nejarat",
