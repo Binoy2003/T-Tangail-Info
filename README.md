@@ -32,6 +32,7 @@ T-Tangail Info একটি দ্বিভাষিক ওয়েবসাই
 | 🎓 শিক্ষা ও ব্যক্তিত্ব | ৮টি শিক্ষা প্রতিষ্ঠান ও ৬ জন বরেণ্য ব্যক্তি |
 | 📊 জনশুমারি ২০২২ | জনসংখ্যা, শিক্ষার হার ও অন্যান্য পরিসংখ্যান |
 | 💼 জব ও নোটিশ | নিয়োগ তথ্য ও অফিসিয়াল ওয়েবসাইটের লিংক |
+| 📰 সামাজিক যোগাযোগ মাধ্যম | টাঙ্গাইলের ফেসবুক পেজ, গ্রুপ, পত্রিকা ও নিউজ পোর্টালের লিংক |
 | 🤖 প্রশ্নোত্তর বট | সাইটের নিজস্ব তথ্যভান্ডার থেকে তাৎক্ষণিক উত্তর |
 
 এছাড়া আছে বাংলা ও ইংরেজি ভাষা বদল, লাইভ সার্চ, ডার্ক মোড এবং মোবাইল উপযোগী ডিজাইন।
@@ -111,6 +112,7 @@ T-Tangail Info is a bilingual (Bangla and English) website about Tangail Distric
 - The district's four GI products and its famous sweet shops
 - A directory of the Deputy Commissioner's Office and emergency contacts
 - Education, notable people, Census 2022 figures and a job list that updates itself
+- Links to Tangail Facebook pages, groups, newspapers and news portals
 - Live search, dark mode and a question-and-answer bot that replies from the site's own data
 
 To run it, open `index.html` in a browser, or run `node serve.js` and visit `http://localhost:5050`. The Telegram bot in `TangailBot/` needs a `BOT_TOKEN` in a `.env` file; its main menu works today and detailed content is still being added.
