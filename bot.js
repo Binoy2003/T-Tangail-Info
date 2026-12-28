@@ -368,7 +368,9 @@ const generateBotReply = (() => {
         upazila(u, facet, en) {
             const text = {
                 area: `${en ? "Area" : "আয়তন"}: **${pick(u, "area", en)}**`,
-                unions: pick(u, "unions", en),
+                unions: lines(`**${pick(u, "unions", en)}**`, "", list([["municipalityNames", en ? "Municipality" : "পৌরসভা"], ["unionNames", en ? "Unions" : "ইউনিয়ন"]]
+                    .filter(([key]) => u[key].length)
+                    .map(([key, label]) => `${label}: ${u[key].map(names => names[en ? 1 : 0]).join(", ")}`))),
                 phone: `${en ? "Police station" : "থানা"}: ${pick(u, "police", en)}`,
                 location: en ? "An upazila of Tangail District, Dhaka Division." : "ঢাকা বিভাগের টাঙ্গাইল জেলার একটি উপজেলা।",
                 history: pick(u, "desc", en)
@@ -377,7 +379,7 @@ const generateBotReply = (() => {
             if (facet) return text[facet] || null;
             return lines(pick(u, "desc", en), "", list([
                 text.area,
-                `${en ? "Unions" : "ইউনিয়ন ও পৌরসভা"}: ${text.unions}`,
+                `${en ? "Unions" : "ইউনিয়ন ও পৌরসভা"}: ${pick(u, "unions", en)}`,
                 `${en ? "Highlights" : "প্রধান আকর্ষণ"}: ${pick(u, "highlights", en)}`,
                 text.phone,
                 `${en ? "Health" : "স্বাস্থ্যসেবা"}: ${pick(u, "hospital", en)}`
