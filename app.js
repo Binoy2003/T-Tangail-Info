@@ -22,6 +22,7 @@ const TRANSLATIONS = {
         nav_upazila: "উপজেলা",
         nav_admin: "জেলা প্রশাসন",
         mobile_nav_admin: "🏛️ জেলা প্রশাসন (ডিসি অফিস)",
+        admin_more: "সব শাখা দেখুন",
         sec_admin_tag: "প্রশাসনিক বাতায়ন ও নাগরিক সেবা",
         sec_admin_title: "জেলা প্রশাসন টাঙ্গাইল • জেলা প্রশাসকের কার্যালয় (DC Office)",
         sec_admin_desc: 'জেলা প্রশাসকের কার্যালয়ের শাখা, কক্ষ নম্বর, দায়িত্বপ্রাপ্ত কর্মকর্তা ও নাগরিক সেবার তথ্য এক তালিকায়।',
@@ -175,6 +176,7 @@ const TRANSLATIONS = {
         nav_upazila: "Upazilas",
         nav_admin: "District Admin",
         mobile_nav_admin: "🏛️ District Administration (DC Office)",
+        admin_more: "Show all branches",
         sec_admin_tag: "Civic Services & District Administration",
         sec_admin_title: "District Administration Tangail • DC Office Directory",
         sec_admin_desc: 'Branches, room numbers, designated officers and citizen services of the Deputy Commissioner\'s Office in one directory.',
@@ -2341,6 +2343,11 @@ function renderAdministration(filterCategory = 'all', searchQuery = '') {
         countEl.innerText = isEn ? `${branches.length} Branches Displayed` : `${branches.length}টি শাখা প্রদর্শিত হচ্ছে`;
     }
 
+    // Phones and tablets show cards: the full list starts shortened, a search or category shows every match
+    const shorten = !showEveryBranch && filterCategory === "all" && !searchQuery.trim();
+    tableBody.classList.toggle("is-short", shorten);
+    document.getElementById("admin-more").classList.toggle("hidden", !shorten);
+
     if (branches.length === 0) {
         tableBody.innerHTML = `
             <tr>
@@ -2418,6 +2425,12 @@ function renderAdministration(filterCategory = 'all', searchQuery = '') {
     }).join('');
 
     lucide.createIcons();
+}
+
+let showEveryBranch = false;
+function showAllBranches() {
+    showEveryBranch = true;
+    renderAdministration(currentAdminCategory, document.getElementById("admin-search-input")?.value || "");
 }
 
 function filterAdminCategory(category) {

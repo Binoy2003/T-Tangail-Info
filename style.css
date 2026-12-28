@@ -302,3 +302,18 @@ html:has(#detail-modal:not(.hidden)) {
     border: 1px solid rgba(255, 255, 255, 0.25);
     box-shadow: 0 18px 40px -18px rgba(6, 95, 70, 0.7), inset 0 1px 0 rgba(255, 255, 255, 0.25);
 }
+
+/* District office directory: a table on desktop, cards on phones and tablets */
+@media screen and (max-width: 1023px) {
+    .admin-table, .admin-table tbody { display: block; }
+    .admin-table thead { display: none; }
+    .admin-table tbody { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 19rem), 1fr)); gap: 0.75rem; padding: 0.75rem; }
+    .admin-table tr { display: flex; flex-direction: column; gap: 0.5rem; padding: 0.875rem; border: 1px solid rgba(148, 163, 184, 0.35) !important; border-radius: 1rem; }
+    .admin-table td { display: block; padding: 0; border: 0; max-width: none; }
+    .admin-table td:nth-child(3) { order: -1; }
+    .admin-table td:nth-child(1):not([colspan]), .admin-table td:nth-child(6) { display: none; }
+    .admin-table td:nth-child(5) a { min-height: 2.25rem; font-size: 0.875rem; }
+    .admin-table td:nth-child(7) { margin-top: auto; }
+    .admin-table td:nth-child(7) button { width: 100%; min-height: 2.5rem; }
+    .admin-table tbody.is-short tr:nth-child(n + 7) { display: none; }
+}

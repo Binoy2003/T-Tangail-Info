@@ -433,8 +433,8 @@
                         </div>
                         <div>
                             <div class="font-bold text-sm sm:text-base flex items-center gap-2">
-                                <span class="font-mono">Tangail_DC_Office_Directory.xlsx</span>
-                                <span class="text-[10px] bg-emerald-500/30 text-emerald-200 border border-emerald-400/30 px-2 py-0.5 rounded-full font-sans font-medium" data-i18n="admin_sheet_badge">ডিসি অফিস ডিরেক্টরি</span>
+                                <span class="font-mono break-all">Tangail_DC_Office_Directory.xlsx</span>
+                                <span class="hidden sm:inline text-[10px] bg-emerald-500/30 text-emerald-200 border border-emerald-400/30 px-2 py-0.5 rounded-full font-sans font-medium" data-i18n="admin_sheet_badge">ডিসি অফিস ডিরেক্টরি</span>
                             </div>
                             <p class="text-[11px] text-emerald-200/80" data-i18n="admin_sheet_sub">১৮টি সক্রিয় শাখা • কক্ষ নম্বর • কর্মকর্তা ও কর্মচারী তালিকা</p>
                         </div>
@@ -477,7 +477,7 @@
 
                 <!-- EXCEL SPREADSHEET TABLE GRID -->
                 <div class="overflow-x-auto">
-                    <table class="w-full text-left text-xs sm:text-sm border-collapse">
+                    <table class="admin-table w-full text-left text-xs sm:text-sm border-collapse">
                         <thead>
                             <tr class="bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 font-bold border-b border-slate-200 dark:border-slate-700">
                                 <th class="py-3 px-3.5 w-12 text-center border-r border-slate-200 dark:border-slate-700/60 font-mono text-slate-400">#</th>
@@ -495,12 +495,16 @@
                     </table>
                 </div>
 
+                <div id="admin-more" class="lg:hidden p-4 text-center border-t border-slate-200 dark:border-slate-800">
+                    <button onclick="showAllBranches()" class="jobs-tab" data-i18n="admin_more">সব শাখা দেখুন</button>
+                </div>
+
                 <!-- EXCEL FOOTER STATUS BAR -->
                 <div class="px-4 py-2.5 bg-slate-100 dark:bg-slate-800 border-t border-slate-200 dark:border-slate-700 flex flex-wrap items-center justify-between text-[11px] text-slate-500 dark:text-slate-400 font-mono">
                     <div class="flex items-center gap-3">
                         <span class="inline-flex items-center gap-1.5"><span class="w-2 h-2 rounded-full bg-emerald-500"></span> <span id="admin-row-count">১৮টি শাখা লোড হয়েছে</span></span>
-                        <span>•</span>
-                        <span data-i18n="admin_table_hint">💡 যেকোনো শাখায় ক্লিক করে পূর্ণাঙ্গ কর্মচারী ও সেবার তালিকা দেখুন</span>
+                        <span class="hidden sm:inline">•</span>
+                        <span class="hidden sm:inline" data-i18n="admin_table_hint">💡 যেকোনো শাখায় ক্লিক করে পূর্ণাঙ্গ কর্মচারী ও সেবার তালিকা দেখুন</span>
                     </div>
                     <div>
                         <span>কোর্ট রোড, টাঙ্গাইল • জেলা প্রশাসন বাতায়ন</span>
