@@ -53,6 +53,13 @@ T-Tangail Info টাঙ্গাইল জেলার একটি দ্ব�
 | 📲 ট্যাবলেট | দুই থেকে তিন কলামের কার্ড, ভাঁজ করা মেনু |
 | 🖥️ ডেস্কটপ | চার কলামের কার্ড, উপরে পুরো মেনু, ডিসি অফিসের পূর্ণ টেবিল |
 
+### অ্যানিমেশন ও 3D ইফেক্ট
+
+- স্ক্রল করলে প্রতিটি সেগমেন্ট আলাদা 3D ভঙ্গিতে আসে, পেছনের গ্লাস আইকন ও আলো আলাদা গতিতে নড়ে
+- কার্ডে মাউস রাখলে বা আঙুল চাপলে কার্ড সেদিকে হেলে ও কাচের মতো ঝলকায়
+- উপরের মেনুতে স্ক্রলের অগ্রগতি ও এখনকার সেগমেন্ট দেখা যায়
+- ডিভাইসে "Reduce motion" চালু থাকলে অ্যানিমেশন বন্ধ থাকে
+
 ## কীভাবে চালাবেন
 
 **সরাসরি:** `index.html` ফাইলটি ব্রাউজারে খুলুন। ডিজাইন ও আইকন লোড হতে ইন্টারনেট লাগবে।
@@ -102,6 +109,8 @@ app.js            সার্চ, ভাষা, পপআপ ও সেকশ�
 bot.js            AI বন্ধ থাকলে সাইটের তথ্য থেকে উত্তর
 data.js           টাঙ্গাইলের সব তথ্য (বাংলা ও ইংরেজি)
 style.css         ডিজাইন
+motion.css        3D ও গ্লাস ইফেক্টের ডিজাইন
+motion.js         স্ক্রল, হোভার ও টাচের অ্যানিমেশন
 tailwind.css      তৈরি করা CSS। ক্লাস বদলালে চালান: npm install, তারপর npm run build:css
 images/           ছবি
 chat.js           চ্যাট উইন্ডো
@@ -135,7 +144,7 @@ T-Tangail Info is a bilingual (Bangla and English) website about Tangail Distric
 - **Social media and news:** Facebook pages, groups, newspapers and news portals
 - **Assistant:** answers questions about Tangail and suggests maps and links
 
-The layout adapts to phones, tablets and desktops, and there is a dark mode.
+The layout adapts to phones, tablets and desktops, and there is a dark mode. Sections arrive in 3D while scrolling and cards tilt like glass under the mouse or finger; visitors who prefer reduced motion get a still page.
 
 To run it, open `index.html` in a browser, or run `node serve.js` and visit `http://localhost:5050`. The Telegram bot in `TangailBot/` needs a `BOT_TOKEN` in a `.env` file; its main menu works today and detailed content is still being added.
 
