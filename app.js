@@ -124,15 +124,16 @@ const TRANSLATIONS = {
         sec_jobs_tag: "ক্যারিয়ার ও বিজ্ঞপ্তি",
         sec_jobs_title: "টাঙ্গাইল জব ও নোটিশ পোর্টাল",
         sec_jobs_desc: 'জেলার বিভিন্ন প্রতিষ্ঠানের নিয়োগ তথ্য ও অফিসিয়াল ওয়েবসাইটের লিংক। আবেদনের আগে মূল বিজ্ঞপ্তি দেখে নিন।',
-        sec_bot_tag: "ইন্টারেক্টিভ নলেজ বট",
+        sec_bot_tag: "AI সহকারী",
         sec_bot_title: "T-Tangail Info-কে যে কোনো প্রশ্ন করুন",
-        sec_bot_desc: 'টাঙ্গাইলের ইতিহাস, খাবার, উপজেলা, দর্শনীয় স্থান বা জরুরি নম্বর সম্পর্কে প্রশ্ন লিখুন, সঙ্গে সঙ্গে উত্তর পান।',
+        sec_bot_desc: 'টাঙ্গাইল বা অন্য যেকোনো বিষয়ে প্রশ্ন লিখুন। ম্যাপের লোকেশন আর ওয়েবসাইটের লিংকও চাইতে পারেন।',
         chat_header_title: "T-Tangail Info AI",
-        chat_header_status: "অনলাইন • তাৎক্ষণিক উত্তর প্রদানকারী",
+        chat_header_status: "AI সহকারী • ইন্টারনেট থেকেও তথ্য খোঁজে",
         chat_welcome_title: "আসসালামু আলাইকুম! 👋",
-        chat_welcome_msg: "আমি <strong>T-Tangail Info</strong>। টাঙ্গাইল জেলার যেকোনো স্থান, খাবার, উপজেলা বা জরুরি সেবা সম্পর্কে আমাকে প্রশ্ন করতে পারেন।",
+        chat_welcome_msg: "আমি <strong>T-Tangail Info</strong>। টাঙ্গাইলের স্থান, খাবার, উপজেলা, জরুরি সেবা বা অন্য যেকোনো বিষয়ে আমাকে প্রশ্ন করতে পারেন।",
         chat_welcome_sub: "নিচে দেওয়া যেকোনো প্রশ্নে ক্লিক করে সরাসরি উত্তর দেখতে পারেন:",
-        chat_input_placeholder: "টাঙ্গাইল সম্পর্কে আপনার প্রশ্ন লিখুন...",
+        chat_input_placeholder: "যেকোনো প্রশ্ন লিখুন...",
+        chat_note: "AI ভুল করতে পারে, গুরুত্বপূর্ণ তথ্য যাচাই করে নিন। ব্যক্তিগত তথ্য লিখবেন না।",
         bot_chip_chomchom: "🍬 চমচমের ইতিহাস ও সেরা দোকান",
         bot_chip_joykali: "🏪 জয়কালী ও গোপাল মিষ্টান্ন",
         bot_chip_tube_doi: "🥛 ইনটুর টিউব দই",
@@ -271,15 +272,16 @@ const TRANSLATIONS = {
         sec_jobs_tag: "Career & Notices",
         sec_jobs_title: "Tangail Job & Notice Portal",
         sec_jobs_desc: 'Recruitment information and official website links for institutions in the district. Check the original circular before applying.',
-        sec_bot_tag: "Interactive Knowledge Bot",
+        sec_bot_tag: "AI assistant",
         sec_bot_title: "Ask Anything to T-Tangail Info AI",
-        sec_bot_desc: 'Ask about Tangail\'s history, food, upazilas, attractions or emergency numbers and get an instant answer.',
+        sec_bot_desc: 'Ask about Tangail or anything else. You can also ask for map locations and website links.',
         chat_header_title: "T-Tangail Info AI",
-        chat_header_status: "Online • Instant Knowledge Assistant",
+        chat_header_status: "AI assistant • Can also search the web",
         chat_welcome_title: "Welcome! 👋",
-        chat_welcome_msg: "I am <strong>T-Tangail Info</strong>. Ask me anything about Tangail\'s history, famous food, upazilas, tourist sites, or emergency services.",
+        chat_welcome_msg: "I am <strong>T-Tangail Info</strong>. Ask me about Tangail's places, food, upazilas and emergency services, or about anything else.",
         chat_welcome_sub: "Click any suggested prompt below or type your own question:",
-        chat_input_placeholder: "Ask your question about Tangail here...",
+        chat_input_placeholder: "Ask any question...",
+        chat_note: "AI can make mistakes, so check important facts. Don't enter personal information.",
         bot_chip_chomchom: "🍬 Porabari Chomchom History",
         bot_chip_joykali: "🏪 Joykali & Gopal Confectioneries",
         bot_chip_tube_doi: "🥛 Intu\'s Famous Tube Yogurt",
@@ -1085,29 +1087,6 @@ function handleSearchSelect(index) {
 // ==========================================
 // 7. T-TANGAIL INFO CHAT ENGINE (100% BILINGUAL)
 // ==========================================
-function setupChatBot() {
-    const form = document.getElementById("chat-form");
-    const input = document.getElementById("chat-input");
-
-    if (!form || !input) return;
-
-    form.addEventListener("submit", (e) => {
-        e.preventDefault();
-        const text = input.value.trim();
-        if (!text) return;
-
-        appendUserMessage(text);
-        input.value = "";
-
-        showTypingIndicator();
-        setTimeout(() => {
-            removeTypingIndicator();
-            const reply = generateBotReply(text);
-            appendBotMessage(reply);
-        }, 500);
-    });
-}
-
 function sendSmartPrompt(promptBn, promptEn) {
     const text = (currentLang === "en") ? promptEn : promptBn;
     sendPresetPrompt(text);
@@ -1376,36 +1355,6 @@ function appendUserMessage(text) {
     chatContainer.scrollTop = chatContainer.scrollHeight;
 }
 
-function appendBotMessage(text) {
-    const chatContainer = document.getElementById("chat-messages");
-    if (!chatContainer) return;
-    const isEn = (currentLang === "en");
-
-    let formatted = escapeHTML(text)
-        .replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>')
-        .replace(/\n/g, '<br>');
-
-    const div = document.createElement("div");
-    div.className = "flex items-start gap-3";
-    div.innerHTML = `
-        <div class="w-8 h-8 rounded-full bg-emerald-100 dark:bg-emerald-900 text-emerald-700 dark:text-emerald-300 flex items-center justify-center text-sm shrink-0">
-            🤖
-        </div>
-        <div class="bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-2xl rounded-tl-sm p-4 text-sm text-slate-800 dark:text-slate-100 shadow-sm max-w-[85%]">
-            <p class="leading-relaxed">${formatted}</p>
-            <div class="mt-2.5 pt-2 border-t border-slate-100 dark:border-slate-700/60 flex items-center justify-between text-[11px] text-slate-400">
-                <span>T-Tangail Info AI</span>
-                <button onclick="copyToClipboard('${escapeHTML(text).replace(/'/g, "\\'")}')" class="hover:text-emerald-500 flex items-center gap-1 transition">
-                    <i data-lucide="copy" class="w-3 h-3"></i> ${isEn ? "Copy" : "কপি করুন"}
-                </button>
-            </div>
-        </div>
-    `;
-    chatContainer.appendChild(div);
-    chatContainer.scrollTop = chatContainer.scrollHeight;
-    lucide.createIcons();
-}
-
 function showTypingIndicator() {
     const chatContainer = document.getElementById("chat-messages");
     if (!chatContainer) return;
@@ -1435,6 +1384,7 @@ function removeTypingIndicator() {
 }
 
 function clearChatHistory() {
+    resetChat();
     const chatContainer = document.getElementById("chat-messages");
     if (!chatContainer) return;
     const isEn = (currentLang === "en");
@@ -1446,7 +1396,7 @@ function clearChatHistory() {
             </div>
             <div class="bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-2xl rounded-tl-sm p-4 text-sm text-slate-800 dark:text-slate-100 shadow-sm max-w-[85%]">
                 <p class="font-semibold text-emerald-700 dark:text-emerald-400 mb-1">${isEn ? "Chat history reset!" : "চ্যাট হিস্ট্রি রিসেট করা হয়েছে!"}</p>
-                <p>${isEn ? "You can ask any new question regarding Tangail district." : "নতুন করে টাঙ্গাইল জেলা সম্পর্কিত যেকোনো প্রশ্ন করতে পারেন।"}</p>
+                <p>${isEn ? "You can ask any new question." : "নতুন করে যেকোনো প্রশ্ন করতে পারেন।"}</p>
             </div>
         </div>
     `;

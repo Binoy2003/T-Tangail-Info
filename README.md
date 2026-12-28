@@ -48,6 +48,12 @@ node serve.js
 
 তারপর ব্রাউজারে খুলুন: `http://localhost:5050`
 
+### AI চ্যাট
+
+চ্যাটের উত্তর দেয় Claude, Vercel AI Gateway-এর মাধ্যমে। Vercel-এ হোস্ট করলে আলাদা API key লাগে না, প্রজেক্টের AI Gateway ক্রেডিট থেকে খরচ হয়। টাঙ্গাইলের তথ্য আসে `data.js` থেকে, সাম্প্রতিক তথ্য ওয়েব সার্চ থেকে। AI না পাওয়া গেলে সাইটের সংরক্ষিত উত্তর দেখানো হয়।
+
+ঐচ্ছিক Environment Variables: `CHAT_MODEL` (ডিফল্ট `anthropic/claude-haiku-5.5`) এবং `AI_GATEWAY_API_KEY`।
+
 ### Vercel-এ হোস্ট করা
 
 লাইভ লিংক: https://t-tangail-info.vercel.app
@@ -79,6 +85,8 @@ app.js            সার্চ, ভাষা, পপআপ ও প্রশ�
 data.js           টাঙ্গাইলের সব তথ্য (বাংলা ও ইংরেজি)
 style.css         ডিজাইন
 images/           ছবি
+chat.js           চ্যাট উইন্ডো
+api/chat.mjs      AI চ্যাটের সার্ভার কোড (Vercel Function)
 serve.js          লোকাল সার্ভার (Node.js)
 serve.py          লোকাল সার্ভার (Python)
 vercel.json       Vercel হোস্টিং সেটিংস

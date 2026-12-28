@@ -1,0 +1,13 @@
+{
+  "name": "t-tangail-info",
+  "private": true,
+  "scripts": {
+    "start": "node serve.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.25.0"
+  }
+}
