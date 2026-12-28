@@ -1,15 +1,17 @@
 <div align="center">
 
-# 🏛️ T-Tangail Info
+<img src="images/logo.svg" alt="T-Tangail Info লোগো" width="110">
+
+# T-Tangail Info
 
 **টাঙ্গাইল জেলার ডিজিটাল তথ্য বাতায়ন**<br>
 The digital information portal of Tangail District, Bangladesh
 
-[![Website](https://img.shields.io/badge/Website-Live-047857)](https://binoy2003.github.io/T-Tangail-Info/)
+[![Website](https://img.shields.io/badge/Website-Live-047857)](https://t-tangail-info.vercel.app)
 ![Version](https://img.shields.io/badge/Version-1.1.0-d97706)
 ![Language](https://img.shields.io/badge/Language-বাংলা%20%7C%20English-0f766e)
 
-[ওয়েবসাইট দেখুন](https://binoy2003.github.io/T-Tangail-Info/) · [বাংলা](#পরিচিতি) · [English](#english)
+[Vercel-এ দেখুন](https://t-tangail-info.vercel.app) · [GitHub Pages-এ দেখুন](https://binoy2003.github.io/T-Tangail-Info/) · [English](#english)
 
 <img src="images/mohera_palace.jpg" alt="মহেরা জমিদার বাড়ি, টাঙ্গাইল" width="640">
 
@@ -17,25 +19,39 @@ The digital information portal of Tangail District, Bangladesh
 
 ## পরিচিতি
 
-T-Tangail Info একটি দ্বিভাষিক ওয়েবসাইট। টাঙ্গাইলের ১২টি উপজেলা, দর্শনীয় স্থান, জিআই পণ্য, শিক্ষা প্রতিষ্ঠান, জেলা প্রশাসন ও জরুরি সেবার তথ্য এখানে এক জায়গায় পাওয়া যায়। সঙ্গে আছে একটি প্রশ্নোত্তর বট এবং একটি টেলিগ্রাম বট।
+T-Tangail Info টাঙ্গাইল জেলার একটি দ্বিভাষিক তথ্য ওয়েবসাইট। ১২টি উপজেলা, দর্শনীয় স্থান, জিআই পণ্য, শিক্ষা প্রতিষ্ঠান, চাকরির খবর, স্থানীয় সংবাদমাধ্যম, জেলা প্রশাসন ও জরুরি সেবার তথ্য এখানে এক জায়গায় পাওয়া যায়।
+
+**সূচি:** [কী কী আছে](#কী-কী-আছে) · [মোবাইল ও ডেস্কটপ](#মোবাইল-ও-ডেস্কটপ) · [কীভাবে চালাবেন](#কীভাবে-চালাবেন) · [প্রজেক্টের গঠন](#প্রজেক্টের-গঠন) · [তথ্যের উৎস](#তথ্যের-উৎস) · [যোগাযোগ](#যোগাযোগ)
 
 ## কী কী আছে
 
-| বিভাগ | বিবরণ |
-|---|---|
-| 🗺️ উপজেলা | ১২টি উপজেলার আয়তন, ইউনিয়ন, আকর্ষণ ও যোগাযোগ |
-| 🕌 দর্শনীয় স্থান | জমিদার বাড়ি, ঐতিহাসিক মসজিদ, বিল ও বনের পরিচিতি, সময়সূচি ও যাতায়াত |
-| 🏅 জিআই পণ্য | টাঙ্গাইল শাড়ি, পোড়াবাড়ির চমচম, মধুপুরের আনারস ও জামুর্কির সন্দেশ |
-| 🍬 মিষ্টির দোকান | বিখ্যাত দোকানের পরিচিতি ও গুগল ম্যাপ |
-| 🏛️ জেলা প্রশাসন | ডিসি অফিসের ১৮টি শাখা, কক্ষ নম্বর ও সেবা |
-| 🚨 জরুরি সেবা | হাসপাতাল, অ্যাম্বুলেন্স, পুলিশ, ফায়ার সার্ভিস ও বিদ্যুৎ; এক ট্যাপে কল |
-| 🎓 শিক্ষা ও ব্যক্তিত্ব | ৮টি শিক্ষা প্রতিষ্ঠান ও ৬ জন বরেণ্য ব্যক্তি |
-| 📊 জনশুমারি ২০২২ | জনসংখ্যা, শিক্ষার হার ও অন্যান্য পরিসংখ্যান |
-| 💼 জব ও নোটিশ | নিয়োগ তথ্য ও অফিসিয়াল ওয়েবসাইটের লিংক |
-| 📰 সামাজিক যোগাযোগ মাধ্যম | টাঙ্গাইলের ফেসবুক পেজ, গ্রুপ, পত্রিকা ও নিউজ পোর্টালের লিংক |
-| 🤖 প্রশ্নোত্তর বট | সাইটের নিজস্ব তথ্যভান্ডার থেকে তাৎক্ষণিক উত্তর |
+ওয়েবসাইটে যে ক্রমে আছে, সেই ক্রমে:
 
-এছাড়া আছে বাংলা ও ইংরেজি ভাষা বদল, লাইভ সার্চ, ডার্ক মোড এবং মোবাইল উপযোগী ডিজাইন।
+| সেগমেন্ট | কী পাবেন |
+|---|---|
+| 🔎 হোম ও সার্চ | পুরো সাইটে লাইভ সার্চ, জনশুমারি ২০২২-এর পরিসংখ্যান ও জেলার ম্যাপ |
+| 🏅 ঐতিহ্য ও জিআই পণ্য | টাঙ্গাইল শাড়ি, পোড়াবাড়ির চমচম, মধুপুরের আনারস ও জামুর্কির সন্দেশ; সঙ্গে মিষ্টির দোকান ও গুগল ম্যাপ |
+| 🗺️ উপজেলা | ১২টি উপজেলার আয়তন, ইউনিয়ন, পৌরসভা, দর্শনীয় স্থান ও ম্যাপ |
+| 🕌 দর্শনীয় স্থান | জমিদার বাড়ি, ঐতিহাসিক মসজিদ, যমুনা সেতু, বিল ও শালবনের পরিচিতি, যাতায়াত ও ম্যাপ |
+| 🚨 জরুরি সেবা | জাতীয় হেল্পলাইন, হাসপাতাল, অ্যাম্বুলেন্স, পুলিশ, ফায়ার সার্ভিস ও বিদ্যুৎ; এক ট্যাপে কল |
+| 🏛️ জেলা প্রশাসন | ডিসি অফিসের ১৮টি শাখার কক্ষ নম্বর, দায়িত্বপ্রাপ্ত পদ, ফোন ও সেবা |
+| 🎓 শিক্ষা প্রতিষ্ঠান | ১৩টি বিশ্ববিদ্যালয়, মেডিকেল কলেজ, কলেজ ও স্কুল |
+| 🌟 বিখ্যাত ব্যক্তি | ৯ জনের ছবি, জীবন ও অবদান |
+| 💼 জব পোর্টাল | টাঙ্গাইলের চলমান চাকরি ও সারা দেশের সরকারি নিয়োগ, নিজে থেকে হালনাগাদ হয় |
+| 📰 সামাজিক যোগাযোগ মাধ্যম | টাঙ্গাইলের ফেসবুক পেজ, গ্রুপ, পত্রিকা ও নিউজ পোর্টালের লিংক |
+| 🤖 অ্যাসিস্ট্যান্ট | টাঙ্গাইল নিয়ে প্রশ্নের উত্তর, ম্যাপের লোকেশন ও ওয়েবসাইটের লিংক |
+
+পুরো সাইট বাংলা ও ইংরেজি দুই ভাষায় দেখা যায়। ডার্ক মোডও আছে।
+
+## মোবাইল ও ডেস্কটপ
+
+৩২০ থেকে ১৯২০ পিক্সেল চওড়া স্ক্রিনে সাইটের লেআউট পরীক্ষা করা হয়েছে।
+
+| স্ক্রিন | লেআউট |
+|---|---|
+| 📱 মোবাইল | উপজেলা, দর্শনীয় স্থান ও মিডিয়া দুই কলামে, ডিসি অফিসের তালিকা কার্ড আকারে, আঙুলে চাপার মতো বড় বোতাম |
+| 📲 ট্যাবলেট | দুই থেকে তিন কলামের কার্ড, ভাঁজ করা মেনু |
+| 🖥️ ডেস্কটপ | চার কলামের কার্ড, উপরে পুরো মেনু, ডিসি অফিসের পূর্ণ টেবিল |
 
 ## কীভাবে চালাবেন
 
@@ -106,14 +122,20 @@ TangailBot/       টেলিগ্রাম বট
 
 ## English
 
-T-Tangail Info is a bilingual (Bangla and English) website about Tangail District, Bangladesh. It brings together:
+T-Tangail Info is a bilingual (Bangla and English) website about Tangail District, Bangladesh. In the order you see them on the site:
 
-- Profiles of all 12 upazilas, tourist attractions and travel information
-- The district's four GI products and its famous sweet shops
-- A directory of the Deputy Commissioner's Office and emergency contacts
-- Education, notable people, Census 2022 figures and a job list that updates itself
-- Links to Tangail Facebook pages, groups, newspapers and news portals
-- Live search, dark mode and a question-and-answer bot that replies from the site's own data
+- **Home and search:** live search across the site, Census 2022 figures and a district map
+- **Heritage and GI products:** the district's four GI products and its famous sweet shops
+- **Upazilas:** area, unions, attractions and a map for all 12
+- **Tourist spots:** palaces, mosques, Jamuna Bridge, wetlands and forest, with directions
+- **Emergency:** helplines, hospitals, ambulances, police, fire service and electricity
+- **District administration:** the 18 branches of the Deputy Commissioner's Office
+- **Education and famous people:** 13 institutions and 9 notable people
+- **Job portal:** current jobs in Tangail and government recruitment, updated automatically
+- **Social media and news:** Facebook pages, groups, newspapers and news portals
+- **Assistant:** answers questions about Tangail and suggests maps and links
+
+The layout adapts to phones, tablets and desktops, and there is a dark mode.
 
 To run it, open `index.html` in a browser, or run `node serve.js` and visit `http://localhost:5050`. The Telegram bot in `TangailBot/` needs a `BOT_TOKEN` in a `.env` file; its main menu works today and detailed content is still being added.
 
