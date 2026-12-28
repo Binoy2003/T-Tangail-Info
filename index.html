@@ -41,7 +41,7 @@
 <body class="bg-slate-50 dark:bg-slate-950 text-slate-800 dark:text-slate-100 font-siliguri antialiased transition-colors duration-200">
 
     <!-- TOP ANNOUNCEMENT BANNER -->
-    <div class="bg-gradient-to-r from-emerald-700 via-teal-700 to-emerald-800 text-white text-xs md:text-sm py-1.5 px-4">
+    <div id="top-banner" class="bg-gradient-to-r from-emerald-700 via-teal-700 to-emerald-800 text-white text-xs md:text-sm py-1.5 px-4">
         <div class="max-w-7xl mx-auto flex items-center justify-between">
             <div class="flex items-center gap-2 overflow-hidden text-ellipsis whitespace-nowrap">
                 <span class="bg-amber-400 text-emerald-950 text-[11px] font-bold px-2 py-0.5 rounded-full uppercase tracking-wider" data-i18n="top_badge">ঐতিহ্য</span>
@@ -112,7 +112,7 @@
         </div>
 
         <!-- MOBILE NAV DRAWER -->
-        <div id="mobile-menu" class="hidden xl:hidden border-t border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 px-4 pt-3 pb-5 sm:grid-cols-2 gap-x-4 gap-y-1 max-h-[calc(100dvh-4rem)] overflow-y-auto">
+        <div id="mobile-menu" class="hidden xl:hidden border-t border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 px-4 pt-3 pb-5 sm:grid-cols-2 gap-x-4 gap-y-1 overflow-y-auto">
             <a href="#home" class="mobile-link block px-3 py-2 rounded-lg text-base font-medium hover:bg-slate-100 dark:hover:bg-slate-800" data-i18n="mobile_nav_home">🏠 হোম</a>
             <a href="#heritage" class="mobile-link block px-3 py-2 rounded-lg text-base font-medium hover:bg-slate-100 dark:hover:bg-slate-800" data-i18n="mobile_nav_heritage">🍬 ঐতিহ্য ও জিআই পণ্য</a>
             <a href="#upazila" class="mobile-link block px-3 py-2 rounded-lg text-base font-medium hover:bg-slate-100 dark:hover:bg-slate-800" data-i18n="mobile_nav_upazila">🗺️ ১২টি উপজেলা</a>
@@ -388,9 +388,9 @@
     </section>
 
     <!-- SECTION: DISTRICT ADMINISTRATION (DC OFFICE) - INTERACTIVE EXCEL DIRECTORY -->
-    <section id="administration" class="py-16 bg-slate-50 dark:bg-slate-950 border-t border-slate-200 dark:border-slate-800">
+    <section id="administration" class="py-10 bg-slate-50 dark:bg-slate-950 border-t border-slate-200 dark:border-slate-800">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="max-w-3xl mb-8">
+            <div class="max-w-3xl mb-5">
                 <div>
                     <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-100 dark:bg-emerald-950/80 text-emerald-800 dark:text-emerald-300 text-xs font-semibold mb-2">
                         <i data-lucide="building-2" class="w-4 h-4 text-emerald-600"></i>
@@ -402,25 +402,25 @@
             </div>
 
             <!-- INTERACTIVE DC OFFICE PORTAL BANNER (OPEN FULL MODAL DIRECTORY) -->
-            <div onclick="openDCOfficeModal()" role="button" tabindex="0" class="cursor-pointer group p-5 sm:p-6 rounded-3xl bg-gradient-to-r from-emerald-950 via-teal-950 to-slate-900 text-white border border-emerald-500/30 shadow-xl hover:shadow-2xl hover:border-emerald-400 transition-all mb-8 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-5 active:scale-[0.99] touch-manipulation">
-                <div class="flex flex-col sm:flex-row sm:items-center gap-4">
-                    <img src="images/dc_office.webp" alt="জেলা প্রশাসকের কার্যালয়, টাঙ্গাইল" width="476" height="242" loading="lazy" decoding="async" class="w-full sm:w-56 aspect-[2/1] rounded-2xl object-cover border border-emerald-400/40 shrink-0">
+            <div onclick="openDCOfficeModal()" role="button" tabindex="0" class="cursor-pointer group p-3 sm:p-4 rounded-2xl bg-gradient-to-r from-emerald-950 via-teal-950 to-slate-900 text-white border border-emerald-500/30 shadow-xl hover:shadow-2xl hover:border-emerald-400 transition-all mb-4 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-5 active:scale-[0.99] touch-manipulation">
+                <div class="flex items-center gap-3 sm:gap-4">
+                    <img src="images/dc_office.webp" alt="জেলা প্রশাসকের কার্যালয়, টাঙ্গাইল" width="476" height="242" loading="lazy" decoding="async" class="w-24 h-20 sm:w-40 sm:h-20 rounded-xl object-cover border border-emerald-400/40 shrink-0">
                     <div>
-                        <div class="inline-flex items-center gap-2 px-2.5 py-0.5 rounded-full bg-emerald-500/30 text-emerald-200 text-xs font-bold border border-emerald-400/30 mb-1">
+                        <div class="hidden sm:inline-flex items-center gap-2 px-2.5 py-0.5 rounded-full bg-emerald-500/30 text-emerald-200 text-xs font-bold border border-emerald-400/30 mb-1">
                             <span data-i18n="admin_banner_pill">সরকারি বাতায়ন ও নাগরিক সেবা</span>
                             <span>•</span>
                             <span data-i18n="admin_banner_branches">১৮টি সক্রিয় শাখা</span>
                         </div>
-                        <h3 class="text-xl sm:text-2xl font-bold tracking-tight text-white group-hover:text-emerald-300 transition-colors" data-i18n="admin_banner_title">
+                        <h3 class="text-base sm:text-lg font-bold tracking-tight text-white group-hover:text-emerald-300 transition-colors" data-i18n="admin_banner_title">
                             জেলা প্রশাসকের কার্যালয়, টাঙ্গাইল (DC Office)
                         </h3>
-                        <p class="text-xs sm:text-sm text-slate-300 mt-1 max-w-2xl" data-i18n="admin_banner_sub">
+                        <p class="text-xs text-slate-300 mt-0.5 max-w-2xl line-clamp-2 sm:line-clamp-none" data-i18n="admin_banner_sub">
                             কোর্ট রোড, টাঙ্গাইল সদর • সকল শাখার কক্ষ নম্বর, দায়িত্বপ্রাপ্ত কর্মকর্তা, কর্মচারীবৃন্দ ও নাগরিক সেবার পূর্ণাঙ্গ ডিজিটাল তথ্যভান্ডার
                         </p>
                     </div>
                 </div>
                 <div class="flex items-center gap-2 shrink-0 w-full lg:w-auto">
-                    <button onclick="event.stopPropagation(); openDCOfficeModal()" class="w-full lg:w-auto px-5 py-3 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold text-xs sm:text-sm flex items-center justify-center gap-2 shadow-lg transition active:scale-95">
+                    <button onclick="event.stopPropagation(); openDCOfficeModal()" class="w-full lg:w-auto px-4 py-2.5 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold text-xs sm:text-sm flex items-center justify-center gap-2 shadow-lg transition active:scale-95">
                         <i data-lucide="folder-open" class="w-4 h-4"></i>
                         <span data-i18n="admin_banner_btn">ডিসি অফিসের সব তথ্য দেখুন</span>
                         <i data-lucide="arrow-right" class="w-4 h-4"></i>
@@ -500,7 +500,7 @@
                     </table>
                 </div>
 
-                <div id="admin-more" class="lg:hidden p-4 text-center border-t border-slate-200 dark:border-slate-800">
+                <div id="admin-more" class="p-2.5 text-center border-t border-slate-200 dark:border-slate-800">
                     <button onclick="showAllBranches()" class="jobs-tab" data-i18n="admin_more">সব শাখা দেখুন</button>
                 </div>
 
@@ -591,7 +591,7 @@
             </div>
 
             <!-- CHAT CONTAINER -->
-            <div class="bg-white dark:bg-slate-900 rounded-3xl border border-slate-200 dark:border-slate-800 shadow-xl overflow-hidden flex flex-col h-[520px]">
+            <div class="bg-white dark:bg-slate-900 rounded-3xl border border-slate-200 dark:border-slate-800 shadow-xl overflow-hidden flex flex-col chat-box">
                 <!-- CHAT HEADER -->
                 <div class="px-5 py-4 bg-gradient-to-r from-emerald-600 to-teal-600 text-white flex items-center justify-between">
                     <div class="flex items-center gap-3">
@@ -704,8 +704,8 @@
 
     <!-- DETAIL MODAL FOR UPAZILA OR TOURIST SPOTS -->
     <div id="detail-modal" role="dialog" aria-modal="true" class="hidden fixed inset-0 z-50 bg-slate-950/40 backdrop-blur-md flex items-center justify-center p-3 sm:p-4 overscroll-contain">
-        <div id="detail-modal-box" class="glass-modal rounded-3xl max-w-2xl w-full max-h-[92vh] overflow-y-auto shadow-2xl relative">
-            <button onclick="closeDetailModal()" aria-label="Close Modal" class="absolute top-3 right-3 sm:top-4 sm:right-4 z-20 w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-white/95 dark:bg-slate-800/95 text-slate-600 hover:text-slate-900 dark:text-slate-300 dark:hover:text-white shadow-lg backdrop-blur border border-slate-200/80 dark:border-slate-700/80 flex items-center justify-center transition active:scale-90">
+        <div id="detail-modal-box" class="glass-modal rounded-3xl max-w-2xl w-full overflow-y-auto shadow-2xl relative">
+            <button onclick="closeDetailModal()" aria-label="Close Modal" class="modal-close z-20 w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-white/95 dark:bg-slate-800/95 text-slate-600 hover:text-slate-900 dark:text-slate-300 dark:hover:text-white shadow-lg backdrop-blur border border-slate-200/80 dark:border-slate-700/80 flex items-center justify-center transition active:scale-90">
                 <i data-lucide="x" class="w-5 h-5"></i>
             </button>
             <div id="modal-content" class="p-4 sm:p-6">
