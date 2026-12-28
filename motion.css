@@ -9,7 +9,7 @@ span.m-head { display: inline-block; }
 
 /* Depth behind each section */
 .m-section { position: relative; overflow: clip; }
-.m-section > :not(.m-depth) { position: relative; }
+.m-section > :not(.m-depth, .absolute) { position: relative; }
 .m-depth { position: absolute; inset: 0; pointer-events: none; }
 .m-light {
     position: absolute; top: 4%; left: -9rem; width: 26rem; height: 26rem; border-radius: 50%;
@@ -28,10 +28,10 @@ span.m-head { display: inline-block; }
     box-shadow: 0 0 0 1px rgba(5, 150, 105, 0.12), 0 14px 28px -12px rgba(6, 95, 70, 0.45), inset 0 1px 0 #fff;
 }
 .m-token::before {
-    content: ""; position: absolute; inset: 0; border-radius: inherit; transform: translateZ(-14px);
+    content: ""; position: absolute; inset: 0; border-radius: inherit; transform: translateZ(-9px);
     background: rgba(16, 185, 129, 0.28);
 }
-.m-token > span { transform: translateZ(22px); }
+.m-token > span { transform: translateZ(8px); }
 .dark .m-token {
     background: linear-gradient(135deg, rgba(51, 65, 85, 0.9), rgba(6, 78, 59, 0.5));
     border-color: rgba(148, 163, 184, 0.3);
@@ -64,7 +64,7 @@ span.m-head { display: inline-block; }
 @keyframes mDriftBack { from { translate: 0 -8rem; } to { translate: -5rem 8rem; } }
 @keyframes mToken {
     from { transform: perspective(500px) translateY(26px) rotateY(-75deg) rotateX(35deg) scale(0.7); }
-    to { transform: perspective(500px) translateY(-14px) rotateY(55deg) rotateX(-25deg); }
+    to { transform: perspective(500px) translateY(-14px) rotateY(32deg) rotateX(-16deg); }
 }
 @keyframes mHeroAway { to { opacity: 0.25; transform: perspective(1200px) rotateX(16deg) scale(0.92); } }
 @keyframes mPhoto { from { translate: 0 -5.5%; } to { translate: 0 5.5%; } }
@@ -76,12 +76,12 @@ span.m-head { display: inline-block; }
 }
 :is(#home .glass-stat-card, #administration [role="button"][onclick^="openDCOfficeModal"], .edu-banner, #heritage-grid > *, #upazila-grid > *, #tourist-grid > *, #emergency-container > *, #personalities-list > *, #jobs-grid > *, #media-social > *, #media-news > *)::after {
     content: ""; position: absolute; inset: 0; z-index: 1; border-radius: inherit; pointer-events: none; opacity: 0;
-    background: radial-gradient(16rem circle at var(--m-x, 50%) var(--m-y, 50%), rgba(255, 255, 255, 0.55), rgba(167, 243, 208, 0.16) 45%, transparent 70%);
+    background: radial-gradient(16rem circle at var(--m-x, 50%) var(--m-y, 50%), rgba(255, 255, 255, 0.2), rgba(110, 231, 183, 0.1) 45%, transparent 70%);
     box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.55), inset 0 1px 14px rgba(255, 255, 255, 0.35);
     transition: opacity 0.35s ease;
 }
 .dark :is(#home .glass-stat-card, #administration [role="button"][onclick^="openDCOfficeModal"], .edu-banner, #heritage-grid > *, #upazila-grid > *, #tourist-grid > *, #emergency-container > *, #personalities-list > *, #jobs-grid > *, #media-social > *, #media-news > *)::after {
-    background: radial-gradient(16rem circle at var(--m-x, 50%) var(--m-y, 50%), rgba(167, 243, 208, 0.16), transparent 70%);
+    background: radial-gradient(16rem circle at var(--m-x, 50%) var(--m-y, 50%), rgba(167, 243, 208, 0.12), transparent 70%);
     box-shadow: inset 0 0 0 1px rgba(167, 243, 208, 0.22);
 }
 :is(#home .glass-stat-card, #administration [role="button"][onclick^="openDCOfficeModal"], .edu-banner, #heritage-grid > *, #upazila-grid > *, #tourist-grid > *, #emergency-container > *, #personalities-list > *, #jobs-grid > *, #media-social > *, #media-news > *).m-tilt {
