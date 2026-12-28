@@ -1505,11 +1505,11 @@ function openUpazilaModal(id, showUnions = false) {
         <h2 class="text-2xl font-bold text-slate-900 dark:text-white pr-12">${isEn ? `${u.enName} Upazila` : `${u.name} উপজেলা`}</h2>
         <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed mt-2 mb-4">${field("desc")}</p>
 
-        <details id="upazila-unions" class="union-list glass-tile rounded-2xl mb-4" ${showUnions ? "open" : ""}>
+        <details id="upazila-unions" class="union-list glass-tile rounded-2xl mb-4" open>
             <summary class="flex items-center gap-3 p-3.5 min-h-[56px] cursor-pointer rounded-2xl">
                 <i data-lucide="layers" class="w-5 h-5 text-emerald-600 dark:text-emerald-400 shrink-0"></i>
                 <span class="flex-1 min-w-0">
-                    <span class="block text-xs text-slate-500 dark:text-slate-400">${isEn ? "Unions and municipalities (tap to see the names)" : "ইউনিয়ন ও পৌরসভা (নাম দেখতে চাপুন)"}</span>
+                    <span class="block text-xs text-slate-500 dark:text-slate-400">${isEn ? "Unions and municipalities" : "ইউনিয়ন ও পৌরসভা"}</span>
                     <span class="block text-sm font-semibold text-slate-900 dark:text-white">${field("unions")}</span>
                 </span>
                 <i data-lucide="chevron-down" class="union-arrow w-5 h-5 text-emerald-700 dark:text-emerald-300 shrink-0"></i>
