@@ -50,7 +50,7 @@ node serve.js
 
 ### Vercel-এ হোস্ট করা
 
-[Vercel-এ রিপোটি ইমপোর্ট করুন](https://vercel.com/new/import?s=https://github.com/Binoy2003/T-Tangail-Info) এবং **Deploy** চাপুন। বাড়তি কোনো সেটিংস লাগবে না। এরপর `main`-এ প্রতিটি পুশে সাইট নিজে থেকে আপডেট হবে।
+[Vercel-এ রিপোটি ইমপোর্ট করুন](https://vercel.com/new/import?s=https://github.com/Binoy2003/T-Tangail-Info)। **Root Directory** যেন `./` থাকে সেটা দেখে **Deploy** চাপুন। এরপর `main`-এ প্রতিটি পুশে সাইট নিজে থেকে আপডেট হবে।
 
 ### টেলিগ্রাম বট
 
@@ -63,7 +63,7 @@ BOT_TOKEN=your_token_here
 তারপর চালান:
 
 ```bash
-pip install -r TangailBot/requirements.txt
+pip install "python-telegram-bot>=20,<23"
 python TangailBot/bot.py
 ```
 
