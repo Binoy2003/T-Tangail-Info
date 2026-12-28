@@ -86,7 +86,7 @@
 
     // A glass token and two soft lights sit behind each section and move at their own speed
     const TOKENS = {
-        heritage: "🥻", upazila: "🗺️", people: "🌟",
+        heritage: "gi.webp", upazila: "tangail-land.webp", people: "crown.webp",
         tourist: "tangail-art.webp", emergency: "siren.webp", administration: "bangladesh-seal.webp",
         jobs: "jobs.webp", media: "social.webp", "bot-section": "assistant.webp"
     };
@@ -97,8 +97,7 @@
             layer.setAttribute("aria-hidden", "true");
             const token = TOKENS[section.id];
             layer.innerHTML = `<i class="m-light"></i><i class="m-light m-light-2"></i>${!token ? ""
-                : token.endsWith(".webp") ? `<b class="m-token m-picture"><img src="images/logos/${token}" alt="" loading="lazy" decoding="async"></b>`
-                : `<b class="m-token"><span>${token}</span></b>`}`;
+                : `<b class="m-token"><img src="images/logos/${token}" alt="" width="40" height="40" decoding="async"></b>`}`;
             section.prepend(layer);
             section.classList.add("m-section");
         });
