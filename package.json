@@ -2,12 +2,16 @@
   "name": "t-tangail-info",
   "private": true,
   "scripts": {
-    "start": "node serve.js"
+    "start": "node serve.js",
+    "build:css": "tailwindcss -i tailwind.src.css -o tailwind.css --minify"
   },
   "engines": {
     "node": ">=20"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^1.25.0"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.19"
   }
 }

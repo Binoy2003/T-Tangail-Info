@@ -1,5 +1,5 @@
 // Chat window: streams answers from the AI endpoint (api/chat.mjs) and falls back
-// to the built-in answers (generateBotReply in app.js) when the AI is unavailable.
+// to the built-in answers (generateBotReply in bot.js) when the AI is unavailable.
 
 const CHAT_API = location.hostname.endsWith(".vercel.app")
     ? "/api/chat"
@@ -115,6 +115,7 @@ function resetChat() {
     const pending = chatRequest;
     chatRequest = null;
     chatHistory = [];
+    generateBotReply.reset();
     if (pending) pending.abort();
     setChatBusy(false);
 }

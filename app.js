@@ -69,7 +69,7 @@ const TRANSLATIONS = {
         search_popular_label: "জনপ্রিয় অনুসন্ধান:",
         chip_chomchom: "🍬 পোড়াবাড়ির চমচম",
         chip_joykali: "🏪 জয়কালী মিষ্টান্ন",
-        chip_tube_doi: "🥛 ইনটু টিউব দই",
+        chip_tube_doi: "🥛 ইন্দুটির দই",
         chip_bridge: "🌉 যমুনা সেতু",
         chip_mohera: "🏛️ মহেরা জমিদার বাড়ি",
         chip_mosque_201: "🕌 ২০১ গম্বুজ মসজিদ",
@@ -101,7 +101,7 @@ const TRANSLATIONS = {
         gi_sweet_tab_maps: "📍 সকল ম্যাপ ডিরেক্টরি",
         sec_sweets_tag: "মিষ্টির স্বর্গরাজ্য • টাঙ্গাইল",
         sec_sweets_title: "টাঙ্গাইলের ঐতিহ্যবাহী মিষ্টান্ন ও বিখ্যাত চমচমের দোকান",
-        sec_sweets_desc: "পোড়াবাড়ির আসল চমচম, জয়কালী, গোপাল, ফণী মিষ্টান্ন ভান্ডার এবং ইনটুর বিখ্যাত টিউব দইয়ের নির্ভরযোগ্য তথ্য ও গাইড।",
+        sec_sweets_desc: "পোড়াবাড়ির আসল চমচম, জয়কালী, গোপাল, ফণী মিষ্টান্ন ভান্ডার এবং ইন্দুটির দইয়ের নির্ভরযোগ্য তথ্য ও গাইড।",
         sec_upazila_tag: "উপজেলা পরিচিতি",
         sec_upazila_title: "টাঙ্গাইল জেলার ১২টি উপজেলা নির্দেশিকা",
         sec_upazila_desc: 'প্রতিটি উপজেলার আয়তন, পৌরসভা, ইউনিয়ন, দর্শনীয় স্থান ও প্রয়োজনীয় যোগাযোগের তথ্য।',
@@ -115,15 +115,15 @@ const TRANSLATIONS = {
         sec_emergency_tag: "সার্বক্ষণিক জরুরি সেবা",
         sec_emergency_title: "জরুরি যোগাযোগ ও স্বাস্থ্যসেবা হটলাইন",
         sec_emergency_desc: 'হাসপাতাল, অ্যাম্বুলেন্স, পুলিশ, ফায়ার সার্ভিস ও বিদ্যুৎ বিভাগের যোগাযোগ নম্বর। কল করতে নম্বরে ট্যাপ করুন। যেকোনো জরুরি প্রয়োজনে ৯৯৯-এ কল করুন।',
-        sec_edu_tag: "শিক্ষা ও বিদ্যাপিঠ",
-        sec_edu_title: "ঐতিহ্যবাহী শিক্ষা প্রতিষ্ঠানসমূহ",
-        sec_edu_desc: 'টাঙ্গাইলের বিশ্ববিদ্যালয়, মেডিকেল কলেজ, কলেজ ও ঐতিহ্যবাহী বিদ্যালয়ের পরিচিতি।',
-        sec_persons_tag: "কীর্তিমান ব্যক্তিত্ব",
-        sec_persons_title: "টাঙ্গাইলের বরেণ্য সূর্যসন্তান",
-        sec_persons_desc: 'রাজনীতি, সমাজসেবা, শিক্ষা ও মুক্তিযুদ্ধে অবদান রাখা টাঙ্গাইলের বরেণ্য ব্যক্তিরা।',
+        sec_edu_title: "টাঙ্গাইলের শিক্ষা প্রতিষ্ঠান",
+        sec_persons_title: "টাঙ্গাইলের সূর্যসন্তান",
+        sec_persons_desc: "রাজনীতি, মুক্তিযুদ্ধ, সমাজসেবা, শিক্ষা ও সংস্কৃতিতে টাঙ্গাইলের মুখ উজ্জ্বল করা মানুষেরা।",
         sec_jobs_tag: "ক্যারিয়ার ও বিজ্ঞপ্তি",
-        sec_jobs_title: "টাঙ্গাইল জব ও নোটিশ পোর্টাল",
-        sec_jobs_desc: 'জেলার বিভিন্ন প্রতিষ্ঠানের নিয়োগ তথ্য ও অফিসিয়াল ওয়েবসাইটের লিংক। আবেদনের আগে মূল বিজ্ঞপ্তি দেখে নিন।',
+        sec_jobs_title: "টাঙ্গাইল জব পোর্টাল",
+        jobs_tab_tangail: "টাঙ্গাইলের চাকরি",
+        jobs_tab_gov: "সারা দেশের সরকারি চাকরি",
+        jobs_more: "আরও দেখুন",
+        sec_jobs_desc: "চলমান চাকরির তালিকা নিজে থেকেই হালনাগাদ হয়, মেয়াদ শেষ হলে বাদ যায়। আবেদনের আগে মূল বিজ্ঞপ্তি দেখে নিন।",
         sec_bot_tag: "AI সহকারী",
         sec_bot_title: "T-Tangail Info-কে যে কোনো প্রশ্ন করুন",
         sec_bot_desc: 'টাঙ্গাইল বা অন্য যেকোনো বিষয়ে প্রশ্ন লিখুন। ম্যাপের লোকেশন আর ওয়েবসাইটের লিংকও চাইতে পারেন।',
@@ -136,7 +136,7 @@ const TRANSLATIONS = {
         chat_note: "AI ভুল করতে পারে, গুরুত্বপূর্ণ তথ্য যাচাই করে নিন। ব্যক্তিগত তথ্য লিখবেন না।",
         bot_chip_chomchom: "🍬 চমচমের ইতিহাস ও সেরা দোকান",
         bot_chip_joykali: "🏪 জয়কালী ও গোপাল মিষ্টান্ন",
-        bot_chip_tube_doi: "🥛 ইনটুর টিউব দই",
+        bot_chip_tube_doi: "🥛 ইন্দুটির দই",
         bot_chip_bridge: "🌉 যমুনা সেতু ও যমুনা নদী",
         bot_chip_mohera: "🏛️ মহেরা জমিদার বাড়ি",
         bot_chip_saree: "🥻 তাঁতের শাড়ির ইতিহাস",
@@ -217,7 +217,7 @@ const TRANSLATIONS = {
         search_popular_label: "Popular Searches:",
         chip_chomchom: "🍬 Porabari Chomchom",
         chip_joykali: "🏪 Joykali Sweets",
-        chip_tube_doi: "🥛 Intu Tube Yogurt",
+        chip_tube_doi: "🥛 Indutir Doi",
         chip_bridge: "🌉 Jamuna Bridge",
         chip_mohera: "🏛️ Mohera Zamindar Bari",
         chip_mosque_201: "🕌 201 Dome Mosque",
@@ -249,7 +249,7 @@ const TRANSLATIONS = {
         gi_sweet_tab_maps: "📍 All Maps Directory",
         sec_sweets_tag: "Sweet Paradise • Tangail",
         sec_sweets_title: "Tangail\'s Traditional Confectioneries & Famous Chomchom Shops",
-        sec_sweets_desc: "Reliable guide to authentic Porabari Chomchom, Joykali, Gopal, Phani Confectionery, and Intu\'s famous tube yogurt.",
+        sec_sweets_desc: "Reliable guide to authentic Porabari Chomchom, Joykali, Gopal, Phani Confectionery, and Indutir Doi.",
         sec_upazila_tag: "Upazila Directory",
         sec_upazila_title: "Tangail District 12 Upazilas Guide",
         sec_upazila_desc: 'Area, municipalities, unions, attractions and key contacts for every upazila.',
@@ -263,15 +263,15 @@ const TRANSLATIONS = {
         sec_emergency_tag: "24/7 Emergency Services",
         sec_emergency_title: "Emergency Contacts & Health Hotlines",
         sec_emergency_desc: 'Contact numbers for hospitals, ambulances, police, fire service and electricity. Tap a number to call. In any emergency, dial 999.',
-        sec_edu_tag: "Education & Academia",
-        sec_edu_title: "Prestigious Educational Institutions",
-        sec_edu_desc: 'Profiles of universities, medical colleges, colleges and historic schools in Tangail.',
-        sec_persons_tag: "Distinguished Luminaries",
-        sec_persons_title: "Tangail\'s Eminent Historical Personalities",
-        sec_persons_desc: 'Notable people of Tangail who shaped politics, philanthropy, education and the Liberation War.',
+        sec_edu_title: "Educational Institutions of Tangail",
+        sec_persons_title: "Notable People of Tangail",
+        sec_persons_desc: "People who made Tangail proud in politics, the Liberation War, philanthropy, education and culture.",
         sec_jobs_tag: "Career & Notices",
-        sec_jobs_title: "Tangail Job & Notice Portal",
-        sec_jobs_desc: 'Recruitment information and official website links for institutions in the district. Check the original circular before applying.',
+        sec_jobs_title: "Tangail Job Portal",
+        jobs_tab_tangail: "Jobs in Tangail",
+        jobs_tab_gov: "Government jobs nationwide",
+        jobs_more: "Show more",
+        sec_jobs_desc: "Current openings update automatically and expired ones are removed. Check the original circular before applying.",
         sec_bot_tag: "AI assistant",
         sec_bot_title: "Ask Anything to T-Tangail Info AI",
         sec_bot_desc: 'Ask about Tangail or anything else. You can also ask for map locations and website links.',
@@ -284,7 +284,7 @@ const TRANSLATIONS = {
         chat_note: "AI can make mistakes, so check important facts. Don't enter personal information.",
         bot_chip_chomchom: "🍬 Porabari Chomchom History",
         bot_chip_joykali: "🏪 Joykali & Gopal Confectioneries",
-        bot_chip_tube_doi: "🥛 Intu\'s Famous Tube Yogurt",
+        bot_chip_tube_doi: "🥛 Indutir Doi",
         bot_chip_bridge: "🌉 Jamuna Bridge & River",
         bot_chip_mohera: "🏛️ Mohera Zamindar Bari",
         bot_chip_saree: "🥻 Handloom Saree History",
@@ -314,6 +314,10 @@ document.addEventListener("DOMContentLoaded", () => {
     setupSearch();
     setupChatBot();
     setupMobileMenu();
+    setupModalClosing();
+    setupReveal();
+    setupChatButton();
+    loadJobs();
     lucide.createIcons();
 });
 
@@ -402,6 +406,25 @@ function initTheme() {
     });
 }
 
+// Several renderers ask for icons in a row; scan the page once for all of them
+if (window.lucide) {
+    const drawIcons = window.lucide.createIcons;
+    let queued = false;
+    window.lucide = {
+        ...window.lucide,
+        createIcons() {
+            if (queued) return;
+            queued = true;
+            queueMicrotask(() => {
+                queued = false;
+                drawIcons();
+            });
+        }
+    };
+} else {
+    window.lucide = { createIcons() {} };
+}
+
 // ==========================================
 // 5. RENDER SECTIONS FROM DATA.JS
 // ==========================================
@@ -411,7 +434,6 @@ function renderAllSections() {
     renderTouristSpots(currentTouristCategory || 'all');
     renderEmergency();
     renderAdministration();
-    renderEducation();
     renderPersonalities();
     renderJobs();
 }
@@ -439,7 +461,7 @@ function renderHeritage() {
         const sweetPill = isSweet ? `
             <div class="mb-2 inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[10px] font-bold bg-amber-100 text-amber-900 border border-amber-300 dark:bg-amber-950 dark:text-amber-200 dark:border-amber-800">
                 <i data-lucide="store" class="w-3 h-3 text-amber-600"></i>
-                <span>${item.id === "porabari-chomchom" ? (isEn ? "7 Famous Shops & Live GPS" : "৭টি বিখ্যাত দোকান ও গুগল ম্যাপ") : (isEn ? "Delduar Modak Heritage & Map" : "দেলদুয়ার মোদক মিষ্টি ও ম্যাপ")}</span>
+                <span>${item.id === "porabari-chomchom" ? (isEn ? "7 Famous Shops & Live GPS" : "৭টি বিখ্যাত দোকান ও গুগল ম্যাপ") : (isEn ? "Mirzapur Modak Heritage & Map" : "মির্জাপুর মোদক মিষ্টি ও ম্যাপ")}</span>
             </div>
         ` : '';
 
@@ -574,10 +596,10 @@ function renderUpazilas(filterText = '') {
         const area = isEn ? (u.enArea || u.area) : u.area;
         const unions = isEn ? (u.enUnions || u.unions) : u.unions;
         const highlights = isEn ? (u.enHighlights || u.highlights) : u.highlights;
-        const btnText = isEn ? "View Profile" : "বিস্তারিত জানুন";
+        const btnText = isEn ? "Details & Map" : "বিস্তারিত ও ম্যাপ";
 
         return `
-            <div class="bg-white dark:bg-slate-900 rounded-2xl p-5 border border-slate-200 dark:border-slate-800 hover:border-emerald-500/50 hover:shadow-md transition-all flex flex-col justify-between">
+            <div onclick="openUpazilaModal('${u.id}')" class="glass-tile card-hover cursor-pointer rounded-2xl p-5 flex flex-col justify-between">
                 <div>
                     <div class="flex items-center justify-between mb-3">
                         <div>
@@ -594,7 +616,7 @@ function renderUpazilas(filterText = '') {
                     </div>
                 </div>
                 <div class="pt-3 border-t border-slate-100 dark:border-slate-800 flex items-center gap-2">
-                    <button onclick="openUpazilaModal('${u.id}')" class="flex-1 py-1.5 bg-slate-50 dark:bg-slate-800 hover:bg-emerald-600 hover:text-white text-slate-700 dark:text-slate-200 font-medium text-xs rounded-lg transition text-center">
+                    <button onclick="event.stopPropagation(); openUpazilaModal('${u.id}')" class="flex-1 min-h-[40px] bg-white/70 dark:bg-slate-800/70 hover:bg-emerald-600 hover:text-white text-slate-700 dark:text-slate-200 font-medium text-xs rounded-lg transition text-center">
                         ${btnText}
                     </button>
                 </div>
@@ -763,40 +785,41 @@ function renderEmergency() {
 }
 
 // 7. Education Institutions
-function renderEducation() {
-    const container = document.getElementById("education-list");
-    if (!container || !TANGAIL_DATA.education) return;
-    const isEn = (currentLang === "en");
-
-    container.innerHTML = TANGAIL_DATA.education.map(edu => {
-        const name = isEn ? (edu.enName || edu.name) : edu.name;
-        const established = isEn ? (edu.enEstablished || edu.established) : edu.established;
-        const type = isEn ? (edu.enType || edu.type) : edu.type;
-        const location = isEn ? (edu.enLocation || edu.location) : edu.location;
-        const highlights = isEn ? (edu.enHighlights || edu.highlights) : edu.highlights;
-        const webText = isEn ? "Visit Official Website" : "অফিসিয়াল ওয়েবসাইট ভিজিট করুন";
-
-        return `
-            <div class="p-4 rounded-2xl bg-slate-50 dark:bg-slate-800/50 border border-slate-200 dark:border-slate-800 hover:border-emerald-500/50 transition">
-                <div class="flex items-start justify-between gap-2 mb-1">
-                    <h4 class="font-bold text-sm sm:text-base text-slate-900 dark:text-white">${name}</h4>
-                    <span class="text-[10px] font-semibold bg-emerald-100 dark:bg-emerald-950 text-emerald-800 dark:text-emerald-300 px-2 py-0.5 rounded-full shrink-0">
-                        ${established}
-                    </span>
-                </div>
-                <div class="flex items-center gap-2 text-xs text-slate-500 dark:text-slate-400 mb-2">
-                    <span>${type}</span> • <span>${location}</span>
-                </div>
-                <p class="text-xs text-slate-600 dark:text-slate-300 mb-3">${highlights}</p>
-                ${edu.website ? `
-                    <a href="${edu.website}" target="_blank" class="inline-flex items-center gap-1 text-xs text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">
-                        ${webText} <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
-                    </a>
-                ` : ''}
+function educationCard(edu, isEn) {
+    const name = isEn ? (edu.enName || edu.name) : edu.name;
+    const mapUrl = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent((edu.enName || edu.name) + ", Tangail")}`;
+    return `
+        <article class="glass-tile p-4 rounded-2xl flex flex-col">
+            <div class="flex items-start justify-between gap-2 mb-1">
+                <h3 class="font-bold text-sm sm:text-base text-slate-900 dark:text-white">${name}</h3>
+                <span class="text-[11px] font-semibold bg-emerald-100 dark:bg-emerald-950 text-emerald-800 dark:text-emerald-300 px-2 py-0.5 rounded-full shrink-0">${isEn ? (edu.enEstablished || edu.established) : edu.established}</span>
             </div>
-        `;
-    }).join('');
+            <p class="text-xs text-slate-500 dark:text-slate-400 mb-2">${isEn ? (edu.enType || edu.type) : edu.type} • ${isEn ? (edu.enLocation || edu.location) : edu.location}</p>
+            <p class="text-xs text-slate-600 dark:text-slate-300 leading-relaxed mb-3 flex-1">${isEn ? (edu.enHighlights || edu.highlights) : edu.highlights}</p>
+            <div class="flex flex-wrap gap-x-4 gap-y-1 text-xs font-semibold text-emerald-700 dark:text-emerald-400">
+                <a href="${mapUrl}" target="_blank" rel="noopener" class="inline-flex items-center gap-1 py-1 hover:underline"><i data-lucide="map-pin" class="w-3.5 h-3.5"></i> ${isEn ? "Map" : "ম্যাপ"}</a>
+                ${edu.website ? `<a href="${edu.website}" target="_blank" rel="noopener" class="inline-flex items-center gap-1 py-1 hover:underline"><i data-lucide="external-link" class="w-3.5 h-3.5"></i> ${isEn ? "Website" : "ওয়েবসাইট"}</a>` : ""}
+            </div>
+        </article>`;
+}
 
+function openEducationModal() {
+    const isEn = (currentLang === "en");
+    document.getElementById("modal-content").innerHTML = `
+        <h2 class="text-2xl font-bold text-slate-900 dark:text-white pr-12 mb-5">${isEn ? "Educational Institutions of Tangail" : "টাঙ্গাইলের শিক্ষা প্রতিষ্ঠান"}</h2>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            ${TANGAIL_DATA.education.map(edu => educationCard(edu, isEn)).join("")}
+        </div>`;
+    showDetailModal({ wide: true });
+}
+
+function showDetailModal({ wide = false } = {}) {
+    const box = document.getElementById("detail-modal-box");
+    box.classList.toggle("max-w-4xl", wide);
+    box.classList.toggle("max-w-2xl", !wide);
+    document.getElementById("detail-modal").classList.remove("hidden");
+    document.getElementById("chat-widget-btn")?.classList.add("hidden");
+    box.scrollTop = 0;
     lucide.createIcons();
 }
 
@@ -808,51 +831,110 @@ function renderPersonalities() {
 
     container.innerHTML = TANGAIL_DATA.famousPersonalities.map(p => {
         const name = isEn ? (p.enName || p.name) : p.name;
-        const title = isEn ? (p.enTitle || p.title) : p.title;
-        const desc = isEn ? (p.enDesc || p.desc) : p.desc;
-
+        const initial = Array.from(new Intl.Segmenter("bn").segment(p.enName.replace(/^(Danobir|Principal) /, "")))[0].segment;
+        const portrait = p.image
+            ? `<img src="${p.image}" alt="${name}" width="330" height="400" class="w-full h-full object-cover" style="object-position: 50% ${p.id === "shamsul-huq" ? 45 : 12}%" loading="lazy" decoding="async">`
+            : `<div class="w-full h-full flex flex-col items-center justify-center gap-2 bg-gradient-to-br from-emerald-700 to-teal-900 text-white"><span class="text-6xl font-bold" aria-hidden="true">${initial}</span><span class="text-xs text-emerald-100">${isEn ? "Photo not available yet" : "ছবি এখনো পাওয়া যায়নি"}</span></div>`;
         return `
-            <div class="p-3.5 rounded-2xl bg-slate-50 dark:bg-slate-800/50 border border-slate-200 dark:border-slate-800">
-                <h4 class="font-bold text-sm text-slate-900 dark:text-white">${name}</h4>
-                <span class="text-xs font-semibold text-emerald-600 dark:text-emerald-400 block mb-1">${title}</span>
-                <p class="text-xs text-slate-500 dark:text-slate-400 leading-relaxed">${desc}</p>
-            </div>
-        `;
-    }).join('');
+            <article class="glass-tile card-hover rounded-2xl overflow-hidden flex flex-col">
+                <div class="h-80 bg-slate-200 dark:bg-slate-800">${portrait}</div>
+                <div class="p-4 flex-1 flex flex-col">
+                    <h3 class="font-bold text-base text-slate-900 dark:text-white">${name}</h3>
+                    <p class="text-xs font-semibold text-emerald-700 dark:text-emerald-400 mt-0.5 mb-2">${isEn ? p.enTitle : p.title} • ${isEn ? p.enYears : p.years}</p>
+                    <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed flex-1">${isEn ? p.enDesc : p.desc}</p>
+                    ${p.image ? `<a href="${p.creditLink}" target="_blank" rel="noopener" class="text-[11px] text-slate-500 dark:text-slate-400 hover:underline mt-3">${isEn ? "Photo" : "ছবি"}: ${isEn ? p.credit.replace("পাবলিক ডোমেইন", "Public domain") : p.credit}</a>` : ""}
+                </div>
+            </article>`;
+    }).join("");
 }
 
 // 9. Jobs & Notices
+// Live openings come from api/jobs.mjs; the last good list is kept for offline visits
+const JOBS_API = location.hostname.endsWith(".vercel.app")
+    ? "/api/jobs"
+    : "https://t-tangail-info.vercel.app/api/jobs";
+const JOBS_CACHE_KEY = "tangail_jobs";
+let jobsFeed = null;
+let jobsState = "loading"; // loading | ready | failed
+let jobsTab = "tangail";
+let jobsShown = 8;
+
+function openJobs(jobs) {
+    const now = Date.now();
+    return (jobs || []).filter(job => new Date(job.deadline).getTime() > now);
+}
+
+async function loadJobs() {
+    try {
+        jobsFeed = JSON.parse(localStorage.getItem(JOBS_CACHE_KEY));
+        if (jobsFeed) jobsState = "ready";
+    } catch { /* no saved list */ }
+    renderJobs();
+    try {
+        const response = await fetch(JOBS_API, { signal: AbortSignal.timeout(20000) });
+        if (!response.ok) throw new Error("HTTP " + response.status);
+        jobsFeed = await response.json();
+        jobsState = "ready";
+        try { localStorage.setItem(JOBS_CACHE_KEY, JSON.stringify(jobsFeed)); } catch { /* storage full or blocked */ }
+    } catch (error) {
+        console.warn("Job list unavailable:", error.message);
+        if (!jobsFeed) jobsState = "failed";
+    }
+    renderJobs();
+}
+
+function setJobsTab(tab) {
+    jobsTab = tab;
+    jobsShown = 8;
+    renderJobs();
+}
+
+function showMoreJobs() {
+    jobsShown += 8;
+    renderJobs();
+}
+
 function renderJobs() {
     const container = document.getElementById("jobs-grid");
-    if (!container || !TANGAIL_DATA.jobsAndNotices) return;
+    if (!container) return;
     const isEn = (currentLang === "en");
+    const formatDate = (value, options) => new Date(value).toLocaleDateString(isEn ? "en-GB" : "bn-BD", { timeZone: "Asia/Dhaka", ...options });
+    const lists = { tangail: openJobs(jobsFeed?.tangail), government: openJobs(jobsFeed?.government) };
+    const jobs = lists[jobsTab];
 
-    container.innerHTML = TANGAIL_DATA.jobsAndNotices.map(j => {
-        const title = isEn ? (j.enTitle || j.title) : j.title;
-        const category = isEn ? (j.enCategory || j.category) : j.category;
-        const organization = isEn ? (j.enOrganization || j.organization) : j.organization;
-        const deadline = isEn ? (j.enDeadline || j.deadline) : j.deadline;
-        const linkText = isEn ? "Circular" : "সার্কুলার";
+    document.querySelectorAll("[data-jobs-tab]").forEach(button => {
+        const active = button.dataset.jobsTab === jobsTab;
+        button.setAttribute("aria-pressed", active);
+        button.querySelector("[data-count]").textContent = jobsState === "ready"
+            ? `(${lists[button.dataset.jobsTab].length.toLocaleString(isEn ? "en" : "bn")})` : "";
+    });
+    document.getElementById("jobs-updated").textContent = jobsFeed
+        ? `${isEn ? "Updated" : "হালনাগাদ"}: ${formatDate(jobsFeed.updated, { day: "numeric", month: "long", hour: "numeric", minute: "2-digit" })}` : "";
+    document.getElementById("jobs-more").classList.toggle("hidden", jobsState !== "ready" || jobs.length <= jobsShown);
 
-        return `
-            <div class="bg-white dark:bg-slate-900 p-5 rounded-2xl border border-slate-200 dark:border-slate-800 flex flex-col justify-between hover:shadow-md transition">
-                <div>
-                    <span class="text-[10px] font-bold uppercase tracking-wider text-emerald-600 dark:text-emerald-400 bg-emerald-50 dark:bg-emerald-950/60 px-2 py-0.5 rounded">
-                        ${category}
-                    </span>
-                    <h4 class="font-bold text-sm text-slate-900 dark:text-white mt-2 mb-1 line-clamp-2">${title}</h4>
-                    <p class="text-xs text-slate-500 dark:text-slate-400 mb-2">${organization}</p>
-                </div>
-                <div class="pt-3 border-t border-slate-100 dark:border-slate-800 flex items-center justify-between text-xs">
-                    <span class="text-slate-400 text-[11px]">${deadline}</span>
-                    <a href="${j.link}" target="_blank" class="text-emerald-600 font-semibold hover:underline flex items-center gap-1">
-                        ${linkText} <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
-                    </a>
-                </div>
-            </div>
-        `;
-    }).join('');
-
+    if (jobsState === "loading") {
+        container.innerHTML = `<div class="glass-tile rounded-2xl h-44 motion-safe:animate-pulse"></div>`.repeat(4);
+    } else if (!jobs.length) {
+        container.innerHTML = `
+            <p class="col-span-full text-sm text-slate-600 dark:text-slate-300">${jobsState === "failed"
+                ? (isEn ? "The live list could not be loaded. See the official job pages:" : "এই মুহূর্তে তালিকা আনা যাচ্ছে না। সরাসরি এই পেজগুলোতে দেখুন:")
+                : (isEn ? "No open jobs in this list right now. You can also check:" : "এই তালিকায় এখন কোনো চলমান চাকরি নেই। এখানেও দেখতে পারেন:")}</p>
+            ${TANGAIL_DATA.jobsAndNotices.map(j => `
+                <a href="${j.link}" target="_blank" rel="noopener" class="glass-tile card-hover p-5 rounded-2xl font-bold text-sm text-slate-900 dark:text-white flex items-center justify-between gap-2">
+                    ${isEn ? j.enTitle : j.title} <i data-lucide="arrow-up-right" class="w-4 h-4 text-emerald-600 shrink-0"></i>
+                </a>`).join("")}`;
+    } else {
+        container.innerHTML = jobs.slice(0, jobsShown).map(job => `
+            <a href="${escapeHTML(job.link)}" target="_blank" rel="noopener" class="glass-tile card-hover p-5 rounded-2xl flex flex-col">
+                <h3 class="font-bold text-sm text-slate-900 dark:text-white mb-1 line-clamp-2">${escapeHTML(isEn ? job.title : (job.titleBn || job.title))}</h3>
+                <p class="text-xs text-slate-600 dark:text-slate-300">${escapeHTML(isEn ? job.company : (job.companyBn || job.company))}</p>
+                <p class="text-xs text-slate-500 dark:text-slate-400 mt-1 mb-3 flex-1 line-clamp-2">${escapeHTML(job.location || (isEn ? "See the circular for the workplace" : "কর্মস্থল বিজ্ঞপ্তিতে দেখুন"))}</p>
+                <span class="pt-3 border-t border-slate-200/70 dark:border-slate-700/70 flex items-center justify-between gap-2 text-xs">
+                    <span class="text-slate-600 dark:text-slate-300">${isEn ? "Deadline" : "শেষ তারিখ"}: ${formatDate(job.deadline, { day: "numeric", month: "short", year: "numeric" })}</span>
+                    <i data-lucide="arrow-up-right" class="w-4 h-4 text-emerald-600 shrink-0"></i>
+                </span>
+            </a>`).join("");
+    }
     lucide.createIcons();
 }
 
@@ -1099,243 +1181,7 @@ function sendPresetPrompt(promptText) {
     document.getElementById("chat-form").dispatchEvent(new Event('submit'));
 }
 
-function generateBotReply(userQuery) {
-    const lower = userQuery.toLowerCase().trim();
-    const isEn = (currentLang === "en");
 
-    // 1. Check predefined bilingual knowledge base
-    let knowledgeReply = null;
-    if (typeof BOT_RESPONSES !== "undefined") {
-        for (const item of BOT_RESPONSES) {
-            // Check Bengali keywords
-            if (item.keywords && item.keywords.some(kw => lower.includes(kw.toLowerCase()))) {
-                knowledgeReply = isEn ? (item.enAnswer || item.answer) : item.answer;
-                break;
-            }
-            // Check English keywords
-            if (item.enKeywords && item.enKeywords.some(kw => new RegExp(`\\b${kw.toLowerCase()}`).test(lower) && (kw.length > 3 || new RegExp(`\\b${kw.toLowerCase()}\\b`).test(lower)))) {
-                knowledgeReply = isEn ? (item.enAnswer || item.answer) : item.answer;
-                break;
-            }
-        }
-    }
-
-    // Education match
-    const eduMatch = TANGAIL_DATA.education.find(s =>
-        [s.name, s.enName].filter(Boolean).some(n => lower.includes(n.toLowerCase().replace(/\s*[,(].*$/, "")))
-    );
-    if (eduMatch) {
-        return isEn
-            ? `🎓 **${eduMatch.enName || eduMatch.name}**\n\n• **Type:** ${eduMatch.enType || eduMatch.type}\n• **Location:** ${eduMatch.enLocation || eduMatch.location}\n• ${eduMatch.enEstablished || eduMatch.established}\n\n${eduMatch.enHighlights || eduMatch.highlights}`
-            : `🎓 **${eduMatch.name}**\n\n• ধরন: ${eduMatch.type}\n• অবস্থান: ${eduMatch.location}\n• প্রতিষ্ঠা: ${eduMatch.established}\n\n${eduMatch.highlights}`;
-    }
-
-    // A question about one named upazila beats the general knowledge base
-    const asksUpazila = /উপজেলা|থানা|upazila|thana/.test(lower);
-    // 2. Upazila match in database
-    const upazilaMatch = TANGAIL_DATA.upazilas.find(u => 
-        lower.includes(u.name.toLowerCase()) || 
-        lower.includes(u.enName.toLowerCase()) ||
-        lower.includes(u.id.toLowerCase())
-    );
-    if (upazilaMatch && (asksUpazila || !knowledgeReply)) {
-        if (isEn) {
-            return `🗺️ **${upazilaMatch.enName} Upazila (${upazilaMatch.name})**
-
-` +
-                   `• **Total Area:** ${upazilaMatch.enArea || upazilaMatch.area}
-` +
-                   `• **Municipalities & Unions:** ${upazilaMatch.enUnions || upazilaMatch.unions}
-` +
-                   `• **Key Highlights:** ${upazilaMatch.enHighlights || upazilaMatch.highlights}
-` +
-                   `• **Administration:** ${upazilaMatch.enOfficers || upazilaMatch.officers}
-` +
-                   `• **Police Station:** ${upazilaMatch.enPolice || upazilaMatch.police}
-` +
-                   `• **Health Complex:** ${upazilaMatch.enHospital || upazilaMatch.hospital}`;
-        } else {
-            return `🗺️ **${upazilaMatch.name} উপজেলা (${upazilaMatch.enName})**
-
-` +
-                   `• আয়তন: ${upazilaMatch.area}
-` +
-                   `• ইউনিয়ন ও পৌরসভা: ${upazilaMatch.unions}
-` +
-                   `• প্রধান আকর্ষণ: ${upazilaMatch.highlights}
-` +
-                   `• প্রশাসন: ${upazilaMatch.officers}
-` +
-                   `• থানা: ${upazilaMatch.police}
-` +
-                   `• স্বাস্থ্যসেবা: ${upazilaMatch.hospital}`;
-        }
-    }
-
-    if (knowledgeReply) return knowledgeReply;
-
-    // 3. Tourist spot match in database
-    const touristMatch = TANGAIL_DATA.touristSpots.find(s => 
-        lower.includes(s.name.toLowerCase()) || 
-        (s.enName && lower.includes(s.enName.toLowerCase())) ||
-        lower.includes(s.id.toLowerCase())
-    );
-    if (touristMatch) {
-        if (isEn) {
-            return `🏛️ **${touristMatch.enName || touristMatch.name}**
-
-` +
-                   `📍 **Location:** ${touristMatch.enLocation || touristMatch.location}
-` +
-                   `🏷️ **Category:** ${touristMatch.enCategory || touristMatch.category}
-` +
-                   `ℹ️ **Overview:** ${touristMatch.enSummary || touristMatch.summary}
-` +
-                   `🎟️ **Entry Fee:** ${touristMatch.enEntryFee || touristMatch.entryFee}
-` +
-                   `⏰ **Timings:** ${touristMatch.enTime || touristMatch.time}
-` +
-                   `🚗 **How to Go:** ${touristMatch.enHowToGo || touristMatch.howToGo}`;
-        } else {
-            return `🏛️ **${touristMatch.name}**
-
-` +
-                   `📍 অবস্থান: ${touristMatch.location}
-` +
-                   `ℹ️ বিবরণ: ${touristMatch.summary}
-` +
-                   `🎟️ প্রবেশ ফি: ${touristMatch.entryFee}
-` +
-                   `⏰ সময়: ${touristMatch.time}
-` +
-                   `🚗 কীভাবে যাবেন: ${touristMatch.howToGo}`;
-        }
-    }
-
-    // 4. Sweet Shop match in database
-    if (TANGAIL_DATA.famousSweets) {
-        const sweetMatch = TANGAIL_DATA.famousSweets.find(sw => 
-            lower.includes(sw.name.toLowerCase()) || 
-            (sw.enName && lower.includes(sw.enName.toLowerCase())) ||
-            lower.includes(sw.id.toLowerCase()) ||
-            sw.famousItems.some(i => lower.includes(i.toLowerCase())) ||
-            (sw.enFamousItems && sw.enFamousItems.some(i => lower.includes(i.toLowerCase())))
-        );
-        if (sweetMatch) {
-            if (isEn) {
-                return `🍬 **${sweetMatch.enName || sweetMatch.name}**
-
-` +
-                       `📍 **Location:** ${sweetMatch.enLocation || sweetMatch.location}
-` +
-                       `🏷️ **Shop Type:** ${sweetMatch.enShopType || sweetMatch.shopType}
-` +
-                       `✨ **Speciality:** ${sweetMatch.enSpeciality || sweetMatch.speciality}
-` +
-                       `🍰 **Famous Items:** ${(sweetMatch.enFamousItems || sweetMatch.famousItems).join(', ')}
-` +
-                       `💰 **Price Range:** ${sweetMatch.enPriceRange || sweetMatch.priceRange}`;
-            } else {
-                return `🍬 **${sweetMatch.name}**
-
-` +
-                       `📍 অবস্থান: ${sweetMatch.location}
-` +
-                       `🏷️ ধরন: ${sweetMatch.shopType}
-` +
-                       `✨ বিশেষত্ব: ${sweetMatch.speciality}
-` +
-                       `🍰 বিখ্যাত আইটেম: ${sweetMatch.famousItems.join(', ')}
-` +
-                       `💰 মূল্য পরিসর: ${sweetMatch.priceRange}`;
-            }
-        }
-    }
-
-
-
-    // History / overview of the district
-    if (/ইতিহাস|পরিচিতি|history|about tangail/.test(lower)) {
-        const o = TANGAIL_DATA.overview;
-        return isEn
-            ? `🏛️ **${o.enTitle}**\n\n${o.enDescription || o.description}\n\n• **Established:** ${o.enEstablished}\n• **Area:** ${o.enArea}\n• **Population:** ${o.enPopulation}`
-            : `🏛️ **${o.title}**\n\n${o.description}\n\n• প্রতিষ্ঠা: ${o.established}\n• আয়তন: ${o.area}\n• জনসংখ্যা: ${o.population}`;
-    }
-
-    // DC Office / District Administration match
-    if (lower.includes("ডিসি অফিস") || lower.includes("জেলা প্রশাসন") || lower.includes("জেলা প্রশাসক") || lower.includes("dc office") || lower.includes("deputy commissioner") || lower.includes("শাখা") || lower.includes("কক্ষ নম্বর") || lower.includes("এডিসি")) {
-        if (isEn) {
-            return `🏛️ **Tangail District Administration (DC Office Directory)**:\n\n` +
-                   `• **Head of District:** Deputy Commissioner & District Magistrate (Room 202, 2nd Floor)\n` +
-                   `• **Phone:** 02-997714902 | **Email:** dctangail@mopa.gov.bd\n` +
-                   `• **ADC General:** Room 204\n` +
-                   `• **ADM (Judicial & Magistrate Court):** Room 206\n` +
-                   `• **ADC Revenue:** Room 208\n` +
-                   `• **ADC Education & ICT:** Room 211\n` +
-                   `• **Land Acquisition (LA Branch):** Room 213\n` +
-                   `• **Record Room (Certified Land Records):** Room 102 (Ground Floor)\n` +
-                   `• **District e-Service Center & Front Desk:** Room 101 (Ground Floor Entrance)\n` +
-                   `• **Nejarat & Protocol (NDC):** Room 105\n\n` +
-                   `See the District Admin section of this website for all 18 branches, room numbers and services.`;
-        } else {
-            return `🏛️ **জেলা প্রশাসন টাঙ্গাইল (জেলা প্রশাসকের কার্যালয় - ডিসি অফিস)**:\n\n` +
-                   `• **জেলা প্রধান:** জেলা প্রশাসক ও বিজ্ঞ জেলা ম্যাজিস্ট্রেট (কক্ষ ২০২, ২য় তলা)\n` +
-                   `• **ফোন:** ০২-৯৯৭৭১৪৯০২ | **ইমেইল:** dctangail@mopa.gov.bd\n` +
-                   `• **এডিসি (সার্বিক):** কক্ষ ২০৪\n` +
-                   `• **অতিরিক্ত জেলা ম্যাজিস্ট্রেট (এডিএম):** কক্ষ ২০৬\n` +
-                   `• **এডিসি (রাজস্ব):** কক্ষ ২০৮\n` +
-                   `• **এডিসি (শিক্ষা ও আইসিটি):** কক্ষ ২১১\n` +
-                   `• **ভূমি হুকুমদখল (এলএ শাখা):** কক্ষ ২১৩\n` +
-                   `• **রেকর্ড রুম (খতিয়ান ও পর্চা নকল):** কক্ষ ১০২ (নিচতলা)\n` +
-                   `• **জেলা ই-সেবা কেন্দ্র ও ফ্রন্ট ডেস্ক:** কক্ষ ১০১ (নিচতলা প্রধান ফটক)\n` +
-                   `• **নেজারত শাখা (এনডিসি):** কক্ষ ১০৫\n\n` +
-                   `১৮টি শাখার কক্ষ নম্বর ও সেবার তালিকা ওয়েবসাইটের 'জেলা প্রশাসন' অংশে দেখুন।`;
-        }
-    }
-
-    // 6. Default polite fallback
-    if (isEn) {
-        return `Thank you for asking! 😊
-
-You asked for information regarding Tangail district. You can ask specifically about:
-` +
-               `• 🍬 Authentic Porabari Chomchom, Joykali, Gopal or Phani Confectioneries
-` +
-               `• 🥛 Intu\'s Famous Tube Yogurt
-` +
-               `• 🛕 Sri Sri Boro Kali Bari, Upendra Sarobar 12 Shiv Mandir & other historic temples
-` +
-               `• 🥻 Famous Tangail Handloom Saree markets & Pathrail weaving hub
-` +
-               `• 🏛️ Mohera Zamindar Bari Palace, Atia Mosque or 201 Dome Mosque
-` +
-               `• 🗺️ Information about 12 Upazilas
-` +
-               `• 🏥 Emergency health services & ambulance numbers (or 999)
-
-Please ask your question with specific names or topics!`;
-    } else {
-        return `ধন্যবাদ আপনার প্রশ্নের জন্য! 😊
-
-আপনি টাঙ্গাইল সম্পর্কিত তথ্য জানতে চেয়েছেন। আপনি নিচের বিষয়গুলো সম্পর্কে স্পষ্ট জানতে চাইতে পারেন:
-` +
-               `• 🍬 পোড়াবাড়ির আসল চমচম, জয়কালী, গোপাল বা ফণী মিষ্টান্ন ভান্ডার
-` +
-               `• 🥛 ইনটুর বিখ্যাত টিউব দই
-` +
-               `• 🛕 শ্রী শ্রী বড় কালী বাড়ি, উপেন্দ্র সরোবর বারো শিবালয় বা অন্যান্য মন্দির
-` +
-               `• 🥻 টাঙ্গাইল তাঁতের শাড়ির বিখ্যাত হাট ও পাথরাইল
-` +
-               `• 🏛️ মহেরা জমিদার বাড়ি, আতিয়া মসজিদ বা ২০১ গম্বুজ মসজিদ
-` +
-               `• 🗺️ ১২টি উপজেলার তথ্য
-` +
-               `• 🏥 জরুরি স্বাস্থ্যসেবা ও অ্যাম্বুলেন্স নম্বর (বা ৯৯৯)
-
-অনুগ্রহ করে প্রশ্নটি পুনরায় নির্দিষ্ট করে লিখুন।`;
-    }
-}
 
 function appendUserMessage(text) {
     const chatContainer = document.getElementById("chat-messages");
@@ -1806,59 +1652,50 @@ function openUpazilaModal(id) {
     const u = TANGAIL_DATA.upazilas.find(item => item.id === id);
     if (!u) return;
     const isEn = (currentLang === "en");
+    const field = key => (isEn && u["en" + key[0].toUpperCase() + key.slice(1)]) || u[key];
+    const place = encodeURIComponent(`${u.enName} Upazila, Tangail, Bangladesh`);
+    const phone = u.enPolice.match(/[\d-]{8,}/)?.[0];
+    const inUpazila = item => item.enUpazila === u.enName || (item.enLocation || "").includes(u.enName);
+    const places = [
+        ...TANGAIL_DATA.touristSpots.filter(inUpazila).map(s => ({ name: isEn ? s.enName : s.name, click: `openTouristModal('${s.id}')` })),
+        ...TANGAIL_DATA.temples.filter(inUpazila).map(t => ({ name: isEn ? t.enName : t.name, map: t.mapQuery }))
+    ];
+    const chip = "inline-flex items-center gap-1.5 min-h-[40px] px-3 rounded-full glass-tile text-xs font-semibold text-slate-800 dark:text-slate-100 hover:text-emerald-700 dark:hover:text-emerald-300 transition-colors";
+    const row = (icon, label, value) => `
+        <div class="glass-tile p-3.5 rounded-2xl flex gap-3">
+            <i data-lucide="${icon}" class="w-5 h-5 text-emerald-600 dark:text-emerald-400 shrink-0 mt-0.5"></i>
+            <div><div class="text-xs text-slate-500 dark:text-slate-400">${label}</div><div class="text-sm font-semibold text-slate-900 dark:text-white">${value}</div></div>
+        </div>`;
 
-    const modalContent = document.getElementById("modal-content");
-    modalContent.innerHTML = `
-        <div class="mb-4">
-            <span class="text-xs bg-emerald-100 dark:bg-emerald-950 text-emerald-800 dark:text-emerald-300 font-bold px-2.5 py-1 rounded-full uppercase tracking-wider">
-                ${isEn ? "Upazila Profile" : "উপজেলা প্রোফাইল"}
-            </span>
-            <h2 class="text-2xl font-bold text-slate-900 dark:text-white mt-2">${isEn ? u.enName : u.name} (${isEn ? u.name : u.enName})</h2>
-            <p class="text-xs text-slate-500 dark:text-slate-400 mt-1">${isEn ? "Tangail District, Dhaka Division" : "টাঙ্গাইল জেলা, ঢাকা বিভাগ"}</p>
+    document.getElementById("modal-content").innerHTML = `
+        <h2 class="text-2xl font-bold text-slate-900 dark:text-white pr-12">${isEn ? `${u.enName} Upazila` : `${u.name} উপজেলা`}</h2>
+        <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed mt-2 mb-4">${field("desc")}</p>
+
+        <div class="relative rounded-2xl overflow-hidden glass-tile h-64 sm:h-80 mb-4">
+            <span class="absolute inset-0 flex items-center justify-center text-xs text-slate-500 dark:text-slate-400">${isEn ? "Loading map..." : "ম্যাপ আসছে..."}</span>
+            <iframe title="${isEn ? `Map of ${u.enName}` : `${u.name} উপজেলার ম্যাপ`}" src="https://www.google.com/maps?q=${place}&z=11&hl=${isEn ? "en" : "bn"}&output=embed" class="relative w-full h-full border-0" allowfullscreen referrerpolicy="no-referrer-when-downgrade"></iframe>
         </div>
 
-        <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed mb-6">
-            ${isEn ? (u.enDesc || u.desc) : u.desc}
-        </p>
-
-        <div class="grid grid-cols-2 gap-3 mb-6 text-xs">
-            <div class="bg-slate-50 dark:bg-slate-800 p-3 rounded-xl border border-slate-100 dark:border-slate-700">
-                <span class="text-slate-400 block text-[11px]">${isEn ? "Total Area:" : "মোট আয়তন:"}</span>
-                <span class="font-semibold text-slate-800 dark:text-white text-sm">${isEn ? (u.enArea || u.area) : u.area}</span>
-            </div>
-            <div class="bg-slate-50 dark:bg-slate-800 p-3 rounded-xl border border-slate-100 dark:border-slate-700">
-                <span class="text-slate-400 block text-[11px]">${isEn ? "Unions & Municipalities:" : "ইউনিয়ন ও পৌরসভা:"}</span>
-                <span class="font-semibold text-slate-800 dark:text-white text-sm">${isEn ? (u.enUnions || u.unions) : u.unions}</span>
-            </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-4">
+            ${row("ruler", isEn ? "Total area" : "মোট আয়তন", field("area"))}
+            ${row("layers", isEn ? "Unions and municipalities" : "ইউনিয়ন ও পৌরসভা", field("unions"))}
+            ${row("shield", isEn ? "Police station" : "থানা", phone ? `<a href="tel:${phone.replace(/-/g, "")}" class="hover:underline">${field("police")}</a>` : field("police"))}
+            ${row("hospital", isEn ? "Health care" : "স্বাস্থ্যসেবা", field("hospital"))}
         </div>
 
-        <div class="space-y-3 mb-6 text-xs">
-            <div class="p-3 bg-emerald-50 dark:bg-emerald-950/40 rounded-xl border border-emerald-100 dark:border-emerald-900">
-                <span class="font-bold text-emerald-900 dark:text-emerald-200 block mb-1">🌟 ${isEn ? "Key Highlights & Places to Visit:" : "প্রধান আকর্ষণ ও দর্শনীয় স্থান:"}</span>
-                <p class="text-slate-700 dark:text-slate-300 leading-relaxed">${isEn ? (u.enHighlights || u.highlights) : u.highlights}</p>
-            </div>
-
-            <div class="p-3 bg-slate-50 dark:bg-slate-800 rounded-xl border border-slate-100 dark:border-slate-700">
-                <span class="font-bold text-slate-900 dark:text-white block mb-1">🏢 ${isEn ? "Administrative & Public Contacts:" : "প্রশাসনিক যোগাযোগ:"}</span>
-                <p class="text-slate-600 dark:text-slate-300 mb-1">${isEn ? (u.enOfficers || u.officers) : u.officers}</p>
-                <p class="text-slate-600 dark:text-slate-300 mb-1">${isEn ? "Police Station: " + (u.enPolice || u.police) : "থানা: " + u.police}</p>
-                <p class="text-slate-600 dark:text-slate-300">${isEn ? "Health Complex: " + (u.enHospital || u.hospital) : "স্বাস্থ্য কমপ্লেক্স: " + u.hospital}</p>
-            </div>
+        <div class="glass-tile p-4 rounded-2xl mb-4">
+            <h3 class="text-sm font-bold text-slate-900 dark:text-white mb-1">${isEn ? "Highlights" : "প্রধান আকর্ষণ"}</h3>
+            <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">${field("highlights")}</p>
+            ${places.length ? `<div class="flex flex-wrap gap-2 mt-3">${places.map(p => p.click
+                ? `<button onclick="${p.click}" class="${chip}">${p.name}</button>`
+                : `<a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(p.map)}" target="_blank" rel="noopener" class="${chip}">${p.name}</a>`).join("")}</div>` : ""}
         </div>
 
-        <div class="flex flex-col sm:flex-row gap-2.5">
-            <a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(u.enName + ' Upazila Tangail')}" target="_blank" class="w-full sm:flex-1 py-3 sm:py-2.5 bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs rounded-xl text-center shadow-md transition flex items-center justify-center gap-1.5 min-h-[44px]">
-                <i data-lucide="navigation" class="w-4 h-4"></i> ${isEn ? "View Location on Google Maps" : "গুগল ম্যাপে অবস্থান দেখুন"}
-            </a>
-            <button onclick="closeDetailModal()" class="w-full sm:w-auto px-6 py-3 sm:py-2.5 bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 text-slate-700 dark:text-slate-200 font-bold text-xs rounded-xl transition min-h-[44px]">
-                ${isEn ? "Close" : "বন্ধ করুন"}
-            </button>
-        </div>
+        <a href="https://www.google.com/maps/search/?api=1&query=${place}" target="_blank" rel="noopener" class="w-full min-h-[48px] bg-emerald-700 hover:bg-emerald-800 text-white font-bold text-sm rounded-xl shadow-md transition-colors flex items-center justify-center gap-2">
+            <i data-lucide="navigation" class="w-4 h-4"></i> ${isEn ? "Open in Google Maps" : "গুগল ম্যাপে খুলুন"}
+        </a>
     `;
-
-    document.getElementById("detail-modal").classList.remove("hidden");
-    document.getElementById("chat-widget-btn")?.classList.add("hidden");
-    lucide.createIcons();
+    showDetailModal();
 }
 
 // TOURIST SPOT DETAIL MODAL
@@ -1922,9 +1759,7 @@ function openTouristModal(id) {
         </div>
     `;
 
-    document.getElementById("detail-modal").classList.remove("hidden");
-    document.getElementById("chat-widget-btn")?.classList.add("hidden");
-    lucide.createIcons();
+    showDetailModal();
 }
 
 // ==========================================
@@ -1982,10 +1817,10 @@ function renderGISweetModalBody() {
 
     const heroImg = isSondesh ? "images/jamurki_sondesh.jpg" : "images/porabari_chomchom.jpg";
     const heroTitle = isSondesh 
-        ? (isEn ? "Jamurki Sondesh & Traditional Sweets Guide" : "দেলদুয়ারের জামুর্কির সন্দেশ ও ঐতিহ্যবাহী মিষ্টান্ন")
+        ? (isEn ? "Jamurki Sondesh & Traditional Sweets Guide" : "মির্জাপুরের জামুর্কির সন্দেশ ও ঐতিহ্যবাহী মিষ্টান্ন")
         : (isEn ? "Porabari Chomchom & Traditional Confectioneries" : "পোড়াবাড়ির আসল চমচম ও ঐতিহ্যবাহী মিষ্টির প্রতিষ্ঠানসমূহ");
     const heroTag = isSondesh
-        ? (isEn ? "GI Certified Delicacy • Delduar Heritage" : "স্বীকৃত জিআই পণ্য (GI Certified) • দেলদুয়ারের শতবর্ষী গৌরব")
+        ? (isEn ? "GI Certified Delicacy • Mirzapur Heritage" : "স্বীকৃত জিআই পণ্য (GI Certified) • মির্জাপুরের শতবর্ষী গৌরব")
         : (isEn ? "GI Certified Delicacy • The King of Sweets" : "স্বীকৃত জিআই পণ্য (GI Certified) • মিষ্টির রাজা পোড়াবাড়ির চমচম");
 
     const modalContent = document.getElementById("modal-content");
@@ -2215,12 +2050,12 @@ function renderHistoryTab(isSondesh, isEn) {
             <div class="space-y-4 text-xs text-slate-700 dark:text-slate-300">
                 <div class="p-4 rounded-2xl bg-amber-50/80 dark:bg-amber-950/40 border border-amber-200 dark:border-amber-900">
                     <h3 class="text-base font-bold text-amber-900 dark:text-amber-200 mb-2">
-                        ${isEn ? "The Heritage of Jamurki Sondesh" : "দেলদুয়ারের জামুর্কির শতবর্ষী সন্দেশের ইতিহাস"}
+                        ${isEn ? "The Heritage of Jamurki Sondesh" : "মির্জাপুরের জামুর্কির শতবর্ষী সন্দেশের ইতিহাস"}
                     </h3>
                     <p class="leading-relaxed mb-3">
                         ${isEn 
                             ? "Jamurki Sondesh originated during the British colonial period over 150 years ago in Jamurki Bazar, Mirzapur Upazila, Tangail. Pioneered by the skilled Modak artisan families, this sweet is prepared using fresh chhana of pure cow milk and refined sugar without any artificial chemicals."
-                            : "টাঙ্গাইল জেলার দেলদুয়ার উপজেলার জামুর্কি বাজারে প্রায় দেড় শতাব্দী আগে ব্রিটিশ শাসনামলে মোদক পরিবারের হাত ধরে জামুর্কির সন্দেশের উৎপত্তি। খাঁটি গাভীর দুধের ছানা এবং চিনির নিখুঁত পাকে কোনো কৃত্রিম রাসায়নিক ছাড়াই প্রস্তুত করা হয় এই ঐতিহ্যবাহী মিষ্টি।"}
+                            : "টাঙ্গাইল জেলার মির্জাপুর উপজেলার জামুর্কি বাজারে প্রায় দেড় শতাব্দী আগে ব্রিটিশ শাসনামলে মোদক পরিবারের হাত ধরে জামুর্কির সন্দেশের উৎপত্তি। খাঁটি গাভীর দুধের ছানা এবং চিনির নিখুঁত পাকে কোনো কৃত্রিম রাসায়নিক ছাড়াই প্রস্তুত করা হয় এই ঐতিহ্যবাহী মিষ্টি।"}
                     </p>
                     <p class="leading-relaxed">
                         ${isEn 
@@ -2239,7 +2074,7 @@ function renderHistoryTab(isSondesh, isEn) {
                     <div class="p-3.5 rounded-xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700">
                         <h4 class="font-bold text-slate-900 dark:text-white mb-1">📍 ${isEn ? "Where to Find Authentic Sondesh" : "আসল সন্দেশ প্রাপ্তিস্থান"}</h4>
                         <p class="text-[11px] text-slate-600 dark:text-slate-300 leading-relaxed">
-                            ${isEn ? "Jamurki Bazar Modak Sweet Lane in Mirzapur, along the Dhaka-Tangail Highway near Jamurki Bridge." : "ঢাকা-টাঙ্গাইল মহাসড়ক সংলগ্ন দেলদুয়ারের জামুর্কি বাজার মোদক মিষ্টি পট্টি।"}
+                            ${isEn ? "Jamurki Bazar Modak Sweet Lane in Mirzapur, along the Dhaka-Tangail Highway near Jamurki Bridge." : "ঢাকা-টাঙ্গাইল মহাসড়ক সংলগ্ন মির্জাপুরের জামুর্কি বাজার মোদক মিষ্টি পট্টি।"}
                         </p>
                     </div>
                 </div>
@@ -2928,6 +2763,7 @@ window.setDCOfficeModalCategory = function(cat, btn) {
 };
 
 function closeDetailModal() {
+    document.getElementById("detail-modal")?.querySelectorAll("iframe").forEach(frame => frame.remove());
     document.getElementById("detail-modal")?.classList.add("hidden");
     document.getElementById("chat-widget-btn")?.classList.remove("hidden");
     const modalBox = document.getElementById("detail-modal-box");
@@ -3002,4 +2838,40 @@ function escapeHTML(str) {
             '"': '&quot;'
         }[tag] || tag)
     );
+}
+
+function setupModalClosing() {
+    const modal = document.getElementById("detail-modal");
+    modal?.addEventListener("click", (e) => {
+        if (e.target === modal) closeDetailModal();
+    });
+    document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape" && !modal?.classList.contains("hidden")) closeDetailModal();
+    });
+}
+
+// Sections fade in once while scrolling; skipped when the visitor prefers less motion
+function setupReveal() {
+    if (!("IntersectionObserver" in window) || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    const observer = new IntersectionObserver((entries) => {
+        entries.filter(entry => entry.isIntersecting).forEach(({ target }) => {
+            target.classList.add("reveal-in");
+            observer.unobserve(target);
+        });
+    }, { rootMargin: "0px 0px -8% 0px" });
+    document.querySelectorAll("section[id] > div").forEach((block) => {
+        if (block.getBoundingClientRect().top < innerHeight) return;
+        block.classList.add("reveal");
+        observer.observe(block);
+    });
+}
+
+// The floating chat button would cover the send button while the chat itself is on screen
+function setupChatButton() {
+    const button = document.getElementById("chat-widget-btn");
+    const chat = document.getElementById("bot-section");
+    if (!button || !chat || !("IntersectionObserver" in window)) return;
+    new IntersectionObserver(([entry]) => {
+        button.classList.toggle("invisible", entry.isIntersecting);
+    }, { threshold: 0.2 }).observe(chat);
 }

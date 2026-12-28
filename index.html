@@ -23,39 +23,13 @@
     <meta name="twitter:card" content="summary_large_image">
     <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🏛️</text></svg>">
 
-    <!-- Tailwind CSS -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script>
-        tailwind.config = {
-            darkMode: 'class',
-            theme: {
-                extend: {
-                    colors: {
-                        tangail: {
-                            50: '#ecfdf5',
-                            100: '#d1fae5',
-                            500: '#10b981',
-                            600: '#059669',
-                            700: '#047857',
-                            800: '#065f46',
-                            900: '#064e3b',
-                        },
-                        heritage: {
-                            gold: '#d97706',
-                            amber: '#f59e0b',
-                            warm: '#78350f'
-                        }
-                    },
-                    fontFamily: {
-                        siliguri: ['"Hind Siliguri"', 'sans-serif'],
-                    }
-                }
-            }
-        }
-    </script>
+    <!-- Tailwind CSS (built with: npm run build:css) -->
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&display=swap">
+    <link rel="stylesheet" href="tailwind.css">
 
     <!-- Lucide Icons -->
-    <script src="https://unpkg.com/lucide@latest"></script>
+    <script src="https://unpkg.com/lucide@1.96.0/dist/umd/lucide.min.js" defer></script>
 
     <!-- Custom CSS -->
     <link rel="stylesheet" href="style.css">
@@ -202,7 +176,7 @@
                 <span class="font-medium text-slate-700 dark:text-slate-300" data-i18n="search_popular_label">জনপ্রিয় অনুসন্ধান:</span>
                 <button onclick="quickSearch('পোড়াবাড়ির চমচম')" class="px-2.5 py-1 rounded-full bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 hover:border-emerald-500 hover:text-emerald-600 transition" data-i18n="chip_chomchom">🍬 পোড়াবাড়ির চমচম</button>
                 <button onclick="quickSearch('জয়কালী মিষ্টান্ন')" class="px-2.5 py-1 rounded-full bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 hover:border-emerald-500 hover:text-emerald-600 transition" data-i18n="chip_joykali">🏪 জয়কালী মিষ্টান্ন</button>
-                <button onclick="quickSearch('ইনটু টিউব দই')" class="px-2.5 py-1 rounded-full bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 hover:border-emerald-500 hover:text-emerald-600 transition" data-i18n="chip_tube_doi">🥛 ইনটু টিউব দই</button>
+                <button onclick="quickSearch('ইন্দুটির দই')" class="px-2.5 py-1 rounded-full bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 hover:border-emerald-500 hover:text-emerald-600 transition" data-i18n="chip_tube_doi">🥛 ইন্দুটির দই</button>
                 <button onclick="quickSearch('যমুনা সেতু')" class="px-2.5 py-1 rounded-full bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 hover:border-emerald-500 hover:text-emerald-600 transition" data-i18n="chip_bridge">🌉 যমুনা সেতু</button>
                 <button onclick="quickSearch('মহেরা জমিদার বাড়ি')" class="px-2.5 py-1 rounded-full bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 hover:border-emerald-500 hover:text-emerald-600 transition" data-i18n="chip_mohera">🏛️ মহেরা জমিদার বাড়ি</button>
                 <button onclick="quickSearch('২০১ গম্বুজ মসজিদ')" class="px-2.5 py-1 rounded-full bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 hover:border-emerald-500 hover:text-emerald-600 transition" data-i18n="chip_mosque_201">🕌 ২০১ গম্বুজ মসজিদ</button>
@@ -341,7 +315,7 @@
     </section>
 
     <!-- SECTION: UPAZILA DIRECTORY (12 UPAZILAS) -->
-    <section id="upazila" class="py-16 bg-slate-50 dark:bg-slate-950 border-t border-slate-200 dark:border-slate-800">
+    <section id="upazila" class="py-16 bg-gradient-to-br from-emerald-100 via-sky-50 to-amber-100 dark:from-emerald-950 dark:via-slate-950 dark:to-slate-900 border-t border-slate-200 dark:border-slate-800">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center max-w-3xl mx-auto mb-10">
                 <span class="text-emerald-600 dark:text-emerald-400 font-semibold text-sm uppercase tracking-wider" data-i18n="sec_upazila_tag">উপজেলা পরিচিতি</span>
@@ -423,10 +397,8 @@
 
             <!-- INTERACTIVE DC OFFICE PORTAL BANNER (OPEN FULL MODAL DIRECTORY) -->
             <div onclick="openDCOfficeModal()" role="button" tabindex="0" class="cursor-pointer group p-5 sm:p-6 rounded-3xl bg-gradient-to-r from-emerald-950 via-teal-950 to-slate-900 text-white border border-emerald-500/30 shadow-xl hover:shadow-2xl hover:border-emerald-400 transition-all mb-8 flex flex-col md:flex-row items-start md:items-center justify-between gap-5 active:scale-[0.99] touch-manipulation">
-                <div class="flex items-center gap-4">
-                    <div class="w-13 h-13 sm:w-16 sm:h-16 rounded-2xl bg-emerald-500/20 border border-emerald-400/40 flex items-center justify-center text-3xl sm:text-4xl shadow-inner shrink-0 group-hover:scale-105 transition-transform">
-                        🏛️
-                    </div>
+                <div class="flex flex-col sm:flex-row sm:items-center gap-4">
+                    <img src="images/dc_office.jpg" alt="জেলা প্রশাসকের কার্যালয়, টাঙ্গাইল" width="476" height="242" loading="lazy" decoding="async" class="w-full sm:w-56 aspect-[2/1] rounded-2xl object-cover border border-emerald-400/40 shrink-0">
                     <div>
                         <div class="inline-flex items-center gap-2 px-2.5 py-0.5 rounded-full bg-emerald-500/30 text-emerald-200 text-xs font-bold border border-emerald-400/30 mb-1">
                             <span data-i18n="admin_banner_pill">সরকারি বাতায়ন ও নাগরিক সেবা</span>
@@ -537,32 +509,23 @@
         </div>
     </section>
 
-    <!-- SECTION: EDUCATION & PROMINENT FIGURES -->
-    <section id="education" class="py-16 bg-white dark:bg-slate-900 border-t border-slate-200 dark:border-slate-800">
+    <!-- SECTION: EDUCATION (name only; details open in the modal) -->
+    <section id="education" class="py-10 bg-white dark:bg-slate-900 border-t border-slate-200 dark:border-slate-800">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10">
-                <!-- EDUCATION LIST -->
-                <div class="lg:col-span-7">
-                    <span class="text-emerald-600 dark:text-emerald-400 font-semibold text-sm uppercase tracking-wider" data-i18n="sec_edu_tag">শিক্ষা ও বিদ্যাপিঠ</span>
-                    <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 dark:text-white mt-1 mb-4" data-i18n="sec_edu_title">ঐতিহ্যবাহী শিক্ষা প্রতিষ্ঠানসমূহ</h2>
-                    <p class="text-sm text-slate-500 dark:text-slate-400 mb-6" data-i18n="sec_edu_desc">টাঙ্গাইলের বিশ্ববিদ্যালয়, মেডিকেল কলেজ, কলেজ ও ঐতিহ্যবাহী বিদ্যালয়ের পরিচিতি।</p>
+            <button onclick="openEducationModal()" class="glass-tile card-hover w-full p-6 sm:p-8 rounded-3xl flex items-center gap-4 text-left">
+                <i data-lucide="graduation-cap" class="w-9 h-9 sm:w-11 sm:h-11 text-emerald-600 dark:text-emerald-400 shrink-0"></i>
+                <span class="flex-1 text-2xl sm:text-3xl font-bold text-slate-900 dark:text-white" data-i18n="sec_edu_title">টাঙ্গাইলের শিক্ষা প্রতিষ্ঠান</span>
+                <i data-lucide="chevron-right" class="w-6 h-6 text-slate-500 shrink-0"></i>
+            </button>
+        </div>
+    </section>
 
-                    <div id="education-list" class="space-y-4">
-                        <!-- Populated by JavaScript -->
-                    </div>
-                </div>
-
-                <!-- PROMINENT PERSONALITIES -->
-                <div class="lg:col-span-5">
-                    <span class="text-emerald-600 dark:text-emerald-400 font-semibold text-sm uppercase tracking-wider" data-i18n="sec_persons_tag">কীর্তিমান ব্যক্তিত্ব</span>
-                    <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 dark:text-white mt-1 mb-4" data-i18n="sec_persons_title">টাঙ্গাইলের বরেণ্য সূর্যসন্তান</h2>
-                    <p class="text-sm text-slate-500 dark:text-slate-400 mb-6" data-i18n="sec_persons_desc">রাজনীতি, সমাজসেবা, শিক্ষা ও মুক্তিযুদ্ধে অবদান রাখা টাঙ্গাইলের বরেণ্য ব্যক্তিরা।</p>
-
-                    <div id="personalities-list" class="space-y-3">
-                        <!-- Populated by JavaScript -->
-                    </div>
-                </div>
-            </div>
+    <!-- SECTION: NOTABLE PEOPLE -->
+    <section id="people" class="py-16 bg-gradient-to-br from-emerald-50 via-white to-amber-50 dark:from-slate-950 dark:via-slate-900 dark:to-slate-950 border-t border-slate-200 dark:border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 dark:text-white" data-i18n="sec_persons_title">টাঙ্গাইলের সূর্যসন্তান</h2>
+            <p class="text-sm text-slate-600 dark:text-slate-300 mt-2 mb-8" data-i18n="sec_persons_desc">রাজনীতি, মুক্তিযুদ্ধ, সমাজসেবা, শিক্ষা ও সংস্কৃতিতে টাঙ্গাইলের মুখ উজ্জ্বল করা মানুষেরা।</p>
+            <div id="personalities-list" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5"></div>
         </div>
     </section>
 
@@ -572,13 +535,19 @@
             <div class="flex flex-col md:flex-row md:items-end justify-between mb-8">
                 <div>
                     <span class="text-emerald-600 dark:text-emerald-400 font-semibold text-sm uppercase tracking-wider" data-i18n="sec_jobs_tag">ক্যারিয়ার ও বিজ্ঞপ্তি</span>
-                    <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 dark:text-white mt-1" data-i18n="sec_jobs_title">টাঙ্গাইল জব ও নোটিশ পোর্টাল</h2>
+                    <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 dark:text-white mt-1" data-i18n="sec_jobs_title">টাঙ্গাইল জব পোর্টাল</h2>
                 </div>
-                <p class="text-sm text-slate-500 dark:text-slate-400 mt-2 md:mt-0" data-i18n="sec_jobs_desc">জেলার বিভিন্ন প্রতিষ্ঠানের নিয়োগ তথ্য ও অফিসিয়াল ওয়েবসাইটের লিংক। আবেদনের আগে মূল বিজ্ঞপ্তি দেখে নিন।</p>
+                <p class="text-sm text-slate-500 dark:text-slate-400 mt-2 md:mt-0" data-i18n="sec_jobs_desc">চলমান চাকরির তালিকা নিজে থেকেই হালনাগাদ হয়, মেয়াদ শেষ হলে বাদ যায়। আবেদনের আগে মূল বিজ্ঞপ্তি দেখে নিন।</p>
             </div>
 
-            <div id="jobs-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
-                <!-- Populated by JavaScript -->
+            <div class="flex flex-wrap items-center gap-2 mb-5">
+                <button data-jobs-tab="tangail" onclick="setJobsTab('tangail')" aria-pressed="true" class="jobs-tab"><span data-i18n="jobs_tab_tangail">টাঙ্গাইলের চাকরি</span> <span data-count></span></button>
+                <button data-jobs-tab="government" onclick="setJobsTab('government')" aria-pressed="false" class="jobs-tab"><span data-i18n="jobs_tab_gov">সারা দেশের সরকারি চাকরি</span> <span data-count></span></button>
+                <span id="jobs-updated" class="text-xs text-slate-500 dark:text-slate-400 sm:ml-auto"></span>
+            </div>
+            <div id="jobs-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5"></div>
+            <div class="text-center mt-6">
+                <button id="jobs-more" onclick="showMoreJobs()" class="hidden jobs-tab" data-i18n="jobs_more">আরও দেখুন</button>
             </div>
         </div>
     </section>
@@ -637,7 +606,7 @@
                 <div class="px-4 py-2 bg-slate-100/70 dark:bg-slate-900 border-t border-slate-200 dark:border-slate-800 overflow-x-auto whitespace-nowrap flex gap-2 scrollbar-none">
                     <button onclick="sendSmartPrompt('পোড়াবাড়ির আসল চমচম কোথায় পাওয়া যায়?', 'Where to find original Porabari Chomchom?')" class="text-xs bg-white dark:bg-slate-800 px-3 py-1.5 rounded-full border border-slate-200 dark:border-slate-700 hover:border-emerald-500 hover:text-emerald-600 transition" data-i18n="bot_chip_chomchom">🍬 চমচমের ইতিহাস ও সেরা দোকান</button>
                     <button onclick="sendSmartPrompt('জয়কালী ও গোপাল মিষ্টান্ন ভান্ডারের চমচম কেমন?', 'Tell me about Joykali and Gopal confectionery')" class="text-xs bg-white dark:bg-slate-800 px-3 py-1.5 rounded-full border border-slate-200 dark:border-slate-700 hover:border-emerald-500 hover:text-emerald-600 transition" data-i18n="bot_chip_joykali">🏪 জয়কালী ও গোপাল মিষ্টান্ন</button>
-                    <button onclick="sendSmartPrompt('ইনটুর বিখ্যাত টিউব দই সম্পর্কে বলো', 'Tell me about Intu Tube Yogurt')" class="text-xs bg-white dark:bg-slate-800 px-3 py-1.5 rounded-full border border-slate-200 dark:border-slate-700 hover:border-emerald-500 hover:text-emerald-600 transition" data-i18n="bot_chip_tube_doi">🥛 ইনটুর টিউব দই</button>
+                    <button onclick="sendSmartPrompt('ইন্দুটির দই সম্পর্কে বলো', 'Tell me about Indutir Doi')" class="text-xs bg-white dark:bg-slate-800 px-3 py-1.5 rounded-full border border-slate-200 dark:border-slate-700 hover:border-emerald-500 hover:text-emerald-600 transition" data-i18n="bot_chip_tube_doi">🥛 ইন্দুটির দই</button>
                     <button onclick="sendSmartPrompt('যমুনা সেতু সম্পর্কে বিস্তারিত বলো', 'Tell me about Jamuna Bridge')" class="text-xs bg-white dark:bg-slate-800 px-3 py-1.5 rounded-full border border-slate-200 dark:border-slate-700 hover:border-emerald-500 hover:text-emerald-600 transition" data-i18n="bot_chip_bridge">🌉 যমুনা সেতু ও যমুনা নদী</button>
                     <button onclick="sendSmartPrompt('মহেরা জমিদার বাড়ি সম্পর্কে বিস্তারিত বলো', 'Tell me about Mohera Zamindar Bari Palace')" class="text-xs bg-white dark:bg-slate-800 px-3 py-1.5 rounded-full border border-slate-200 dark:border-slate-700 hover:border-emerald-500 hover:text-emerald-600 transition" data-i18n="bot_chip_mohera">🏛️ মহেরা জমিদার বাড়ি</button>
                     <button onclick="sendSmartPrompt('টাঙ্গাইল শাড়ি কেন বিখ্যাত?', 'Why is Tangail handloom saree famous?')" class="text-xs bg-white dark:bg-slate-800 px-3 py-1.5 rounded-full border border-slate-200 dark:border-slate-700 hover:border-emerald-500 hover:text-emerald-600 transition" data-i18n="bot_chip_saree">🥻 তাঁতের শাড়ির ইতিহাস</button>
@@ -708,8 +677,8 @@
     </footer>
 
     <!-- DETAIL MODAL FOR UPAZILA OR TOURIST SPOTS -->
-    <div id="detail-modal" class="hidden fixed inset-0 z-50 bg-black/70 backdrop-blur-sm flex items-center justify-center p-3 sm:p-4 overscroll-contain">
-        <div id="detail-modal-box" class="bg-white dark:bg-slate-900 rounded-3xl max-w-2xl w-full max-h-[92vh] overflow-y-auto border border-slate-200 dark:border-slate-800 shadow-2xl relative transition-all duration-300">
+    <div id="detail-modal" role="dialog" aria-modal="true" class="hidden fixed inset-0 z-50 bg-slate-950/40 backdrop-blur-md flex items-center justify-center p-3 sm:p-4 overscroll-contain">
+        <div id="detail-modal-box" class="glass-modal rounded-3xl max-w-2xl w-full max-h-[92vh] overflow-y-auto shadow-2xl relative">
             <button onclick="closeDetailModal()" aria-label="Close Modal" class="absolute top-3 right-3 sm:top-4 sm:right-4 z-20 w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-white/95 dark:bg-slate-800/95 text-slate-600 hover:text-slate-900 dark:text-slate-300 dark:hover:text-white shadow-lg backdrop-blur border border-slate-200/80 dark:border-slate-700/80 flex items-center justify-center transition active:scale-90">
                 <i data-lucide="x" class="w-5 h-5"></i>
             </button>
@@ -737,8 +706,9 @@
     </div>
 
     <!-- Scripts -->
-    <script src="data.js"></script>
-    <script src="app.js"></script>
-    <script src="chat.js"></script>
+    <script src="data.js" defer></script>
+    <script src="app.js" defer></script>
+    <script src="bot.js" defer></script>
+    <script src="chat.js" defer></script>
 </body>
 </html>

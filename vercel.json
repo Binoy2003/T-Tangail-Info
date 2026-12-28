@@ -7,6 +7,9 @@
     "api/chat.mjs": {
       "includeFiles": "data.js",
       "maxDuration": 60
+    },
+    "api/jobs.mjs": {
+      "maxDuration": 30
     }
   }
 }

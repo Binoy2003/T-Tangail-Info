@@ -3,3 +3,5 @@ serve.js
 serve.py
 run_website.bat
 README.md
+tailwind.src.css
+tailwind.config.js

@@ -147,11 +147,11 @@ const TANGAIL_DATA = {
             enTag: "GI Certified Delicacy",
             icon: "award",
             badgeColor: "bg-rose-100 text-rose-800 border-rose-300 dark:bg-rose-950 dark:text-rose-300",
-            shortDesc: "টাঙ্গাইলের দেলদুয়ারের জামুর্কির শতবর্ষী ঐতিহ্যবাহী ও স্বীকৃত ভৌগোলিক নির্দেশক (GI) সনদপ্রাপ্ত মিষ্টি।",
+            shortDesc: "টাঙ্গাইলের মির্জাপুরের জামুর্কির শতবর্ষী ঐতিহ্যবাহী ও স্বীকৃত ভৌগোলিক নির্দেশক (GI) সনদপ্রাপ্ত মিষ্টি।",
             enShortDesc: "Century-old heritage sweet of Jamurki in Mirzapur upazila, officially recognized with prestigious GI certification.",
-            fullDesc: "টাঙ্গাইল জেলার দেলদুয়ার উপজেলার জামুর্কি বাজারের শতবর্ষী ঐতিহ্যবাহী মিষ্টি 'জামুর্কির সন্দেশ'। ব্রিটিশ আমলে জামুর্কির মোদক সম্প্রদায়ের দক্ষ কারিগরদের হাত ধরে এই সন্দেশের উৎপত্তি। খাঁটি গাভীর দুধের তৈরি ছানা ও চিনির নিখুঁত পাকে কোনো কৃত্রিম ফ্লেভার ছাড়াই এটি তৈরি করা হয়। জামুর্কির সন্দেশের অতুলনীয় সুঘ্রাণ, দানাদার গঠন ও মুখে দিলেই মিলিয়ে যাওয়া স্বাদ একে বাংলাদেশের ৪টি অনন্য জিআই পণ্যের একটির মর্যাদা এনে দিয়েছে।",
+            fullDesc: "টাঙ্গাইল জেলার মির্জাপুর উপজেলার জামুর্কি বাজারের শতবর্ষী ঐতিহ্যবাহী মিষ্টি 'জামুর্কির সন্দেশ'। ব্রিটিশ আমলে জামুর্কির মোদক সম্প্রদায়ের দক্ষ কারিগরদের হাত ধরে এই সন্দেশের উৎপত্তি। খাঁটি গাভীর দুধের তৈরি ছানা ও চিনির নিখুঁত পাকে কোনো কৃত্রিম ফ্লেভার ছাড়াই এটি তৈরি করা হয়। জামুর্কির সন্দেশের অতুলনীয় সুঘ্রাণ, দানাদার গঠন ও মুখে দিলেই মিলিয়ে যাওয়া স্বাদ একে বাংলাদেশের ৪টি অনন্য জিআই পণ্যের একটির মর্যাদা এনে দিয়েছে।",
             enFullDesc: "Originated during the British colonial period by the skilled Modak sweetmakers of Jamurki Bazar in Mirzapur. Crafted from fresh cow milk chhana and cane sugar without any artificial flavoring, its melt-in-mouth texture makes it one of Tangail's four official GI icons.",
-            bestPlaces: ["দেলদুয়ারের জামুর্কি বাজার", "জামুর্কি প্রাচীন মিষ্টি পট্টি", "টাঙ্গাইল শহর"],
+            bestPlaces: ["মির্জাপুরের জামুর্কি বাজার", "জামুর্কি প্রাচীন মিষ্টি পট্টি", "টাঙ্গাইল শহর"],
             enBestPlaces: ["Jamurki Bazar, Mirzapur", "Ancient Sweet Hub", "Tangail Town"],
             image: "images/jamurki_sondesh.jpg"
         }
@@ -346,7 +346,7 @@ const TANGAIL_DATA = {
             hospital: "দেলদুয়ার উপজেলা স্বাস্থ্য কমপ্লেক্স",
             enHospital: "Delduar Upazila Health Complex",
             desc: "১৬০৯ সালে প্রতিষ্ঠিত প্রখ্যাত আতিয়া মসজিদের স্মৃতিধন্য। যা পূর্বে বাংলাদেশের ১০ টাকার নোটে চিত্রিত ছিল।",
-            enDesc: "Revered for the iconic 1609 AD Atiya Mosque (depicted on the former 10 Taka banknote) and famous GI Jamurki Sondesh."
+            enDesc: "Revered for the iconic 1609 AD Atiya Mosque (depicted on the former 10 Taka banknote)."
         },
         {
             id: "basail",
@@ -590,7 +590,7 @@ const TANGAIL_DATA = {
             enEntryFee: "Citizen Services / Official Fees",
             time: "সকাল ৯:০০ - বিকেল ৫:০০",
             enTime: "9:00 AM - 5:00 PM (Sun-Thu)",
-            image: "https://images.unsplash.com/photo-1541872703-74c5e44368f9?auto=format&fit=crop&w=800&q=80",
+            image: "images/dc_office.jpg",
             summary: "টাঙ্গাইল জেলা প্রশাসনের প্রধান কেন্দ্র। ১৮টি সক্রিয় প্রশাসনিক শাখা, সকল কর্মকর্তা-কর্মচারী ও নাগরিক সেবার পূর্ণাঙ্গ সরকারি ডিরেক্টরি।",
             enSummary: "Headquarters of Tangail District Administration featuring 18 active branches, designated officers, room numbers, and citizen services.",
             details: "জেলা প্রশাসকের কার্যালয় টাঙ্গাইল জেলার সর্বপ্রধান প্রশাসনিক কার্যালয়। এখান থেকে জেলার রাজস্ব, সাধারণ প্রশাসন, শিক্ষা ও আইসিটি, এলএ শাখা, রেকর্ড রুম এবং নাগরিক সেবাসমূহ পরিচালিত হয়। ১৮টি শাখার সকল কর্মকর্তা, কর্মচারী, কক্ষ নম্বর ও সেবার তালিকা ডিজিটালভাবে সংরক্ষিত।",
@@ -696,7 +696,7 @@ const TANGAIL_DATA = {
             enEstablished: "Established 2014",
             highlights: "এমবিবিএস ডিগ্রি প্রদানকারী বিশিষ্ট সরকারি চিকিৎসাবিদ্যা শিক্ষালয়।",
             enHighlights: "Government medical institute delivering accredited MBBS degrees with a modern 500-bed hospital complex.",
-            website: "https://shmct.gov.bd"
+            website: ""
         },
         {
             name: "মির্জাপুর ক্যাডেট কলেজ",
@@ -705,8 +705,8 @@ const TANGAIL_DATA = {
             enType: "Prestigious Military Residential College",
             location: "মির্জাপুর, টাঙ্গাইল",
             enLocation: "Mirzapur, Tangail",
-            established: "১৯৫৮ সাল",
-            enEstablished: "Established 1958",
+            established: "১৯৬৩ সাল",
+            enEstablished: "Established 1963",
             highlights: "মেধা ও নেতৃত্বের উৎকর্ষ সাধনে দেশের শীর্ষ ক্যাডেট কলেজের অন্যতম।",
             enHighlights: "A premier national institution fostering rigorous academics, military discipline, and leadership excellence.",
             website: "https://mcc.army.mil.bd"
@@ -761,109 +761,223 @@ const TANGAIL_DATA = {
             enEstablished: "Established 1991",
             highlights: "সিভিল, ইলেকট্রিক্যাল, কম্পিউটার, মেকানিক্যাল ও ইলেকট্রনিক্স টেকনোলজিতে ডিপ্লোমা ডিগ্রি।",
             enHighlights: "Delivering government-accredited 4-year engineering diplomas in Civil, Electrical, Computer, and Electronics.",
-            website: "https://tpi.gov.bd"
+            website: ""
+        },
+        {
+            name: "কুমুদিনী সরকারি কলেজ",
+            enName: "Kumudini Government College",
+            type: "সরকারি মহিলা কলেজ",
+            enType: "Government Women's College",
+            location: "টাঙ্গাইল সদর",
+            enLocation: "Tangail Sadar",
+            established: "১৯৪৩ সাল",
+            enEstablished: "Established 1943",
+            highlights: "দানবীর রণদা প্রসাদ সাহা প্রতিষ্ঠিত মহিলা কলেজ, এখন জাতীয় বিশ্ববিদ্যালয়ের অধিভুক্ত।",
+            enHighlights: "Women's college founded by R.P. Saha, now affiliated with the National University.",
+            website: ""
+        },
+        {
+            name: "সরকারি মাওলানা মোহাম্মদ আলী কলেজ (এম এম আলী কলেজ)",
+            enName: "Government Maulana Mohammad Ali College (M.M. Ali College)",
+            type: "সরকারি কলেজ",
+            enType: "Government College",
+            location: "কাগমারী, টাঙ্গাইল",
+            enLocation: "Kagmari, Tangail",
+            established: "১৯৫৭ সাল",
+            enEstablished: "Established 1957",
+            highlights: "মওলানা ভাসানী কাগমারীতে এই কলেজ প্রতিষ্ঠা করেন।",
+            enHighlights: "Founded at Kagmari by Mawlana Bhashani.",
+            website: ""
+        },
+        {
+            name: "ভারতেশ্বরী হোমস",
+            enName: "Bharateswari Homes",
+            type: "আবাসিক বালিকা বিদ্যালয়",
+            enType: "Residential Girls' School",
+            location: "মির্জাপুর, টাঙ্গাইল",
+            enLocation: "Mirzapur, Tangail",
+            established: "১৯৪৫ সাল",
+            enEstablished: "Established 1945",
+            highlights: "রণদা প্রসাদ সাহা প্রতিষ্ঠিত আবাসিক প্রতিষ্ঠান। ২০২০ সালে স্বাধীনতা পুরস্কার পেয়েছে।",
+            enHighlights: "Boarding school founded by R.P. Saha. It received the Independence Award in 2020.",
+            website: ""
+        },
+        {
+            name: "টাঙ্গাইল টেক্সটাইল ইঞ্জিনিয়ারিং কলেজ",
+            enName: "Tangail Textile Engineering College",
+            type: "বস্ত্র প্রকৌশল কলেজ",
+            enType: "Textile Engineering College",
+            location: "কালিহাতী, টাঙ্গাইল",
+            enLocation: "Kalihati, Tangail",
+            established: "বুটেক্স অধিভুক্ত",
+            enEstablished: "Affiliated with BUTEX",
+            highlights: "বস্ত্র প্রকৌশলে উচ্চশিক্ষার সরকারি প্রতিষ্ঠান।",
+            enHighlights: "Public institution for higher education in textile engineering.",
+            website: ""
         }
     ],
 
     famousPersonalities: [
         {
+            id: "bhashani",
             name: "মওলানা আবদুল হামিদ খান ভাসানী",
             enName: "Mawlana Abdul Hamid Khan Bhashani",
             title: "মজলুম জননেতা",
-            enTitle: "Leader of the Oppressed (Mojlum Jananeta)",
-            desc: "ব্রিটিশ বিরোধী আন্দোলন, ১৯৫৭ সালের ঐতিহাসিক কাগমারী সম্মেলন ও স্বাধীনতা সংগ্রামের অন্যতম প্রধান কাণ্ডারী।",
-            enDesc: "Titan of anti-colonial resistance, champion of rural peasantry, architect of the historic 1957 Kagmari Conference, and foundational leader in Bangladesh's independence struggle."
+            enTitle: "Leader of the Oppressed",
+            years: "১৮৮০-১৯৭৬",
+            enYears: "1880-1976",
+            desc: "কৃষক ও মেহনতি মানুষের নেতা। ১৯৫৭ সালের ঐতিহাসিক কাগমারী সম্মেলনের আয়োজক। জীবনের বড় অংশ কেটেছে টাঙ্গাইলের সন্তোষে, সেখানেই তাঁর মাজার।",
+            enDesc: "Leader of peasants and workers, and convener of the historic 1957 Kagmari Conference. He spent much of his life at Santosh in Tangail, where he is buried.",
+            image: "images/people/bhashani.jpg",
+            credit: "পাবলিক ডোমেইন, Wikimedia Commons",
+            creditLink: "https://commons.wikimedia.org/wiki/File:Maulana_Bhasani_in_Havana,_Cuba.jpg"
         },
         {
-            name: "দানবীর রণদা প্রসাদ সাহা (আর পি সাহা)",
-            enName: "Danobir Ranada Prasad Saha (R.P. Saha)",
-            title: "সমাজসেবক ও শিক্ষানুরাগী",
-            enTitle: "Great Philanthropist & Social Reformer",
-            desc: "কুমুদিনী হাসপাতাল, ভারতেশ্বরী হোমস ও অসংখ্য জনহিতকর প্রতিষ্ঠানের প্রতিষ্ঠাতা মহৎ ব্যক্তিত্ব।",
-            enDesc: "Founder of Kumudini Hospital, Bharateswari Homes, and Kumudini Welfare Trust, who devoted immense personal wealth to free healthcare and female education."
+            id: "shamsul-huq",
+            name: "শামসুল হক",
+            enName: "Shamsul Huq",
+            title: "ভাষা আন্দোলনের নেতা ও রাজনীতিবিদ",
+            enTitle: "Language Movement Leader & Politician",
+            years: "১৯১৮-১৯৬৫",
+            enYears: "1918-1965",
+            desc: "দেলদুয়ারের সন্তান। আওয়ামী মুসলিম লীগের প্রতিষ্ঠাতা সাধারণ সম্পাদক। ভাষা আন্দোলনে বাংলার পক্ষে সংগ্রাম করেছেন।",
+            enDesc: "Born in Delduar. Founding general secretary of the Awami Muslim League, who campaigned for the recognition of Bengali during the Language Movement.",
+            image: "images/people/shamsul-huq.jpg",
+            credit: "CC0, Wikimedia Commons",
+            creditLink: "https://commons.wikimedia.org/wiki/File:Shamsul_Haque.jpg"
         },
         {
-            name: "বঙ্গবীর আব্দুল কাদের সিদ্দিকী (বীর উত্তম)",
-            enName: "Bangabir Abdul Kader Siddique (Bir Uttam)",
-            title: "মুক্তিযুদ্ধকালীন কাদেরিয়া বাহিনীর প্রধান",
-            enTitle: "Commander of Kaderia Bahini (1971)",
-            desc: "১৯৭১ সালের মহান মুক্তিযুদ্ধে টাঙ্গাইলে গঠিত কাদেরিয়া বাহিনীর মাধ্যমে হানাদারদের বিরুদ্ধে বীরোচিত নেতৃত্ব প্রদান করেন।",
-            enDesc: "Legendary guerrilla supreme commander of the 17,000-strong Kaderia Bahini, who liberated vast swathes of Tangail and surrounding regions in the 1971 war."
-        },
-        {
-            name: "নওয়াব সৈয়দ নওয়াব আলী চৌধুরী",
-            enName: "Nawab Syed Nawab Ali Chowdhury",
-            title: "রাজনীতিবিদ ও শিক্ষানুরাগী",
-            enTitle: "Co-Founder of Dhaka University & Statesman",
-            desc: "ঢাকা বিশ্ববিদ্যালয় প্রতিষ্ঠার অন্যতম অগ্রদূত ও অবিভক্ত বাংলার প্রথম মুসলিম মন্ত্রী।",
-            enDesc: "Pioneer behind the establishment of the University of Dhaka (1921) and the first Muslim minister in undivided Bengal."
-        },
-        {
-            name: "প্রিন্সিপাল ইব্রাহীম খাঁ",
-            enName: "Principal Ibrahim Khan",
-            title: "বিশিষ্ট সাহিত্যিক ও শিক্ষাবিদ",
-            enTitle: "Eminent Educationist & Playwright",
-            desc: "করটিয়া সা'দত কলেজের প্রতিষ্ঠাতা অধ্যক্ষ ও বিশিষ্ট নাট্যকার-প্রাবন্ধিক।",
-            enDesc: "Founding principal of Saadat College, prominent scholar, member of the constituent assembly, and celebrated author."
-        },
-        {
+            id: "abu-sayeed-chowdhury",
             name: "বিচারপতি আবু সাঈদ চৌধুরী",
             enName: "Justice Abu Sayeed Chowdhury",
             title: "সাবেক রাষ্ট্রপতি ও কূটনীতিক",
-            enTitle: "Second President of Bangladesh & Diplomat",
-            desc: "১৯৭১ সালে মুক্তিযুদ্ধের আন্তর্জাতিক সমর্থক ও স্বাধীন বাংলাদেশের দ্বিতীয় রাষ্ট্রপতি।",
-            enDesc: "Special diplomatic envoy of Bangladesh's provisional government in 1971, mobilizing world opinion, and second President of Bangladesh."
+            enTitle: "Former President & Diplomat",
+            years: "১৯২১-১৯৮৭",
+            enYears: "1921-1987",
+            desc: "কালিহাতীর নাগবাড়ীতে জন্ম। ১৯৭১ সালে মুক্তিযুদ্ধের পক্ষে বিশ্বজনমত গড়ে তোলেন, পরে বাংলাদেশের রাষ্ট্রপতি হন।",
+            enDesc: "Born in Nagbari, Kalihati. He built international support for the Liberation War in 1971 and later became President of Bangladesh.",
+            image: "images/people/abu-sayeed-chowdhury.jpg",
+            credit: "পাবলিক ডোমেইন, Wikimedia Commons",
+            creditLink: "https://commons.wikimedia.org/wiki/File:Abu_Sayeed_Chowdhury_1960.jpg"
+        },
+        {
+            id: "nawab-ali-chowdhury",
+            name: "নওয়াব সৈয়দ নওয়াব আলী চৌধুরী",
+            enName: "Nawab Syed Nawab Ali Chowdhury",
+            title: "রাজনীতিবিদ ও শিক্ষানুরাগী",
+            enTitle: "Statesman & Education Patron",
+            years: "১৮৬৩-১৯২৯",
+            enYears: "1863-1929",
+            desc: "ধনবাড়ীর নবাব। ঢাকা বিশ্ববিদ্যালয় প্রতিষ্ঠার অন্যতম অগ্রদূত ও অবিভক্ত বাংলার প্রথম মুসলিম মন্ত্রী।",
+            enDesc: "Nawab of Dhanbari. A pioneer behind the founding of the University of Dhaka and the first Muslim minister of undivided Bengal.",
+            image: "images/people/nawab-ali-chowdhury.jpg",
+            credit: "পাবলিক ডোমেইন, Wikimedia Commons",
+            creditLink: "https://commons.wikimedia.org/wiki/File:Syed_Nawab_Ali_Chowdhury.JPG"
+        },
+        {
+            id: "kader-siddique",
+            name: "বঙ্গবীর আব্দুল কাদের সিদ্দিকী (বীর উত্তম)",
+            enName: "Bangabir Abdul Kader Siddique (Bir Uttam)",
+            title: "কাদেরিয়া বাহিনীর প্রধান",
+            enTitle: "Commander of the Kaderia Bahini",
+            years: "মুক্তিযোদ্ধা",
+            enYears: "Freedom Fighter",
+            desc: "১৯৭১ সালের মুক্তিযুদ্ধে টাঙ্গাইলে কাদেরিয়া বাহিনী গড়ে তুলে নেতৃত্ব দেন। বীরত্বের জন্য বীর উত্তম খেতাব পান।",
+            enDesc: "Raised and led the Kaderia Bahini in Tangail during the 1971 Liberation War and was awarded the gallantry title Bir Uttam.",
+            image: "images/people/kader-siddique.jpg",
+            credit: "SazzadHossain, CC BY-SA 4.0",
+            creditLink: "https://commons.wikimedia.org/wiki/File:Abdul_Kader_Siddique_cropped).jpg"
+        },
+        {
+            id: "mamunur-rashid",
+            name: "মামুনুর রশীদ",
+            enName: "Mamunur Rashid",
+            title: "নাট্যকার, অভিনেতা ও নির্দেশক",
+            enTitle: "Playwright, Actor & Director",
+            years: "জন্ম ১৯৪৮",
+            enYears: "Born 1948",
+            desc: "স্বাধীনতার পর বাংলাদেশের মঞ্চনাটক আন্দোলনের পথিকৃৎ। তাঁর নাটকে সাধারণ মানুষের সংগ্রাম ফুটে ওঠে। ২০১২ সালে একুশে পদক পান।",
+            enDesc: "A pioneer of Bangladesh's post-independence theatre movement whose plays portray the struggles of ordinary people. Ekushey Padak, 2012.",
+            image: "images/people/mamunur-rashid.jpg",
+            credit: "Nahid.rajbd, CC BY-SA 4.0",
+            creditLink: "https://commons.wikimedia.org/wiki/File:Mamunur_Rashid_(cropped).jpg"
+        },
+        {
+            id: "manna",
+            name: "মান্না (আসলাম তালুকদার)",
+            enName: "Manna (Aslam Talukder)",
+            title: "চলচ্চিত্র অভিনেতা ও প্রযোজক",
+            enTitle: "Film Actor & Producer",
+            years: "১৯৬৪-২০০৮",
+            enYears: "1964-2008",
+            desc: "ঢাকাই চলচ্চিত্রের তুমুল জনপ্রিয় নায়ক। বীর সৈনিক ছবির জন্য সেরা অভিনেতার জাতীয় চলচ্চিত্র পুরস্কার পান।",
+            enDesc: "One of the most popular heroes of Dhallywood cinema. He won the National Film Award for Best Actor for Bir Soinik.",
+            image: "images/people/manna.jpg",
+            credit: "Boss.Mohib, CC BY 4.0",
+            creditLink: "https://commons.wikimedia.org/wiki/File:SM_Aslam_Talukder_Manna.jpg"
+        },
+        {
+            id: "rp-saha",
+            name: "দানবীর রণদা প্রসাদ সাহা (আর পি সাহা)",
+            enName: "Danobir Ranada Prasad Saha (R.P. Saha)",
+            title: "সমাজসেবক ও শিক্ষানুরাগী",
+            enTitle: "Philanthropist",
+            years: "১৮৯৬-১৯৭১",
+            enYears: "1896-1971",
+            desc: "মির্জাপুরের কুমুদিনী হাসপাতাল ও ভারতেশ্বরী হোমসের প্রতিষ্ঠাতা। ১৯৭১ সালে পাকিস্তানি বাহিনী তাঁকে ধরে নিয়ে যায়। ১৯৭৮ সালে মরণোত্তর স্বাধীনতা পুরস্কার পান।",
+            enDesc: "Founder of Kumudini Hospital and Bharateswari Homes in Mirzapur. He was abducted by the Pakistan army in 1971 and honoured with the Independence Award in 1978.",
+            image: "",
+            credit: "",
+            creditLink: ""
+        },
+        {
+            id: "ibrahim-khan",
+            name: "প্রিন্সিপাল ইব্রাহীম খাঁ",
+            enName: "Principal Ibrahim Khan",
+            title: "সাহিত্যিক ও শিক্ষাবিদ",
+            enTitle: "Writer & Educationist",
+            years: "শিক্ষাবিদ",
+            enYears: "Educationist",
+            desc: "করটিয়া সা'দত কলেজের প্রতিষ্ঠাতা অধ্যক্ষ। নাটক, প্রবন্ধ ও শিক্ষাবিস্তারে অবদানের জন্য স্মরণীয়।",
+            enDesc: "Founding principal of Saadat College, Korotia, remembered for his plays, essays and work in spreading education.",
+            image: "",
+            credit: "",
+            creditLink: ""
         }
     ],
 
     jobsAndNotices: [
         {
-            id: "job-1",
-            title: "টাঙ্গাইল জেলা প্রশাসকের কার্যালয়ে বিভিন্ন পদে জনবল নিয়োগ",
-            enTitle: "Recruitment of Staff at Tangail Deputy Commissioner's Office",
-            organization: "জেলা প্রশাসকের কার্যালয়, টাঙ্গাইল",
-            enOrganization: "Office of the Deputy Commissioner, Tangail",
-            deadline: "চলমান বিজ্ঞপ্তি",
-            enDeadline: "Active Circular",
-            category: "সরকারি চাকরি",
-            enCategory: "Government Service",
+            id: "bdjobs",
+            title: "বিডিজবস: টাঙ্গাইলের চাকরি",
+            enTitle: "Bdjobs: jobs in Tangail",
+            category: "বেসরকারি",
+            enCategory: "Private",
+            link: "https://bdjobs.com/h/jobs?location=63"
+        },
+        {
+            id: "teletalk",
+            title: "টেলিটক: সরকারি চাকরির আবেদন",
+            enTitle: "Teletalk: government job applications",
+            category: "সরকারি",
+            enCategory: "Government",
+            link: "https://alljobs.teletalk.com.bd/jobs/government"
+        },
+        {
+            id: "dc",
+            title: "জেলা প্রশাসন, টাঙ্গাইল: নোটিশ",
+            enTitle: "Tangail District Administration notices",
+            category: "জেলা প্রশাসন",
+            enCategory: "District Administration",
             link: "https://tangail.gov.bd"
         },
         {
-            id: "job-2",
-            title: "মাওলানা ভাসানী বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়ে শিক্ষক ও কর্মকর্তা নিয়োগ",
-            enTitle: "Faculty & Officer Recruitment at MBSTU",
-            organization: "এমবিএসটিইউ (MBSTU)",
-            enOrganization: "MBSTU University Authority",
-            deadline: "বিশ্ববিদ্যালয় ওয়েবসাইট দেখুন",
-            enDeadline: "Check University Portal",
-            category: "বিশ্ববিদ্যালয় / শিক্ষা",
-            enCategory: "University / Academic",
-            link: "https://mbstu.ac.bd"
-        },
-        {
-            id: "job-3",
-            title: "কুমুদিনী কমপ্লেক্স ও হাসপাতালে নার্স এবং মেডিকেল টেকনোলজিস্ট নিয়োগ",
-            enTitle: "Nurses & Medical Technologists Recruitment at Kumudini Complex",
-            organization: "কুমুদিনী ওয়েলফেয়ার ট্রাস্ট",
-            enOrganization: "Kumudini Welfare Trust",
-            deadline: "নিয়মিত ওয়াক-ইন ও বিজ্ঞপ্তি",
-            enDeadline: "Regular Walk-in & Circular",
-            category: "স্বাস্থ্যসেবা",
-            enCategory: "Healthcare Services",
-            link: "https://kumudini.org.bd"
-        },
-        {
-            id: "job-4",
-            title: "টাঙ্গাইল পল্লী বিদ্যুৎ সমিতি মিটার রিডার ও লাইনম্যান নিয়োগ",
-            enTitle: "Meter Readers & Linemen Recruitment at Tangail PBS",
-            organization: "টাঙ্গাইল পল্লী বিদ্যুৎ সমিতি",
-            enOrganization: "Tangail Palli Bidyut Samity",
-            deadline: "অফিসিয়াল সার্কুলার অনুযায়ী",
-            enDeadline: "As per Official Circular",
-            category: "বিদ্যুৎ বিভাগ",
-            enCategory: "Power Utility",
-            link: "https://reb.tangail.gov.bd"
+            id: "mbstu",
+            title: "মাভাবিপ্রবি: নিয়োগ বিজ্ঞপ্তি",
+            enTitle: "MBSTU job circulars",
+            category: "বিশ্ববিদ্যালয়",
+            enCategory: "University",
+            link: "https://mbstu.ac.bd/job-circular"
         }
     ],
 
@@ -1146,25 +1260,25 @@ const TANGAIL_DATA = {
             mapQuery: "Phoni Mishtanna Bhandar, Tangail"
         },
         {
-            id: "intu-tube-doi",
-            name: "ইনটু মিষ্টান্ন ভান্ডার ও ইনটুর টিউব দই",
-            enName: "Intu Confectionery & Viral Tube Yogurt",
-            shopType: "উদ্ভাবনী মিষ্টি ও জনপ্রিয় টিউব দই",
-            enShopType: "Innovative Sweets & Tube Yogurt",
-            location: "টাঙ্গাইল শহর (পুরাতন বাসস্ট্যান্ড ও নিরালা মোড় এলাকা)",
+            id: "indutir-doi",
+            name: "ইন্দুটির দই",
+            enName: "Indutir Doi (Yogurt)",
+            shopType: "জনপ্রিয় মিষ্টি দই",
+            enShopType: "Popular Sweet Yogurt",
+            location: "টাঙ্গাইল শহর (পুরাতন বাসস্ট্যান্ড ও নিরালা মোড় এলাকা)",
             enLocation: "Tangail Town (Old Bus Stand & Nirala Mor)",
-            history: "টাঙ্গাইলের মিষ্টির ঐতিহ্যে ইনটু মিষ্টান্ন ভান্ডার নিয়ে এসেছে এক যুগান্তকারী ও আধুনিক উদ্ভাবন — 'টিউব দই' (Tube Doi/Yogurt)। দূরপাল্লার ভ্রমণকারী, শিশু ও মিষ্টিপ্রেমীদের মাঝে এটি তুমুল জনপ্রিয়।",
-            enHistory: "Created the viral and widely acclaimed innovation of premium creamy yogurt packed in hygienic squeeze tubes for easy on-the-go enjoyment.",
-            speciality: "বিশেষ ফুড-গ্রেড প্লাস্টিক টিউবে প্যাক করা প্রিমিয়াম স্বাদের সুস্বাদু ক্ষীরসা দই। চামচ ছাড়াই সহজে টিউব চেপে খাওয়া যায়। এটি বহন করা সহজ, নষ্ট হয় না এবং উপহারের জন্য চমৎকার। পাশাপাশি এদের তৈরি চমচম ও মালাই চমচমও দারুণ সুস্বাদু।",
-            enSpeciality: "Premium kheer yogurt sealed in food-grade tubes, edible anywhere without spoons. Mess-free, durable, and an iconic souvenir from Tangail.",
-            famousItems: ["ইনটুর বিখ্যাত টিউব দই", "হালকা মিষ্টির ক্ষীর দই", "স্পেশাল চমচম", "মালাই চমচম"],
-            enFamousItems: ["Intu's Famous Tube Yogurt", "Kheer Shahi Yogurt", "Special Chomchom", "Malai Chomchom"],
-            priceRange: "টিউব দই: ৫০-১০০ টাকা/পিস, চমচম: ৪০০-৫২০ টাকা/কেজি",
-            enPriceRange: "Tube Yogurt: 50-100 BDT/pc, Chomchom: 400-520 BDT/kg",
-            bestPlaces: "ইনটু মিষ্টান্ন ভান্ডার, টাঙ্গাইল",
-            enBestPlaces: "Intu Mishtanna Bhandar, Tangail Town",
+            history: "টাঙ্গাইলের মিষ্টিপ্রেমীদের কাছে ইন্দুটির দই একটি পরিচিত নাম।",
+            enHistory: "Indutir Doi is a familiar name among sweet lovers in Tangail.",
+            speciality: "ঘন ও সুস্বাদু ক্ষীরসা দই। পাশাপাশি চমচম ও মালাই চমচমও পাওয়া যায়।",
+            enSpeciality: "Thick, creamy kheersa yogurt. Chomchom and malai chomchom are also available.",
+            famousItems: ["ইন্দুটির দই", "ক্ষীর দই", "স্পেশাল চমচম", "মালাই চমচম"],
+            enFamousItems: ["Indutir Doi", "Kheer Yogurt", "Special Chomchom", "Malai Chomchom"],
+            priceRange: "দোকানে বর্তমান দাম জেনে নিন",
+            enPriceRange: "Ask the shop for the current price",
+            bestPlaces: "টাঙ্গাইল শহর",
+            enBestPlaces: "Tangail Town",
             image: "https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=600&q=80",
-            mapQuery: "Intu Mishtanna Bhandar, Tangail"
+            mapQuery: "ইন্দুটির দই, টাঙ্গাইল"
         },
         {
             id: "misti-mela-nirala",
@@ -1193,7 +1307,7 @@ const TANGAIL_DATA = {
             enName: "Famous Jamurki Sondesh (GI Certified)",
             shopType: "স্বীকৃত জিআই পণ্য ও ঐতিহ্যবাহী মিষ্টি",
             enShopType: "GI Certified Traditional Confectionery",
-            location: "জামুর্কি বাজার, দেলদুয়ার, টাঙ্গাইল",
+            location: "জামুর্কি বাজার, মির্জাপুর, টাঙ্গাইল",
             enLocation: "Jamurki Bazar, Mirzapur, Tangail",
             history: "ব্রিটিশ আমলে জামুর্কির মোদক পরিবারের হাত ধরে শুরু হওয়া প্রায় দেড় শতাব্দীর প্রাচীন ঐতিহ্য। এটি বাংলাদেশ সরকার ও আন্তর্জাতিকভাবে স্বীকৃত টাঙ্গাইল জেলার অন্যতম প্রধান ভৌগোলিক নির্দেশক (GI) পণ্য।",
             enHistory: "A 150-year heritage started by the Modak sweetmaker families during the British raj, recognized nationally as an official GI sweet.",
@@ -1203,7 +1317,7 @@ const TANGAIL_DATA = {
             enFamousItems: ["Authentic Jamurki Sondesh", "Kheer-chhana Sondesh", "Nolin's Sweets", "Chhana Chomchom"],
             priceRange: "৪৫০ - ৬৫০ টাকা / কেজি",
             enPriceRange: "450 - 650 BDT / kg",
-            bestPlaces: "জামুর্কি বাজার মোদক মিষ্টি পট্টি, দেলদুয়ার",
+            bestPlaces: "জামুর্কি বাজার মোদক মিষ্টি পট্টি, মির্জাপুর",
             enBestPlaces: "Jamurki Bazar Modak Patti, Mirzapur",
             image: "images/jamurki_sondesh.jpg",
             mapQuery: "Jamurki Bazar, Mirzapur, Tangail"
@@ -1569,242 +1683,3 @@ const TANGAIL_DATA = {
 };
 
 
-// Bot knowledge patterns for intelligent conversation (100% Bilingual BN & EN)
-const BOT_RESPONSES = [
-    {
-        keywords: ["জনসংখ্যা", "শুমারি", "আদমশুমারি", "জনমিতি", "ছেলে", "মেয়ে", "হিন্দু", "মুসলিম", "শিক্ষার হার", "ঘনত্ব"],
-        enKeywords: ["population", "census", "demographics", "literacy", "religion", "gender", "male", "female", "muslim", "hindu", "density"],
-        answer: "📊 **টাঙ্গাইল জেলা জনশুমারি ২০২২ (BBS পরিসংখ্যান)**:\n\n" +
-                "• **মোট জনসংখ্যা**: ৪০,৩৭,০১৬ জন\n" +
-                "• 👨 **ছেলে / পুরুষ**: ১৯,৫৩,৮০০ জন (**৪৮.৪০%**)\n" +
-                "• 👩 **মেয়ে / নারী**: ২০,৮৩,০১৬ জন (**৫১.৫৯%**)\n" +
-                "• ⚧️ **তৃতীয় লিঙ্গ**: ২০০ জন (০.০১%)\n" +
-                "• 🎓 **শিক্ষার হার**: **৬৮.৯০%** (পুরুষ ৭১.২০%, নারী ৬৬.৮০%)\n\n" +
-                "🕌 **ধর্মভিত্তিক অনুপাত**:\n" +
-                "• মুসলিম: **৮৮.২২%** (৩৫,৬১,৫৮০ জন)\n" +
-                "• হিন্দু: **১০.৭৫%** (৪,৩৪,১৫০ জন)\n" +
-                "• খ্রিস্টান (গারো সম্প্রদায়): **০.৯৫%** (৩৮,১২০ জন)\n" +
-                "• বৌদ্ধ ও অন্যান্য: **০.০৮%** (৩,১৬৬ জন)\n\n" +
-                "বিস্তারিত চার্ট ও পরিসংখ্যান দেখতে উপরে '৪০ লক্ষ+' কার্ডটিতে ক্লিক করুন!",
-        enAnswer: "📊 **Tangail District Census 2022 (BBS Statistics)**:\n\n" +
-                  "• **Total Population**: 4,037,016\n" +
-                  "• 👨 **Male**: 1,953,800 (**48.40%**)\n" +
-                  "• 👩 **Female**: 2,083,016 (**51.59%**)\n" +
-                  "• ⚧️ **Third Gender**: 200 (0.01%)\n" +
-                  "• 🎓 **Literacy Rate**: **68.90%** (Male: 71.20%, Female: 66.80%)\n\n" +
-                  "🕌 **Religious Demographics**:\n" +
-                  "• Muslim: **88.22%** (3,561,580)\n" +
-                  "• Hindu: **10.75%** (434,150)\n" +
-                  "• Christian (Indigenous Garo): **0.95%** (38,120)\n" +
-                  "• Buddhist & Others: **0.08%** (3,166)\n\n" +
-                  "Click on the '4.0M+ Population' stat card above to view interactive charts and full demographic data!"
-    },
-    {
-        keywords: ["ম্যাপ", "মানচিত্র", "সীমানা", "চতুর্সীমা", "নদী", "অবস্থান"],
-        enKeywords: ["map", "boundary", "boundaries", "rivers", "geography", "location", "area"],
-        answer: "🗺️ **টাঙ্গাইল জেলার মানচিত্র ও ভৌগোলিক চতুর্সীমা**:\n\n" +
-                "• **মোট আয়তন**: ৩,৪১৪.৩৫ বর্গ কিলোমিটার\n" +
-                "• ⬆️ **উত্তরে**: জামালপুর জেলা\n" +
-                "• ⬇️ **দক্ষিণে**: ঢাকা ও মানিকগঞ্জ জেলা\n" +
-                "• ➡️ **পূর্বে**: ময়মনসিংহ ও গাজীপুর জেলা\n" +
-                "• ⬅️ **পশ্চিমে**: যমুনা নদী ও সিরাজগঞ্জ জেলা\n" +
-                "• 🌊 **প্রধান নদী**: যমুনা, ধলেশ্বরী, লৌহজং, বংশী, ঝিনাই, ফটিকজানি\n\n" +
-                "সম্পূর্ণ ইন্টারেক্টিভ গুগল ম্যাপ ও নদী-বনাঞ্চলের তথ্য দেখতে উপরে '৩,৪১৪ বর্গ কিমি' কার্ডে ক্লিক করুন!",
-        enAnswer: "🗺️ **Tangail District Geographical Profile & Boundaries**:\n\n" +
-                  "• **Total Area**: 3,414.35 square kilometers\n" +
-                  "• ⬆️ **North**: Jamalpur District\n" +
-                  "• ⬇️ **South**: Dhaka and Manikganj Districts\n" +
-                  "• ➡️ **East**: Mymensingh and Gazipur Districts\n" +
-                  "• ⬅️ **West**: Jamuna River and Sirajganj District\n" +
-                  "• 🌊 **Major Rivers**: Jamuna, Dhaleshwari, Louhajang, Bangshi, Jhinai, Fatikjani\n\n" +
-                  "Click on the '3,414 sq km' stat card above to explore the interactive Google Map and boundary breakdown!"
-    },
-    {
-        keywords: ["জামুর্কি", "সন্দেশ", "জামুর্কির সন্দেশ"],
-        enKeywords: ["jamurki", "sondesh", "jamurki sandesh"],
-        answer: "🧁 **জামুর্কির সন্দেশ**: টাঙ্গাইলের দেলদুয়ার উপজেলার জামুর্কি বাজারের শতবর্ষী ঐতিহ্যবাহী মিষ্টি। খাঁটি গাভীর দুধের ছানা ও চিনির সুষম পাকে তৈরি এই সন্দেশ টাঙ্গাইলের ৪টি স্বীকৃত **জিআই (GI) সনদপ্রাপ্ত** পণ্যের অন্যতম!",
-        enAnswer: "🧁 **Jamurki Sondesh**: A century-old traditional delicacy from Jamurki Bazar in Mirzapur upazila, Tangail. Made from pure cow milk curd and sugar without artificial preservatives, it is officially certified as one of Tangail's 4 recognized **Geographical Indication (GI)** heritage products!"
-    },
-    {
-        keywords: ["জিআই", "ভৌগোলিক নির্দেশক", "স্বীকৃত পণ্য", "জিআই সনদ"],
-        enKeywords: ["gi", "geographical indication", "gi products", "certified", "heritage products"],
-        answer: "🏅 **টাঙ্গাইল জেলার ৪টি স্বীকৃত জিআই (GI) পণ্য**:\n" +
-                "১. **টাঙ্গাইল শাড়ি** — জিআই সনদ নং ৫৪\n" +
-                "২. **পোড়াবাড়ির চমচম** — জিআই সনদ নং ৪২\n" +
-                "৩. **মধুপুরের আনারস** — জিআই সনদ নং ৪১\n" +
-                "৪. **জামুর্কির সন্দেশ** — জিআই সনদ নং ৬৪\n\n" +
-                "টাঙ্গাইলের ৪টি জাতীয় ও আন্তর্জাতিকভাবে স্বীকৃত জিআই পণ্যের অধিকারী!",
-        enAnswer: "🏅 **Tangail's 4 Officially Recognized GI Certified Products**:\n" +
-                  "1. **Tangail Handloom Saree** — GI Certificate #54\n" +
-                  "2. **Porabari Chomchom** — GI Certificate #42\n" +
-                  "3. **Madhupur Pineapple** — GI Certificate #41\n" +
-                  "4. **Jamurki Sondesh** — GI Certificate #64\n\n" +
-                  "These four recognized GI products are the pride of Tangail!"
-    },
-    {
-        keywords: ["চমচম", "মিষ্টি", "পোড়াবাড়ি", "পোড়াবাড়ি", "মিষ্টান্ন", "দশরথ"],
-        enKeywords: ["chomchom", "sweets", "porabari", "porabarir chomchom", "sweetmeat", "dessert"],
-        answer: "🍬 **পোড়াবাড়ির চমচম**: মিষ্টির রাজা হিসেবে বিশ্বখ্যাত! ব্রিটিশ আমলে দশরথ গৌড় পোড়াবাড়িতে ধলেশ্বরী নদীর বিশেষ মিষ্টি পানি এবং খাঁটি ছানা দিয়ে এই চমচমের সূচনা করেন। আসল চমচম কিনতে টাঙ্গাইল শহরের **পাঁচআনি বাজার** (জয়কালী, গোপাল, ফণী মিষ্টান্ন ভান্ডার) ও **পোড়াবাড়ি বাজারে** যাওয়া সর্বোত্তম।",
-        enAnswer: "🍬 **Porabari Chomchom**: Acclaimed worldwide as the King of Sweets! Originated during the British era by Dasharath Gour in Porabari using pure cow milk curd and Dhaleshwari river water. For authentic Chomchom, visit **Panchani Bazar** (Joykali, Gopal, Phani sweet shops) or **Porabari Bazar** in Tangail."
-    },
-    {
-        keywords: ["জয়কালী", "জয়কালী", "জয়কালী মিষ্টান্ন"],
-        enKeywords: ["joykali", "joykali mistanna bhandar", "joykali sweets"],
-        answer: "🏪 **শ্রী শ্রী জয়কালী মিষ্টান্ন ভান্ডার**: টাঙ্গাইল শহরের পাঁচআনি বাজারে অবস্থিত শতাব্দী প্রাচীন ও অত্যন্ত জনপ্রিয় মিষ্টির দোকান। পোড়াবাড়ির আসল চমচম, ছানার জিলাপি এবং রসকদম্বের জন্য এটি বিখ্যাত।",
-        enAnswer: "🏪 **Shree Shree Joykali Mishtanna Bhandar**: A legendary century-old sweetmeat confectionery located in Panchani Bazar, Tangail town. Famous for hot authentic Porabari Chomchom, Chhana Jilapi, and Roshkodom. A must-visit destination for travelers!"
-    },
-    {
-        keywords: ["গোপাল", "গোপাল মিষ্টান্ন", "গোপাল মিষ্টান্ন ভান্ডার"],
-        enKeywords: ["gopal", "gopal confectionery", "gopal mishtanna bhandar"],
-        answer: "🏪 **গোপাল মিষ্টান্ন ভান্ডার**: পাঁচআনি বাজারের অন্যতম সুপরিচিত ঐতিহ্যবাহী প্রতিষ্ঠান। ঘন মাওয়ায় মোড়ানো রসালো চমচম, বালুশাহী এবং পেঁড়া সন্দেশের জন্য এটি বিশেষভাবে সমাদৃত।",
-        enAnswer: "🏪 **Gopal Mishtanna Bhandar**: A renowned heritage sweet house in Panchani Bazar. Highly praised for its thick mawa-coated juicy Chomchom, crispy Balushai, and Special Peda Sondesh."
-    },
-    {
-        keywords: ["ফণী", "ফনি", "ফণী মিষ্টান্ন"],
-        enKeywords: ["phoni", "foni", "phani", "phoni mishtanna bhandar"],
-        answer: "🏪 **ফণী মিষ্টান্ন ভান্ডার**: পাঁচআনি বাজারের প্রাচীন মিষ্টির দোকানগুলোর অন্যতম। ঐতিহ্যবাহী পদ্ধতিতে দীর্ঘ সময় জ্বাল দিয়ে তৈরি লালচে পোড়াবাড়ির চমচম ও ক্ষীরভোগের জন্য এটি পরিচিত।",
-        enAnswer: "🏪 **Phoni Mishtanna Bhandar**: One of Tangail's oldest sweet shops in Panchani Bazar, celebrated for slow-simmered reddish authentic Porabari Chomchom and creamy Kheerbhog."
-    },
-    {
-        keywords: ["ইনটু", "টিউব দই", "ইনটুর দই", "দই"],
-        enKeywords: ["intu", "tube doi", "tube yogurt", "intu yogurt"],
-        answer: "🥛 **ইনটুর ভাইরাল টিউব দই**: টাঙ্গাইলের আধুনিক মিষ্টি উদ্ভাবন! স্বাস্থ্যসম্মত স্কুইজ টিউবে পরিবেশন করা ঘন ও সুস্বাদু ক্ষীর দই, যা চামচ ছাড়াই যেকোনো জায়গায় সহজে খাওয়া যায়। ভ্রমণপিপাসু ও ভোজনরসিকদের মধ্যে এটি অত্যন্ত জনপ্রিয়।",
-        enAnswer: "🥛 **Intu's Viral Tube Yogurt**: A groundbreaking modern confectionery innovation in Tangail! Deliciously rich caramelized kheer yogurt packaged in hygienic squeeze tubes for easy on-the-go snacking. Wildly popular among travelers and foodies!"
-    },
-    {
-        keywords: ["মন্দির", "কালীবাড়ি", "কালী বাড়ি", "শিবালয়", "শিব মন্দির", "পূজা"],
-        enKeywords: ["temple", "temples", "kali bari", "mandir", "shibaloy", "hindu temple"],
-        answer: "🛕 **টাঙ্গাইলের বিখ্যাত ঐতিহাসিক মন্দিরসমূহ**:\n" +
-                "১. **শ্রী শ্রী বড় কালী বাড়ি** — টাঙ্গাইল সদর (১৫০+ বছরের প্রাচীন কেন্দ্রীয় মন্দির)\n" +
-                "২. **শ্রী শ্রী জয়কালী মন্দির** — পাঁচআনি বাজার\n" +
-                "৩. **উপেন্দ্র সরোবর বারো শিবালয়** — নাগরপুর\n" +
-                "৪. **সন্তোষ জাহ্নবী মহাশ্মশান ও কালী মন্দির** — সন্তোষ\n" +
-                "৫. **পাকুটিয়া রাধাগোবিন্দ জিউ মন্দির** — মির্জাপুর\n" +
-                "৬. **কুমুদিনী নাটমন্দির ও কালী মন্দির** — মির্জাপুর\n" +
-                "৭. **মহেরা জমিদার বাড়ি মন্দির চত্বর** — মির্জাপুর\n" +
-                "৮. **দেলদুয়ার রাধাগোবিন্দ জিউ মন্দির** — দেলদুয়ার\n" +
-                "৯. **এলেঙ্গা প্রাচীন শিব মন্দির** — কালিহাতী\n" +
-                "১০. **করটিয়া রামকৃষ্ণ সেবাশ্রম ও মন্দির** — করটিয়া\n\n" +
-                "ওয়েবসাইটের 'মন্দিরসমূহ' সেকশনে প্রতিটি মন্দিরের ইতিহাস ও গুগল ম্যাপ লোকেশন দেওয়া আছে!",
-        enAnswer: "🛕 **Historic Centenary Temples of Tangail**:\n" +
-                  "1. **Sri Sri Boro Kali Bari** — Tangail Sadar (150+ years old central temple)\n" +
-                  "2. **Joykali Mandir** — Panchani Bazar\n" +
-                  "3. **Upendra Sarobar 12 Shibaloy** — Nagarpur\n" +
-                  "4. **Santosh Jahnavi Temple** — Santosh\n" +
-                  "5. **Pakutia Radhagobinda Jiu Temple** — Mirzapur\n" +
-                  "6. **Kumudini Natmandir & Kali Temple** — Mirzapur\n" +
-                  "7. **Mohera Palace Temple Complex** — Mirzapur\n" +
-                  "8. **Delduar Radhagobinda Temple** — Delduar\n" +
-                  "9. **Elenga Ancient Shiva Temple** — Kalihati\n" +
-                  "10. **Korotia Ramakrishna Ashram & Temple** — Korotia\n\n" +
-                  "Explore the 'Temples' section on this website for photos, significance, and Google Maps directions!"
-    },
-    {
-        keywords: ["শাড়ি", "শাড়ি", "তাঁত", "পাথরাইল", "করটিয়া", "বাজিতপুর", "তাঁতের শাড়ি"],
-        enKeywords: ["saree", "sari", "handloom", "weaving", "pathrail", "tangail saree"],
-        answer: "🥻 **টাঙ্গাইল তাঁতের শাড়ি**: আন্তর্জাতিকভাবে স্বীকৃত জিআই সনদপ্রাপ্ত বাংলাদেশের অহংকার! পাথরাইল, করটিয়া, বাজিতপুর ও বল্লার দক্ষ তাঁতিরা জামদানি, বালুচরি, হাফ সিল্ক ও সুতি শাড়ি বুনে থাকেন। শাড়ি কেনার জন্য পাথরাইল তাঁতপল্লী ও করটিয়া শাড়ির হাট সবচেয়ে বিখ্যাত।",
-        enAnswer: "🥻 **Tangail Handloom Saree**: Internationally renowned GI-certified textile heritage of Bangladesh! Master weavers in Pathrail, Korotia, Bajitpur, and Balla handcraft fine Jamdani, Baluchari, Half Silk, and Cotton sarees. Visit **Pathrail Weaving Hub** and **Korotia Haat** for the best collection!"
-    },
-    {
-        keywords: ["উপজেলা", "কয়টি", "থানা", "কয়টি", "কয়টা"],
-        enKeywords: ["upazila", "upazilas", "how many upazilas", "sub-districts", "thana"],
-        answer: "🗺️ টাঙ্গাইল জেলায় মোট **১২টি প্রশাসনিক উপজেলা** রয়েছে:\n" +
-                "১. টাঙ্গাইল সদর\n" +
-                "২. মির্জাপুর\n" +
-                "৩. মধুপুর\n" +
-                "৪. ধনবাড়ী\n" +
-                "৫. গোপালপুর\n" +
-                "৬. ভূঞাপুর\n" +
-                "৭. ঘাটাইল\n" +
-                "৮. কালিহাতী\n" +
-                "৯. নাগরপুর\n" +
-                "১০. দেলদুয়ার\n" +
-                "১১. বাসাইল\n" +
-                "১২. সখীপুর\n\n" +
-                "প্রতিটি উপজেলার বিস্তারিত আয়তন, ইউনিয়ন ও আকর্ষণ দেখতে '১২টি উপজেলা' কার্ডে ক্লিক করুন!",
-        enAnswer: "🗺️ Tangail District consists of **12 Administrative Upazilas**:\n" +
-                  "1. Tangail Sadar\n" +
-                  "2. Mirzapur\n" +
-                  "3. Madhupur\n" +
-                  "4. Dhanbari\n" +
-                  "5. Gopalpur\n" +
-                  "6. Bhuapur\n" +
-                  "7. Ghatail\n" +
-                  "8. Kalihati\n" +
-                  "9. Nagarpur\n" +
-                  "10. Delduar\n" +
-                  "11. Basail\n" +
-                  "12. Sakhipur\n\n" +
-                  "Click on the '12 Upazilas' stat card above to view full profiles, unions, attractions, and administrative hotlines!"
-    },
-    {
-        keywords: ["মহেরা", "জমিদার", "মহেরা জমিদার বাড়ি", "প্রাসাদ"],
-        enKeywords: ["mohera", "zamindar", "mohera zamindar bari", "mohera palace"],
-        answer: "🏛️ **মহেরা জমিদার বাড়ি**: মির্জাপুরে অবস্থিত ১৮৯০ সালের দৃষ্টিনন্দন ঐতিহাসিক প্রাসাদ। প্রায় ৮ একর এলাকা জুড়ে মহারাজ লজ, আনন্দ ভবন, চৌধুরী লজ, কালীচরণ লজ ও বিশাখা সাগর দীঘি রয়েছে। প্রবেশ ফি: ১০০ টাকা। ঢাকা-টাঙ্গাইল মহাসড়কের নাটিয়াপাড়া বাসস্ট্যান্ড থেকে সহজে সিএনজিযোগে যাওয়া যায়।",
-        enAnswer: "🏛️ **Mohera Zamindar Bari Palace**: A majestic 1890s neoclassical estate in Mirzapur, Tangail, spanning 8 acres with four European palaces (Maharaj Lodge, Ananda Bhaban, Chowdhury Lodge, Kalicharan Lodge) and Bishakha Sagar lake. Entry fee: 100 BDT. Easily reached from Natiapara on the highway."
-    },
-    {
-        keywords: ["২০১", "201", "গম্বুজ", "মসজিদ", "গোপালপুর"],
-        enKeywords: ["201", "dome", "mosque", "201 dome mosque", "gopalpur"],
-        answer: "🕌 **২০১ গম্বুজ মসজিদ**: গোপালপুরের দক্ষিণ পাথালিয়া গ্রামে অবস্থিত পৃথিবীর সবচেয়ে বেশি গম্বুজবিশিষ্ট দৃষ্টিনন্দন মসজিদ। এর রয়েছে ৪৫১ ফুট উঁচু একক মিনার এবং মসজিদের দেয়াল জুড়ে পিতলে খোদাই করা সম্পূর্ণ পবিত্র কুরআন শরিফ। একসঙ্গে ১৫ হাজার মুসল্লি নামাজ আদায় করতে পারেন।",
-        enAnswer: "🕌 **The 201 Dome Mosque**: Located in South Pathalia village, Gopalpur, Tangail, holding the world record for the highest number of domes and a 451-foot minaret. The entire Holy Quran is inscribed in brass on its interior walls, accommodating 15,000 worshippers."
-    },
-    {
-        keywords: ["আতিয়া", "আতিয়া", "১০ টাকা", "১০ টাকার নোট", "দেলদুয়ার"],
-        enKeywords: ["atiya", "atiya mosque", "10 taka note", "delduar"],
-        answer: "🕌 **ঐতিহাসিক আতিয়া মসজিদ**: দেলদুয়ার উপজেলায় অবস্থিত ১৬০৯ সালে নির্মিত সুলতানি ও মুঘল স্থাপত্যরীতির অপূর্ব সংমিশ্রণ। সুফি সাধক বাবা আদম কাশ্মীরির মাজার সংলগ্ন এই ঐতিহাসিক মসজিদটির ছবি বাংলাদেশ ব্যাংকের ১০ টাকার নোটে মুদ্রিত ছিল।",
-        enAnswer: "🕌 **Historic Atiya Mosque**: Erected in 1609 AD in Delduar, blending Sultanate and Mughal terra-cotta craftsmanship in honor of Sufi saint Baba Adam Kashmiri. It was famously depicted on Bangladesh's older 10 Taka banknote."
-    },
-    {
-        keywords: ["মধুপুর", "আনারস", "শালবন", "জাতীয় উদ্যান"],
-        enKeywords: ["madhupur", "pineapple", "sal forest", "national park"],
-        answer: "🍍 **মধুপুর**: বাংলাদেশের রসালো আনারস (জলডুগি ও জায়ান্ট কিউ) এবং লাল মাটির ঐতিহ্যবাহী শালবনের রাজধানী! এখানে রয়েছে ১৯৬২ সালে প্রতিষ্ঠিত মধুপুর জাতীয় উদ্যান, দোখলা ভিআইপি রেস্ট হাউস, হরিণ প্রজনন কেন্দ্র এবং আদিবাসী গারো সম্প্রদায়ের সংস্কৃতি।",
-        enAnswer: "🍍 **Madhupur**: The capital of sweet pineapples and primeval Sal forests in Bangladesh! Features Madhupur National Park (established 1962), deer breeding reserve, Dokhla Forest Rest House, and indigenous Garo cultural heritage."
-    },
-    {
-        keywords: ["হাসপাতাল", "ডাক্তার", "অ্যাম্বুলেন্স", "জরুরি", "এম্বুলেন্স", "স্বাস্থ্য"],
-        enKeywords: ["hospital", "doctor", "ambulance", "emergency", "health", "kumudini"],
-        answer: "🏥 **জরুরি স্বাস্থ্যসেবা হটলাইন**:\n" +
-                "• স্বাস্থ্য বাতায়ন: **১৬২৬৩**\n" +
-                "• মির্জাপুর কুমুদিনী হাসপাতাল: **০২-৯৮৪২৭৭৮**\n" +
-                "• জেলা পুলিশ কন্ট্রোল রুম: **০১৩২০-০৯৭২৯৮**\n" +
-                "• ফায়ার সার্ভিস: **০১৭৩০-০০৩২১১**\n" +
-                "• জাতীয় জরুরি সেবা: **৯৯৯** (সার্বক্ষণিক ফ্রি কল)",
-        enAnswer: "🏥 **Tangail Emergency Healthcare Hotlines**:\n" +
-                  "• Shastho Batayon Health Line: **16263**\n" +
-                  "• Kumudini Hospital (Mirzapur): **02-9842778**\n" +
-                  "• Police Control Room: **01320-097298**\n" +
-                  "• Fire Service & Rescue: **102**\n" +
-                  "• Ambulance & National Emergency: **999** (Toll-free 24/7)"
-    },
-    {
-        keywords: ["ভাসানী", "মওলানা", "কাগমারী", "সন্তোষ", "এমবিএসটিইউ"],
-        enKeywords: ["bhashani", "mawlana bhashani", "santosh", "mbstu"],
-        answer: "✊ **মজলুম জননেতা মওলানা আব্দুল হামিদ খান ভাসানী**: টাঙ্গাইলের সন্তোষে চিরনিদ্রায় শায়িত আছেন। এখানে তাঁর স্মৃতিবিজড়িত মাজার শরিফ, দরবার হল, জাদুঘর এবং তাঁর প্রতিষ্ঠিত ঐতিহ্যবাহী **মাওলানা ভাসানী বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয় (MBSTU)** অবস্থিত।",
-        enAnswer: "✊ **Mawlana Abdul Hamid Khan Bhashani**: Revered leader of the oppressed, resting peacefully in Santosh, Tangail. Visit his memorial shrine, Darbar Hall, and **Mawlana Bhashani Science & Technology University (MBSTU)**."
-    },
-    {
-        keywords: ["পুলিশ", "নিরাপত্তা", "থানা", "এসপি"],
-        enKeywords: ["police", "security", "sp", "police station", "law enforcement"],
-        answer: "🚓 **টাঙ্গাইল জেলা পুলিশ কন্ট্রোল রুম**: ০১৩২০-০৯৭২৯৮ | পুলিশ সুপার (SP): ০১৩২০-০৯৬৩০০। যেকোনো তাৎক্ষণিক জরুরি প্রয়োজনে সরাসরি **৯৯৯** নম্বরে ডায়াল করুন।",
-        enAnswer: "🚓 **Tangail District Police Control Room**: 01320-097298 | Superintendent of Police (SP): 01320-096300. In any immediate emergency, dial **999** for instant assistance."
-    },
-    {
-        keywords: ["যমুনা", "সেতু", "বঙ্গবন্ধু সেতু", "ভূঞাপুর"],
-        enKeywords: ["jamuna", "bridge", "bangabandhu bridge", "bhuapur", "yamuna"],
-        answer: "🌉 **যমুনা সেতু** (সাবেক বঙ্গবন্ধু সেতু): ভূঞাপুর সীমান্তে অবস্থিত বাংলাদেশের যোগাযোগ ব্যবস্থার অন্যতম মাইলফলক। সেতু সংলগ্ন যমুনার মনোরম সূর্যাস্ত, চর এবং যমুনা রিসোর্ট পর্যটকদের জন্য আকর্ষণীয় গন্তব্য।",
-        enAnswer: "🌉 **Jamuna Bridge** (formerly Bangabandhu Bridge): Located in Bhuapur connecting northern Bangladesh with the capital. Features spectacular river sunsets, sandbars, and the scenic recreational Jamuna Resort."
-    },
-    {
-        keywords: ["বাসুলিয়া", "চাপড়া বিল", "বাসাইল", "মিনি কক্সবাজার"],
-        enKeywords: ["basulia", "chapra beel", "basail", "mini cox's bazar"],
-        answer: "🌊 **বাসুলিয়া চাপড়া বিল**: বাসাইল উপজেলায় অবস্থিত বিশাল জলরাশি। বর্ষাকালে এটি সাগরের মতো রূপ ধারণ করে বলে একে 'টাঙ্গাইলের মিনি কক্সবাজার' বলা হয়। পানিতে নিমজ্জিত হিজল গাছ ও নৌভ্রমণ এর প্রধান আকর্ষণ।",
-        enAnswer: "🌊 **Basulia Chapra Beel**: Located in Basail, transforming during the monsoon into an oceanic wetland dubbed Tangail's 'Mini Cox\\'s Bazar', featuring boat rides through flooded Hijol groves."
-    },
-    {
-        keywords: ["হাই", "হ্যালো", "কেমন", "বট", "টাঙ্গাইল বট"],
-        enKeywords: ["hello", "hi", "hey", "bot", "tangailbot"],
-        answer: "👋 আসসালামু আলাইকুম ও শুভেচ্ছা! আমি **T-Tangail Info** — ঐতিহ্যবাহী টাঙ্গাইল জেলার তথ্য সহায়তাকারী AI।\n\nটাঙ্গাইলের পোড়াবাড়ির চমচম, ৪টি জিআই পণ্য, তাঁতের শাড়ি, ১২টি উপজেলা, দর্শনীয় স্থান, ঐতিহাসিক মন্দির বা জরুরি হটলাইন সম্পর্কে যেকোনো প্রশ্ন করুন!",
-        enAnswer: "👋 Hello and welcome! I am **T-Tangail Info** — your smart digital assistant for Tangail District.\n\nFeel free to ask me anything about Tangail\\'s Porabari Chomchom, 4 GI certified products, handloom sarees, 12 upazilas, tourist sites, historic temples, or 24/7 emergency hotlines!"
-    }
-];

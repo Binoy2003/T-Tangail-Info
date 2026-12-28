@@ -81,12 +81,15 @@ python TangailBot/bot.py
 
 ```text
 index.html        ওয়েবসাইটের মূল পেজ
-app.js            সার্চ, ভাষা, পপআপ ও প্রশ্নোত্তর বট
+app.js            সার্চ, ভাষা, পপআপ ও সেকশন
+bot.js            AI বন্ধ থাকলে সাইটের তথ্য থেকে উত্তর
 data.js           টাঙ্গাইলের সব তথ্য (বাংলা ও ইংরেজি)
 style.css         ডিজাইন
+tailwind.css      তৈরি করা CSS। ক্লাস বদলালে চালান: npm install, তারপর npm run build:css
 images/           ছবি
 chat.js           চ্যাট উইন্ডো
 api/chat.mjs      AI চ্যাটের সার্ভার কোড (Vercel Function)
+api/jobs.mjs      বিডিজবস ও টেলিটক থেকে চলমান চাকরির তালিকা (Vercel Function)
 serve.js          লোকাল সার্ভার (Node.js)
 serve.py          লোকাল সার্ভার (Python)
 vercel.json       Vercel হোস্টিং সেটিংস
@@ -95,6 +98,8 @@ TangailBot/       টেলিগ্রাম বট
 ```
 
 **প্রযুক্তি:** HTML, JavaScript, Tailwind CSS, Lucide Icons, Python
+
+**ছবির উৎস:** সূর্যসন্তানদের ছবি Wikimedia Commons থেকে, প্রতিটির লাইসেন্স ও লিংক ছবির নিচে দেওয়া আছে। জেলা প্রশাসকের কার্যালয়ের ছবি [tangail.gov.bd](https://tangail.gov.bd) থেকে।
 
 ---
 
@@ -105,7 +110,7 @@ T-Tangail Info is a bilingual (Bangla and English) website about Tangail Distric
 - Profiles of all 12 upazilas, tourist attractions and travel information
 - The district's four GI products and its famous sweet shops
 - A directory of the Deputy Commissioner's Office and emergency contacts
-- Education, notable people, Census 2022 figures and job links
+- Education, notable people, Census 2022 figures and a job list that updates itself
 - Live search, dark mode and a question-and-answer bot that replies from the site's own data
 
 To run it, open `index.html` in a browser, or run `node serve.js` and visit `http://localhost:5050`. The Telegram bot in `TangailBot/` needs a `BOT_TOKEN` in a `.env` file; its main menu works today and detailed content is still being added.
