@@ -594,5 +594,12 @@ const generateBotReply = (() => {
         return unknownAnswer(question, en);
     }
     reply.reset = () => { lastEntity = null; };
+    // Shared with the site search (search.js)
+    reply.fold = fold;
+    reply.find = text => {
+        const words = fold(text).split(" ").filter(Boolean);
+        return entities.map(({ item, aliases }) => ({ item, match: bestAlias(aliases, words) })).filter(found => found.match)
+            .map(({ item, match }) => ({ item, score: match.score, whole: match.used.length === words.length }));
+    };
     return reply;
 })();
