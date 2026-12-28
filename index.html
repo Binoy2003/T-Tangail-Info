@@ -301,12 +301,12 @@
     <!-- SECTION: HERITAGE & GI PRODUCTS -->
     <section id="heritage" class="py-16 bg-white dark:bg-slate-900 border-t border-slate-200 dark:border-slate-800">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex flex-col md:flex-row md:items-end justify-between mb-10">
+            <div class="max-w-3xl mb-10">
                 <div>
                     <span class="text-emerald-600 dark:text-emerald-400 font-semibold text-sm uppercase tracking-wider" data-i18n="sec_heritage_tag">গৌরব ও স্বকীয়তা</span>
                     <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 dark:text-white mt-1" data-i18n="sec_heritage_title">টাঙ্গাইলের ৪টি স্বীকৃত জিআই (GI) পণ্য</h2>
                 </div>
-                <p class="text-sm text-slate-500 dark:text-slate-400 mt-2 md:mt-0 max-w-md" data-i18n="sec_heritage_desc">টাঙ্গাইল শাড়ি, পোড়াবাড়ির চমচম, মধুপুরের আনারস ও জামুর্কির সন্দেশ। চমচম বা সন্দেশে ক্লিক করে দেখুন বিখ্যাত মিষ্টির দোকান ও গুগল ম্যাপ।</p>
+                <p class="text-sm sm:text-base text-slate-600 dark:text-slate-300 mt-2 leading-relaxed" data-i18n="sec_heritage_desc">ভৌগোলিক নির্দেশক (জিআই) স্বীকৃতি পাওয়া টাঙ্গাইল শাড়ি, পোড়াবাড়ির চমচম, মধুপুরের আনারস ও জামুর্কির সন্দেশের পরিচিতি। কার্ডে ক্লিক করলে ইতিহাস, কোথায় পাবেন আর মিষ্টির দোকানের ম্যাপ দেখা যাবে।</p>
             </div>
 
             <div id="heritage-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
@@ -321,7 +321,7 @@
             <div class="text-center max-w-3xl mx-auto mb-10">
                 <span class="text-emerald-600 dark:text-emerald-400 font-semibold text-sm uppercase tracking-wider" data-i18n="sec_upazila_tag">উপজেলা পরিচিতি</span>
                 <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 dark:text-white mt-1" data-i18n="sec_upazila_title">টাঙ্গাইল জেলার ১২টি উপজেলা নির্দেশিকা</h2>
-                <p class="text-sm text-slate-500 dark:text-slate-400 mt-2" data-i18n="sec_upazila_desc">প্রতিটি উপজেলার আয়তন, পৌরসভা, ইউনিয়ন, দর্শনীয় স্থান ও প্রয়োজনীয় যোগাযোগের তথ্য।</p>
+                <p class="text-sm sm:text-base text-slate-600 dark:text-slate-300 mt-2 leading-relaxed" data-i18n="sec_upazila_desc">টাঙ্গাইলের ১২টি উপজেলার আয়তন, ইউনিয়ন, পৌরসভা ও দর্শনীয় স্থান। যেকোনো উপজেলায় ক্লিক করলে বিস্তারিত তথ্য ও ম্যাপ খুলবে।</p>
                 <!-- Quick Filter Search for Upazilas -->
                 <div class="mt-4 max-w-md mx-auto">
                     <input 
@@ -343,13 +343,14 @@
     <!-- SECTION: TOURIST SPOTS -->
     <section id="tourist" class="py-16 bg-white dark:bg-slate-900 border-t border-slate-200 dark:border-slate-800">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex flex-col md:flex-row md:items-end justify-between mb-8">
+            <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-4 mb-8">
                 <div>
                     <span class="text-emerald-600 dark:text-emerald-400 font-semibold text-sm uppercase tracking-wider" data-i18n="sec_tourist_tag">পর্যটন ও ভ্রমণ গাইড</span>
                     <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 dark:text-white mt-1" data-i18n="sec_tourist_title">টাঙ্গাইলের সেরা দর্শনীয় ও প্রত্নতাত্ত্বিক স্থান</h2>
+                    <p class="text-sm sm:text-base text-slate-600 dark:text-slate-300 mt-2 max-w-3xl leading-relaxed" data-i18n="sec_tourist_desc">জমিদার বাড়ি, ঐতিহাসিক মসজিদ, যমুনা সেতু, বিল ও শালবন। ধরন বেছে নিন, তারপর ছবিতে ক্লিক করে পরিচিতি, যাতায়াত ও ম্যাপ দেখুন।</p>
                 </div>
                 <!-- Category Filter Buttons -->
-                <div class="flex flex-wrap gap-2 mt-4 md:mt-0" id="tourist-category-filters">
+                <div class="flex flex-wrap gap-2 shrink-0" id="tourist-category-filters">
                     <button onclick="filterTouristSpots('all')" class="tourist-filter-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-emerald-600 text-white shadow-sm transition" data-i18n="filter_tourist_all">সবগুলো</button>
                     <button onclick="filterTouristSpots('প্রত্নতাত্ত্বিক')" class="tourist-filter-btn px-3 py-1.5 rounded-lg text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 hover:bg-slate-200 transition" data-i18n="filter_tourist_arch">জমিদার বাড়ি ও প্রত্নতত্ত্ব</button>
                     <button onclick="filterTouristSpots('ধর্মীয়')" class="tourist-filter-btn px-3 py-1.5 rounded-lg text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 hover:bg-slate-200 transition" data-i18n="filter_tourist_mosque">ঐতিহাসিক মসজিদ</button>
@@ -372,7 +373,7 @@
                     <span data-i18n="sec_emergency_tag">সার্বক্ষণিক জরুরি সেবা</span>
                 </div>
                 <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 dark:text-white" data-i18n="sec_emergency_title">জরুরি যোগাযোগ ও স্বাস্থ্যসেবা হটলাইন</h2>
-                <p class="text-sm text-slate-500 dark:text-slate-400 mt-2" data-i18n="sec_emergency_desc">হাসপাতাল, অ্যাম্বুলেন্স, পুলিশ, ফায়ার সার্ভিস ও বিদ্যুৎ বিভাগের যোগাযোগ নম্বর। কল করতে নম্বরে ট্যাপ করুন। যেকোনো জরুরি প্রয়োজনে ৯৯৯-এ কল করুন।</p>
+                <p class="text-sm sm:text-base text-slate-600 dark:text-slate-300 mt-2 leading-relaxed" data-i18n="sec_emergency_desc">জাতীয় হেল্পলাইন, হাসপাতাল, অ্যাম্বুলেন্স, পুলিশ, ফায়ার সার্ভিস ও বিদ্যুৎ সেবার নম্বর। কল বোতামে চাপ দিলেই ফোন যাবে, পাশের বোতামে নম্বর কপি হবে। জরুরি প্রয়োজনে ৯৯৯।</p>
             </div>
 
             <!-- EMERGENCY CARDS BY CATEGORY -->
@@ -385,7 +386,7 @@
     <!-- SECTION: DISTRICT ADMINISTRATION (DC OFFICE) - INTERACTIVE EXCEL DIRECTORY -->
     <section id="administration" class="py-16 bg-slate-50 dark:bg-slate-950 border-t border-slate-200 dark:border-slate-800">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex flex-col md:flex-row md:items-end justify-between mb-8">
+            <div class="max-w-3xl mb-8">
                 <div>
                     <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-100 dark:bg-emerald-950/80 text-emerald-800 dark:text-emerald-300 text-xs font-semibold mb-2">
                         <i data-lucide="building-2" class="w-4 h-4 text-emerald-600"></i>
@@ -393,7 +394,7 @@
                     </div>
                     <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 dark:text-white" data-i18n="sec_admin_title">জেলা প্রশাসন টাঙ্গাইল • জেলা প্রশাসকের কার্যালয় (DC Office)</h2>
                 </div>
-                <p class="text-sm text-slate-500 dark:text-slate-400 mt-2 md:mt-0 max-w-md" data-i18n="sec_admin_desc">জেলা প্রশাসকের কার্যালয়ের শাখা, কক্ষ নম্বর, দায়িত্বপ্রাপ্ত কর্মকর্তা ও নাগরিক সেবার তথ্য এক তালিকায়।</p>
+                <p class="text-sm sm:text-base text-slate-600 dark:text-slate-300 mt-2 leading-relaxed" data-i18n="sec_admin_desc">জেলা প্রশাসকের কার্যালয়ের ১৮টি শাখার কক্ষ নম্বর, দায়িত্বপ্রাপ্ত পদ, ফোন ও নাগরিক সেবা। শাখা, পদবি বা কক্ষ নম্বর লিখে খুঁজুন।</p>
             </div>
 
             <!-- INTERACTIVE DC OFFICE PORTAL BANNER (OPEN FULL MODAL DIRECTORY) -->
@@ -519,7 +520,10 @@
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <button onclick="openEducationModal()" class="edu-banner card-hover w-full px-6 py-9 sm:px-10 sm:py-12 rounded-3xl flex items-center gap-4 sm:gap-6 text-left text-white">
                 <i data-lucide="graduation-cap" class="w-11 h-11 sm:w-16 sm:h-16 text-amber-300 shrink-0"></i>
-                <span class="flex-1 text-2xl sm:text-4xl font-bold" data-i18n="sec_edu_title">টাঙ্গাইলের শিক্ষা প্রতিষ্ঠান</span>
+                <span class="flex-1">
+                    <span class="block text-2xl sm:text-4xl font-bold" data-i18n="sec_edu_title">টাঙ্গাইলের শিক্ষা প্রতিষ্ঠান</span>
+                    <span class="block text-sm sm:text-base text-emerald-50 mt-1.5" data-i18n="sec_edu_desc">বিশ্ববিদ্যালয়, মেডিকেল কলেজ, কলেজ ও স্কুলের পরিচিতি এক জায়গায়। দেখতে ক্লিক করুন।</span>
+                </span>
                 <span class="w-11 h-11 sm:w-14 sm:h-14 rounded-full bg-white text-emerald-800 flex items-center justify-center shrink-0"><i data-lucide="arrow-right" class="w-6 h-6"></i></span>
             </button>
         </div>
@@ -529,7 +533,7 @@
     <section id="people" class="py-16 bg-gradient-to-br from-emerald-50 via-white to-amber-50 dark:from-slate-950 dark:via-slate-900 dark:to-slate-950 border-t border-slate-200 dark:border-slate-800">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 dark:text-white" data-i18n="sec_persons_title">টাঙ্গাইলের বিখ্যাত ব্যক্তি</h2>
-            <p class="text-sm text-slate-600 dark:text-slate-300 mt-2 mb-8" data-i18n="sec_persons_desc">রাজনীতি, মুক্তিযুদ্ধ, সমাজসেবা, শিক্ষা ও সংস্কৃতিতে টাঙ্গাইলের মুখ উজ্জ্বল করা মানুষেরা।</p>
+            <p class="text-sm sm:text-base text-slate-600 dark:text-slate-300 mt-2 leading-relaxed" data-i18n="sec_persons_desc">রাজনীতি, মুক্তিযুদ্ধ, সমাজসেবা, শিক্ষা, সাহিত্য ও অভিনয়ে টাঙ্গাইলের মুখ উজ্জ্বল করা মানুষেরা। নামে ক্লিক করে জীবন ও অবদান পড়ুন।</p>
             <div id="personalities-list" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-3 sm:gap-5"></div>
         </div>
     </section>
@@ -537,12 +541,12 @@
     <!-- SECTION: JOBS & CAREER PORTAL -->
     <section id="jobs" class="py-16 bg-slate-50 dark:bg-slate-950 border-t border-slate-200 dark:border-slate-800">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex flex-col md:flex-row md:items-end justify-between mb-8">
+            <div class="max-w-3xl mb-8">
                 <div>
                     <span class="text-emerald-600 dark:text-emerald-400 font-semibold text-sm uppercase tracking-wider" data-i18n="sec_jobs_tag">ক্যারিয়ার ও বিজ্ঞপ্তি</span>
                     <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 dark:text-white mt-1" data-i18n="sec_jobs_title">টাঙ্গাইল জব পোর্টাল</h2>
                 </div>
-                <p class="text-sm text-slate-500 dark:text-slate-400 mt-2 md:mt-0" data-i18n="sec_jobs_desc">চলমান চাকরির তালিকা নিজে থেকেই হালনাগাদ হয়, মেয়াদ শেষ হলে বাদ যায়। আবেদনের আগে মূল বিজ্ঞপ্তি দেখে নিন।</p>
+                <p class="text-sm sm:text-base text-slate-600 dark:text-slate-300 mt-2 leading-relaxed" data-i18n="sec_jobs_desc">টাঙ্গাইলের চলমান চাকরি ও সারা দেশের সরকারি নিয়োগ। তালিকা নিজে থেকেই হালনাগাদ হয়, মেয়াদ শেষ হলে বাদ যায়। আবেদনের আগে মূল বিজ্ঞপ্তি দেখে নিন।</p>
             </div>
 
             <div class="flex flex-wrap items-center gap-2 mb-5">
@@ -561,7 +565,8 @@
     <section id="media" class="py-16 bg-gradient-to-br from-sky-50 via-white to-emerald-50 dark:from-slate-950 dark:via-slate-900 dark:to-slate-950 border-t border-slate-200 dark:border-slate-800">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <span class="text-emerald-600 dark:text-emerald-400 font-semibold text-sm uppercase tracking-wider" data-i18n="sec_media_tag">গুরুত্বপূর্ণ যোগাযোগ মাধ্যম</span>
-            <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 dark:text-white mt-1 mb-6" data-i18n="sec_media_title">সামাজিক যোগাযোগ মাধ্যম</h2>
+            <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 dark:text-white mt-1" data-i18n="sec_media_title">সামাজিক যোগাযোগ মাধ্যম</h2>
+            <p class="text-sm sm:text-base text-slate-600 dark:text-slate-300 mt-2 mb-6 max-w-3xl leading-relaxed" data-i18n="sec_media_desc">টাঙ্গাইলের ফেসবুক পেজ, গ্রুপ, স্থানীয় পত্রিকা ও নিউজ পোর্টাল। নামে ক্লিক করলে সরাসরি সেই পেজ বা সাইট খুলবে।</p>
             <h3 class="font-bold text-base text-slate-800 dark:text-slate-100 mb-3" data-i18n="media_social_title">ফেসবুক পেজ ও গ্রুপ</h3>
             <div id="media-social" class="grid grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-3 sm:gap-4"></div>
             <h3 class="font-bold text-base text-slate-800 dark:text-slate-100 mt-8 mb-3" data-i18n="media_news_title">পত্রিকা ও নিউজ পোর্টাল</h3>
@@ -578,7 +583,7 @@
                     <span data-i18n="sec_bot_tag">AI সহকারী</span>
                 </div>
                 <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 dark:text-white" data-i18n="sec_bot_title">T-Tangail Info-কে যে কোনো প্রশ্ন করুন</h2>
-                <p class="text-sm text-slate-500 dark:text-slate-400 mt-1" data-i18n="sec_bot_desc">টাঙ্গাইল বা অন্য যেকোনো বিষয়ে প্রশ্ন লিখুন। ম্যাপের লোকেশন আর ওয়েবসাইটের লিংকও চাইতে পারেন।</p>
+                <p class="text-sm sm:text-base text-slate-600 dark:text-slate-300 mt-2 leading-relaxed" data-i18n="sec_bot_desc">টাঙ্গাইল বা অন্য যেকোনো বিষয়ে বাংলা বা ইংরেজিতে প্রশ্ন লিখুন। ম্যাপের লোকেশন আর ওয়েবসাইটের লিংকও চাইতে পারেন।</p>
             </div>
 
             <!-- CHAT CONTAINER -->
