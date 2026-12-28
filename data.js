@@ -22,8 +22,8 @@ const TANGAIL_DATA = {
         enRivers: ["Jamuna", "Dhaleshwari", "Louhajang", "Bangshi", "Jhinai", "Elengjani", "Khillai"],
         tagline: "নদী, চর, খাল, বিল, গজারির বন — টাঙ্গাইলের শাড়ি, তার গরবের ধন।",
         enTagline: "Rivers, chars, canals, wetlands, and sal forests — Tangail's saree, its proudest treasure.",
-        description: "বাংলাদেশের ঢাকা বিভাগের একটি ঐতিহ্যবাহী ও ঐতিহাসিক জনপদ টাঙ্গাইল। টাঙ্গাইল শাড়ি, পোড়াবাড়ির চমচম, মধুপুরের আনারস এবং জামুর্কির সন্দেশ — বাংলাদেশের সর্বোচ্চ ৪টি স্বীকৃত ভৌগোলিক নির্দেশক (GI) পণ্যের অনন্য অহংকার এই জেলা।",
-        enDescription: "A historic and culturally vibrant district in Dhaka Division, Bangladesh. Celebrated for its world-renowned handloom sarees, Porabari Chomchom, Madhupur pineapples, and Jamurki Sondesh — holding the highest count of 4 recognized Geographical Indication (GI) products in Bangladesh."
+        description: "বাংলাদেশের ঢাকা বিভাগের একটি ঐতিহ্যবাহী ও ঐতিহাসিক জনপদ টাঙ্গাইল। টাঙ্গাইল শাড়ি, পোড়াবাড়ির চমচম, মধুপুরের আনারস এবং জামুর্কির সন্দেশ — এই ৪টি স্বীকৃত ভৌগোলিক নির্দেশক (GI) পণ্যের অনন্য অহংকার এই জেলা।",
+        enDescription: "A historic and culturally vibrant district in Dhaka Division, Bangladesh. Celebrated for its world-renowned handloom sarees, Porabari Chomchom, Madhupur pineapples, and Jamurki Sondesh — its four recognized Geographical Indication (GI) products."
     },
 
     // বাংলাদেশ পরিসংখ্যান ব্যুরো (BBS) জনশুমারি ও গৃহগণনা ২০২২ এর পূর্ণাঙ্গ তথ্য
@@ -148,11 +148,11 @@ const TANGAIL_DATA = {
             icon: "award",
             badgeColor: "bg-rose-100 text-rose-800 border-rose-300 dark:bg-rose-950 dark:text-rose-300",
             shortDesc: "টাঙ্গাইলের দেলদুয়ারের জামুর্কির শতবর্ষী ঐতিহ্যবাহী ও স্বীকৃত ভৌগোলিক নির্দেশক (GI) সনদপ্রাপ্ত মিষ্টি।",
-            enShortDesc: "Century-old heritage sweet of Jamurki in Delduar upazila, officially recognized with prestigious GI certification.",
+            enShortDesc: "Century-old heritage sweet of Jamurki in Mirzapur upazila, officially recognized with prestigious GI certification.",
             fullDesc: "টাঙ্গাইল জেলার দেলদুয়ার উপজেলার জামুর্কি বাজারের শতবর্ষী ঐতিহ্যবাহী মিষ্টি 'জামুর্কির সন্দেশ'। ব্রিটিশ আমলে জামুর্কির মোদক সম্প্রদায়ের দক্ষ কারিগরদের হাত ধরে এই সন্দেশের উৎপত্তি। খাঁটি গাভীর দুধের তৈরি ছানা ও চিনির নিখুঁত পাকে কোনো কৃত্রিম ফ্লেভার ছাড়াই এটি তৈরি করা হয়। জামুর্কির সন্দেশের অতুলনীয় সুঘ্রাণ, দানাদার গঠন ও মুখে দিলেই মিলিয়ে যাওয়া স্বাদ একে বাংলাদেশের ৪টি অনন্য জিআই পণ্যের একটির মর্যাদা এনে দিয়েছে।",
-            enFullDesc: "Originated during the British colonial period by the skilled Modak sweetmakers of Jamurki Bazar in Delduar. Crafted from fresh cow milk chhana and cane sugar without any artificial flavoring, its melt-in-mouth texture makes it one of Tangail's four official GI icons.",
+            enFullDesc: "Originated during the British colonial period by the skilled Modak sweetmakers of Jamurki Bazar in Mirzapur. Crafted from fresh cow milk chhana and cane sugar without any artificial flavoring, its melt-in-mouth texture makes it one of Tangail's four official GI icons.",
             bestPlaces: ["দেলদুয়ারের জামুর্কি বাজার", "জামুর্কি প্রাচীন মিষ্টি পট্টি", "টাঙ্গাইল শহর"],
-            enBestPlaces: ["Jamurki Bazar, Delduar", "Ancient Sweet Hub", "Tangail Town"],
+            enBestPlaces: ["Jamurki Bazar, Mirzapur", "Ancient Sweet Hub", "Tangail Town"],
             image: "images/jamurki_sondesh.jpg"
         }
     ],
@@ -168,10 +168,10 @@ const TANGAIL_DATA = {
             enUnions: "12 Unions, 1 Municipality",
             highlights: "জেলা সদর, করটিয়া জমিদার বাড়ি, সন্তোষে মওলানা ভাসানীর মাজার, এমবিএসটিইউ, পোড়াবাড়ি, লৌহজং নদী পার্ক।",
             enHighlights: "District Headquarters, Korotia Palace, Shrine of Mawlana Bhashani at Santosh, MBSTU Campus, Porabari.",
-            officers: "উপজেলা নির্বাহী কর্মকর্তা (UNO): ০১৭৩০-৩৩১০১৬",
-            enOfficers: "UNO: 01730-331016",
-            police: "টাঙ্গাইল সদর থানা: ০১৩২০-০৮৭৪১৭",
-            enPolice: "Sadar Thana: 01320-087417",
+            officers: "উপজেলা নির্বাহী কর্মকর্তার (UNO) কার্যালয়",
+            enOfficers: "Upazila Nirbahi Officer (UNO) Office",
+            police: "টাঙ্গাইল সদর থানা: ০১৩২০-০৯৬৩৯১",
+            enPolice: "Sadar Thana: 01320-096391",
             hospital: "টাঙ্গাইল ২৫০ শয্যা জেনারেল হাসপাতাল",
             enHospital: "Tangail 250-Bed General Hospital",
             desc: "টাঙ্গাইল জেলার প্রাণকেন্দ্র। প্রশাসনিক সদর দপ্তর, প্রধান বাণিজ্যিক কেন্দ্র এবং ঐতিহ্যবাহী শিক্ষা প্রতিষ্ঠানসমূহ এই উপজেলায় অবস্থিত।",
@@ -185,12 +185,12 @@ const TANGAIL_DATA = {
             enArea: "373.89 sq km",
             unions: "১৪টি ইউনিয়ন, ১টি পৌরসভা",
             enUnions: "14 Unions, 1 Municipality",
-            highlights: "মহেরা জমিদার বাড়ি, কুমুদিনী কমপ্লেক্স ও হাসপাতাল, মির্জাপুর ক্যাডেট কলেজ, ভারতেশ্বরী হোমস।",
-            enHighlights: "Mohera Palace, Kumudini Hospital & Complex, Mirzapur Cadet College, Bharateswari Homes.",
-            officers: "উপজেলা নির্বাহী কর্মকর্তা (UNO): ০১৭৩০-৩৩১০১৭",
-            enOfficers: "UNO: 01730-331017",
-            police: "মির্জাপুর থানা: ০১৩২০-০৮৭৪৫৭",
-            enPolice: "Mirzapur Thana: 01320-087457",
+            highlights: "মহেরা জমিদার বাড়ি, কুমুদিনী কমপ্লেক্স ও হাসপাতাল, মির্জাপুর ক্যাডেট কলেজ, ভারতেশ্বরী হোমস, জামুর্কির সন্দেশ।",
+            enHighlights: "Mohera Palace, Kumudini Hospital & Complex, Mirzapur Cadet College, Bharateswari Homes, Jamurki Sondesh.",
+            officers: "উপজেলা নির্বাহী কর্মকর্তার (UNO) কার্যালয়",
+            enOfficers: "Upazila Nirbahi Officer (UNO) Office",
+            police: "মির্জাপুর থানা: ০১৩২০-০৯৬৪৬৯",
+            enPolice: "Mirzapur Thana: 01320-096469",
             hospital: "কুমুদিনী হাসপাতাল ও মির্জাপুর উপজেলা স্বাস্থ্য কমপ্লেক্স",
             enHospital: "Kumudini Hospital & Mirzapur Health Complex",
             desc: "দানবীর রণদা প্রসাদ সাহা (আর পি সাহা)-র স্মৃতিবিজড়িত পুণ্যভূমি। শিক্ষা ও স্বাস্থ্যসেবায় দেশের অন্যতম মর্যাদাপূর্ণ অঞ্চল।",
@@ -206,10 +206,10 @@ const TANGAIL_DATA = {
             enUnions: "11 Unions, 1 Municipality",
             highlights: "মধুপুর জাতীয় উদ্যান (শালবন), দোখলা রেস্ট হাউস, আনারসের বাগান, রাবার বাগান, গারো ও কোচ আদিবাসী সংস্কৃতি।",
             enHighlights: "Madhupur National Park (Sal Forest), Dokhla VIP Rest House, Pineapple Orchards, Rubber Gardens, Garo & Koch Culture.",
-            officers: "উপজেলা নির্বাহী কর্মকর্তা (UNO): ০১৭৩০-৩৩১০১৮",
-            enOfficers: "UNO: 01730-331018",
-            police: "মধুপুর থানা: ০১৩২০-০৮৭৪৯৭",
-            enPolice: "Madhupur Thana: 01320-087497",
+            officers: "উপজেলা নির্বাহী কর্মকর্তার (UNO) কার্যালয়",
+            enOfficers: "Upazila Nirbahi Officer (UNO) Office",
+            police: "মধুপুর থানা: ০১৩২০-০৯৬৫৯৯",
+            enPolice: "Madhupur Thana: 01320-096599",
             hospital: "মধুপুর উপজেলা স্বাস্থ্য কমপ্লেক্স",
             enHospital: "Madhupur Upazila Health Complex",
             desc: "শাল-গজারি বনাঞ্চল, পাহাড়ি লাল মাটি এবং রসালো আনারসের রাজধানী। গারো ও কোচ নৃগোষ্ঠীর বৈচিত্র্যময় সংস্কৃতির কেন্দ্র।",
@@ -225,10 +225,10 @@ const TANGAIL_DATA = {
             enUnions: "7 Unions, 1 Municipality",
             highlights: "ধনবাড়ী ঐতিহাসিক নবাব প্যালেস (রয়্যাল রিসোর্ট), প্রাচীন নবাব মসজিদ ও ৭০০ বছরের ঝাড়বাতি।",
             enHighlights: "Historic Dhanbari Nawab Palace (Royal Resort), Ancient Nawab Mosque with 700-year-old chandelier.",
-            officers: "উপজেলা নির্বাহী কর্মকর্তা (UNO): ০১৭৩০-৩৩১০১৯",
-            enOfficers: "UNO: 01730-331019",
-            police: "ধনবাড়ী থানা: ০১৩২০-০৮৭৫৩৭",
-            enPolice: "Dhanbari Thana: 01320-087537",
+            officers: "উপজেলা নির্বাহী কর্মকর্তার (UNO) কার্যালয়",
+            enOfficers: "Upazila Nirbahi Officer (UNO) Office",
+            police: "ধনবাড়ী থানা: ০১৩২০-০৯৬৬২৫",
+            enPolice: "Dhanbari Thana: 01320-096625",
             hospital: "ধনবাড়ী উপজেলা স্বাস্থ্য কমপ্লেক্স",
             enHospital: "Dhanbari Upazila Health Complex",
             desc: "ঢাকা বিশ্ববিদ্যালয়ের অন্যতম প্রতিষ্ঠাতা নওয়াব সৈয়দ নওয়াব আলী চৌধুরীর স্মৃতিধন্য ঐতিহাসিক নবাব মঞ্জিলের জন্য বিখ্যাত।",
@@ -244,10 +244,10 @@ const TANGAIL_DATA = {
             enUnions: "7 Unions, 1 Municipality",
             highlights: "বিশ্বখ্যাত ২০১ গম্বুজ মসজিদ (দক্ষিণ পাথালিয়া), খাকড়ানা প্রাচীন মসজিদ, হেমনগর জমিদার বাড়ি।",
             enHighlights: "World-record 201 Dome Mosque (South Pathalia), Khakrana Ancient Mosque, Hemnagar Palace.",
-            officers: "উপজেলা নির্বাহী কর্মকর্তা (UNO): ০১৭৩০-৩৩১০২০",
-            enOfficers: "UNO: 01730-331020",
-            police: "গোপালপুর থানা: ০১৩২০-০৮৭৫৭৭",
-            enPolice: "Gopalpur Thana: 01320-087577",
+            officers: "উপজেলা নির্বাহী কর্মকর্তার (UNO) কার্যালয়",
+            enOfficers: "Upazila Nirbahi Officer (UNO) Office",
+            police: "গোপালপুর থানা: ০১৩২০-০৯৬৬৫১",
+            enPolice: "Gopalpur Thana: 01320-096651",
             hospital: "গোপালপুর উপজেলা স্বাস্থ্য কমপ্লেক্স",
             enHospital: "Gopalpur Upazila Health Complex",
             desc: "বিশ্বের সর্বাধিক গম্বুজবিশিষ্ট দৃষ্টিনন্দন ২০১ গম্বুজ মসজিদের কারণে দেশ-বিদেশের পর্যটকদের অন্যতম আকর্ষণ কেন্দ্র।",
@@ -261,12 +261,12 @@ const TANGAIL_DATA = {
             enArea: "225.02 sq km",
             unions: "৬টি ইউনিয়ন, ১টি পৌরসভা",
             enUnions: "6 Unions, 1 Municipality",
-            highlights: "বঙ্গবন্ধু যমুনা সেতু পূর্ব সংযোগ, যমুনা নদী তীর, যমুনা রিসোর্ট, সিরাজকান্দী ঘাট।",
-            enHighlights: "Bangabandhu Jamuna Bridge East Terminal, Jamuna Riverbank, Jamuna Resort, Sirajkandi Ghat.",
-            officers: "উপজেলা নির্বাহী কর্মকর্তা (UNO): ০১৭৩০-৩৩১০২১",
-            enOfficers: "UNO: 01730-331021",
-            police: "ভূঞাপুর থানা: ০১৩২০-০৮৭৬১৭",
-            enPolice: "Bhuapur Thana: 01320-087617",
+            highlights: "যমুনা সেতু পূর্ব সংযোগ, যমুনা নদী তীর, যমুনা রিসোর্ট, সিরাজকান্দী ঘাট।",
+            enHighlights: "Jamuna Bridge East Terminal, Jamuna Riverbank, Jamuna Resort, Sirajkandi Ghat.",
+            officers: "উপজেলা নির্বাহী কর্মকর্তার (UNO) কার্যালয়",
+            enOfficers: "Upazila Nirbahi Officer (UNO) Office",
+            police: "ভূঞাপুর থানা: ০১৩২০-০৯৬৬৭৭",
+            enPolice: "Bhuapur Thana: 01320-096677",
             hospital: "ভূঞাপুর উপজেলা স্বাস্থ্য কমপ্লেক্স",
             enHospital: "Bhuapur Upazila Health Complex",
             desc: "যমুনা নদীর পূর্ব তীরে অবস্থিত ভূঞাপুর যমুনা বহুমুখী সেতুর মাধ্যমে উত্তরবঙ্গের সাথে যোগাযোগের মহাগুরুত্বপূর্ণ করিডোর।",
@@ -282,10 +282,10 @@ const TANGAIL_DATA = {
             enUnions: "14 Unions, 1 Municipality",
             highlights: "সাগরদীঘি, গুপ্তবৃন্দাবন, ধলাপাড়া চৌধুরী বাড়ি প্রাচীন মসজিদ, ঘাটাইল সেনানিবাস ও গলফ ক্লাব।",
             enHighlights: "Sagardighi Lake, Guptabrindaban, Dhalapara Ancient Mosque, Ghatail Cantonment & Golf Club.",
-            officers: "উপজেলা নির্বাহী কর্মকর্তা (UNO): ০১৭৩০-৩৩১০২২",
-            enOfficers: "UNO: 01730-331022",
-            police: "ঘাটাইল থানা: ০১৩২০-০৮৭৬৫৭",
-            enPolice: "Ghatail Thana: 01320-087657",
+            officers: "উপজেলা নির্বাহী কর্মকর্তার (UNO) কার্যালয়",
+            enOfficers: "Upazila Nirbahi Officer (UNO) Office",
+            police: "ঘাটাইল থানা: ০১৩২০-০৯৬৫৭৩",
+            enPolice: "Ghatail Thana: 01320-096573",
             hospital: "ঘাটাইল উপজেলা স্বাস্থ্য কমপ্লেক্স",
             enHospital: "Ghatail Upazila Health Complex",
             desc: "টাঙ্গাইল জেলার আয়তনে সর্ববৃহৎ উপজেলা। বনভূমি, প্রাচীন দীঘি ও ঐতিহাসিক স্থাপনায় সমৃদ্ধ।",
@@ -301,10 +301,10 @@ const TANGAIL_DATA = {
             enUnions: "13 Unions, 2 Municipalities",
             highlights: "বল্লা তাঁত পল্লী, এলেঙ্গা রিসোর্ট, কাদিমহামজানি মাজার শরীফ, কালিহাতী আর এস হাই স্কুল।",
             enHighlights: "Balla Handloom Village, Elenga Resorts, Kadimhamzani Mazar Sharif, Charana Beel.",
-            officers: "উপজেলা নির্বাহী কর্মকর্তা (UNO): ০১৭৩০-৩৩১০২৩",
-            enOfficers: "UNO: 01730-331023",
-            police: "কালিহাতী থানা: ০১৩২০-০৮৭৬৯৭",
-            enPolice: "Kalihati Thana: 01320-087697",
+            officers: "উপজেলা নির্বাহী কর্মকর্তার (UNO) কার্যালয়",
+            enOfficers: "Upazila Nirbahi Officer (UNO) Office",
+            police: "কালিহাতী থানা: ০১৩২০-০৯৬৫৪৭",
+            enPolice: "Kalihati Thana: 01320-096547",
             hospital: "কালিহাতী উপজেলা স্বাস্থ্য কমপ্লেক্স",
             enHospital: "Kalihati Upazila Health Complex",
             desc: "বল্লার ঐতিহ্যবাহী তাঁত শিল্প ও এলেঙ্গার দৃষ্টিনন্দন রিসোর্টের জন্য সুপরিচিত কালিহাতী উপজেলা।",
@@ -320,10 +320,10 @@ const TANGAIL_DATA = {
             enUnions: "12 Unions",
             highlights: "পাকুটিয়া জমিদার বাড়ি, নাগরপুর চৌধুরী বাড়ি, উপেন্দ্র সরোবর (বারো শিবালয়), গয়হাটা ঐতিহাসিক মঠ।",
             enHighlights: "Pakutia Palace, Nagarpur Chowdhury Bari, Upendra Sarobar (12 Shibaloy Temples), Gayhata Math.",
-            officers: "উপজেলা নির্বাহী কর্মকর্তা (UNO): ০১৭৩০-৩৩১০২৪",
-            enOfficers: "UNO: 01730-331024",
-            police: "নাগরপুর থানা: ০১৩২০-০৮৭৭৩৭",
-            enPolice: "Nagarpur Thana: 01320-087737",
+            officers: "উপজেলা নির্বাহী কর্মকর্তার (UNO) কার্যালয়",
+            enOfficers: "Upazila Nirbahi Officer (UNO) Office",
+            police: "নাগরপুর থানা: ০১৩২০-০৯৬৪৪৩",
+            enPolice: "Nagarpur Thana: 01320-096443",
             hospital: "নাগরপুর উপজেলা স্বাস্থ্য কমপ্লেক্স",
             enHospital: "Nagarpur Upazila Health Complex",
             desc: "ইউরোপীয় নির্মাণশৈলীর দৃষ্টিনন্দন পাকুটিয়া জমিদার বাড়ি ও প্রাচীন দীঘি সম্বলিত ইতিহাস ও প্রত্নতাত্ত্বিক সমৃদ্ধ উপজেলা।",
@@ -338,11 +338,11 @@ const TANGAIL_DATA = {
             unions: "৮টি ইউনিয়ন",
             enUnions: "8 Unions",
             highlights: "আতিয়া ঐতিহাসিক মসজিদ (১৬০৯ খ্রি.), দেলদুয়ার জমিদার বাড়ি, এলাসিন ধলেশ্বরী সেতু।",
-            enHighlights: "Historic Atiya Mosque (1609 AD), Delduar Palace, Elasin Dhaleshwari Bridge, Jamurki Sondesh.",
-            officers: "উপজেলা নির্বাহী কর্মকর্তা (UNO): ০১৭৩০-৩৩১০২৫",
-            enOfficers: "UNO: 01730-331025",
-            police: "দেলদুয়ার থানা: ০১৩২০-০৮৭৭৭৭",
-            enPolice: "Delduar Thana: 01320-087777",
+            enHighlights: "Historic Atiya Mosque (1609 AD), Delduar Palace, Elasin Dhaleshwari Bridge.",
+            officers: "উপজেলা নির্বাহী কর্মকর্তার (UNO) কার্যালয়",
+            enOfficers: "Upazila Nirbahi Officer (UNO) Office",
+            police: "দেলদুয়ার থানা: ০১৩২০-০৯৬৪১৭",
+            enPolice: "Delduar Thana: 01320-096417",
             hospital: "দেলদুয়ার উপজেলা স্বাস্থ্য কমপ্লেক্স",
             enHospital: "Delduar Upazila Health Complex",
             desc: "১৬০৯ সালে প্রতিষ্ঠিত প্রখ্যাত আতিয়া মসজিদের স্মৃতিধন্য। যা পূর্বে বাংলাদেশের ১০ টাকার নোটে চিত্রিত ছিল।",
@@ -358,10 +358,10 @@ const TANGAIL_DATA = {
             enUnions: "4 Unions, 1 Municipality",
             highlights: "বাসুলিয়া (চাপড়া বিলের প্রাকৃতিক সৌন্দর্য ও হিজল বাগান), আইসরা প্রাচীন বটবৃক্ষ।",
             enHighlights: "Basulia (Chapra Beel wetland scenery & Hijol forest), Ancient Banyan Tree of Aisra.",
-            officers: "উপজেলা নির্বাহী কর্মকর্তা (UNO): ০১৭৩০-৩৩১০২৬",
-            enOfficers: "UNO: 01730-331026",
-            police: "বাসাইল থানা: ০১৩২০-০৮৭৮১৭",
-            enPolice: "Basail Thana: 01320-087817",
+            officers: "উপজেলা নির্বাহী কর্মকর্তার (UNO) কার্যালয়",
+            enOfficers: "Upazila Nirbahi Officer (UNO) Office",
+            police: "বাসাইল থানা: ০১৩২০-০৯৬৪৯৫",
+            enPolice: "Basail Thana: 01320-096495",
             hospital: "বাসাইল উপজেলা স্বাস্থ্য কমপ্লেক্স",
             enHospital: "Basail Upazila Health Complex",
             desc: "বর্ষাকালে চাপড়া বিল হয়ে ওঠে এক স্বপ্নময় জলরাশি, যা প্রকৃতিপ্রেমীদের কাছে বাসুলিয়া নামে বিপুল সমাদৃত।",
@@ -377,10 +377,10 @@ const TANGAIL_DATA = {
             enUnions: "8 Unions, 1 Municipality",
             highlights: "বহেড়াতৈল মুক্তিযোদ্ধা স্মৃতিসৌধ, ড্রাগন ফলের বিস্তীর্ণ বাগান, শাল গজারির পাহাড়ি উপত্যকা।",
             enHighlights: "Boheratoil Liberation War Monument, Dragon Fruit Orchards, Rolling Sal Forest Hills.",
-            officers: "উপজেলা নির্বাহী কর্মকর্তা (UNO): ০১৭৩০-৩৩১০২৭",
-            enOfficers: "UNO: 01730-331027",
-            police: "সখীপুর থানা: ০১৩২০-০৮৭৮৫৭",
-            enPolice: "Sakhipur Thana: 01320-087857",
+            officers: "উপজেলা নির্বাহী কর্মকর্তার (UNO) কার্যালয়",
+            enOfficers: "Upazila Nirbahi Officer (UNO) Office",
+            police: "সখীপুর থানা: ০১৩২০-০৯৬৫২১",
+            enPolice: "Sakhipur Thana: 01320-096521",
             hospital: "সখীপুর উপজেলা স্বাস্থ্য কমপ্লেক্স",
             enHospital: "Sakhipur Upazila Health Complex",
             desc: "মুক্তিযুদ্ধের সময় বঙ্গবীর কাদের সিদ্দিকীর কাদেরিয়া বাহিনীর অন্যতম শক্তিশালী গোপন দুর্গ ও শালবনের পাহাড়ি ভূমি।",
@@ -496,8 +496,8 @@ const TANGAIL_DATA = {
         },
         {
             id: "bangabandhu-bridge-resort",
-            name: "বঙ্গবন্ধু সেতু (যমুনা সেতু)",
-            enName: "Bangabandhu Jamuna Bridge & Riverfront",
+            name: "যমুনা সেতু",
+            enName: "Jamuna Bridge & Riverfront",
             location: "ভূঞাপুর / কালিহাতী, টাঙ্গাইল",
             enLocation: "Bhuapur / Kalihati, Tangail",
             category: "প্রকৃতি ও আধুনিক প্রকৌশল",
@@ -507,13 +507,13 @@ const TANGAIL_DATA = {
             time: "সার্বক্ষণিক উন্মুক্ত",
             enTime: "Open 24/7",
             image: "images/jamuna_bridge.jpg",
-            summary: "দক্ষিণ এশিয়ার দীর্ঘতম সেতুর অন্যতম বঙ্গবন্ধু বহুমুখী সেতু এবং যমুনা নদীর দিগন্ত বিস্তৃত মোহনীয় জলরাশি ও সূর্যাস্ত।",
-            enSummary: "One of South Asia's longest iconic bridges stretching over the majestic Jamuna River, with stunning sunset views.",
+            summary: "সাবেক বঙ্গবন্ধু সেতু। দক্ষিণ এশিয়ার দীর্ঘতম সেতুর অন্যতম বঙ্গবন্ধু বহুমুখী সেতু এবং যমুনা নদীর দিগন্ত বিস্তৃত মোহনীয় জলরাশি ও সূর্যাস্ত।",
+            enSummary: "Formerly Bangabandhu Bridge. One of South Asia's longest iconic bridges stretching over the majestic Jamuna River, with stunning sunset views.",
             details: "১৯৯৮ সালে যমুনা নদীর ওপর নির্মিত ৪.৮ কিলোমিটার দীর্ঘ এই সেতু উত্তরবঙ্গ ও ঢাকাকে সংযুক্ত করেছে। যমুনার উত্তাল বাতাস, সূর্যাস্ত এবং নদীর তীরে যমুনা রিসোর্ট ও পার্ক পর্যটকদের প্রধান আকর্ষণ।",
             enDetails: "Completed in 1998, this 4.8 km landmark bridge links North Bengal with Dhaka. Famous for refreshing river breezes, sunset horizons, and riverside leisure resorts.",
-            howToGo: "টাঙ্গাইল শহর থেকে এলেঙ্গা হয়ে ভূঞাপুর কিংবা সরাসরি বঙ্গবন্ধু সেতু পূর্ব প্রান্তে সিএনজি বা বাসে সহজেই যাওয়া যায়।",
+            howToGo: "টাঙ্গাইল শহর থেকে এলেঙ্গা হয়ে ভূঞাপুর কিংবা সরাসরি যমুনা সেতু পূর্ব প্রান্তে সিএনজি বা বাসে সহজেই যাওয়া যায়।",
             enHowToGo: "Easily reached via bus or CNG from Tangail town through Elenga to the eastern approach of the bridge.",
-            mapQuery: "Bangabandhu Bridge East Side, Tangail"
+            mapQuery: "Jamuna Bridge East Side, Tangail"
         },
         {
             id: "pakutia-zamindar-bari",
@@ -602,61 +602,58 @@ const TANGAIL_DATA = {
         }
     ],
 
+    // Sources: tangail.police.gov.bd, fireservice.gov.bd, kumudinihospital.org.bd and national hotlines (checked December 2026)
     emergencyServices: [
         {
             category: "জাতীয় হেল্পলাইন",
             enCategory: "National Emergency Helplines",
             items: [
-                { title: "জাতীয় জরুরি সেবা (পুলিশ, অ্যাম্বুলেন্স, ফায়ার)", enTitle: "National Emergency Service (Police, Ambulance, Fire)", number: "999", type: "national", desc: "টোল ফ্রি ২৪ ঘণ্টা যেকোনো জরুরি পরিস্থিতিতে কল করুন", enDesc: "Toll-free 24/7 call for any immediate emergency assistance" },
-                { title: "সরকারি তথ্য ও সেবা", enTitle: "Government Information & Services", number: "333", type: "national", desc: "নাগরিক সেবা, সামাজিক সমস্যা ও তথ্য সহায়তা", enDesc: "Citizen assistance, social issues, and official information" },
-                { title: "নারী ও শিশু নির্যাতন প্রতিরোধ হেল্পলাইন", enTitle: "Women & Child Helpline", number: "109", type: "national", desc: "টোল ফ্রি সহায়তা ২৪ ঘণ্টা", enDesc: "Toll-free 24/7 legal and rescue support" },
-                { title: "দুদক অভিযোগ কেন্দ্র", enTitle: "Anti-Corruption Commission (ACC)", number: "106", type: "national", desc: "দুর্নীতি দমন কমিশন সরাসরি হটলাইন", enDesc: "Direct toll-free hotline to report corruption" }
+                { title: "জাতীয় জরুরি সেবা (পুলিশ, অ্যাম্বুলেন্স, ফায়ার)", enTitle: "National Emergency Service (Police, Ambulance, Fire)", number: "999", tel: "999", type: "national", desc: "যেকোনো জরুরি পরিস্থিতিতে ২৪ ঘণ্টা টোল ফ্রি", enDesc: "Toll-free, 24/7, for any emergency" },
+                { title: "সরকারি তথ্য ও সেবা", enTitle: "Government Information & Services", number: "333", tel: "333", type: "national", desc: "নাগরিক সেবা, সামাজিক সমস্যা ও তথ্য সহায়তা", enDesc: "Citizen assistance, social issues and official information" },
+                { title: "নারী ও শিশু নির্যাতন প্রতিরোধ হেল্পলাইন", enTitle: "Women & Child Helpline", number: "109", tel: "109", type: "national", desc: "টোল ফ্রি সহায়তা ২৪ ঘণ্টা", enDesc: "Toll-free 24/7 support" },
+                { title: "দুদক অভিযোগ কেন্দ্র", enTitle: "Anti-Corruption Commission (ACC)", number: "106", tel: "106", type: "national", desc: "দুর্নীতির অভিযোগ জানানোর হটলাইন", enDesc: "Hotline to report corruption" }
             ]
         },
         {
             category: "হাসপাতাল ও স্বাস্থ্যসেবা",
             enCategory: "Hospitals & Healthcare Services",
             items: [
-                { title: "টাঙ্গাইল ২৫০ শয্যা জেনারেল হাসপাতাল", enTitle: "Tangail 250-Bed General Hospital", number: "01730-324477", tel: "01730324477", type: "hospital", desc: "জেলা সদর হাসপাতাল, জরুরি বিভাগ সার্বক্ষণিক খোলা", enDesc: "District headquarters hospital, 24/7 emergency unit open" },
-                { title: "কুমুদিনী হাসপাতাল (মির্জাপুর)", enTitle: "Kumudini Hospital (Mirzapur)", number: "01711-428915", tel: "01711428915", type: "hospital", desc: "দেশের অন্যতম বৃহৎ ও সুসজ্জিত দাতব্য সেবা হাসপাতাল", enDesc: "One of Bangladesh's largest philanthropic tertiary care hospitals" },
-                { title: "শেখ হাসিনা মেডিকেল কলেজ হাসপাতাল", enTitle: "Sheikh Hasina Medical College Hospital", number: "01715-321456", tel: "01715321456", type: "hospital", desc: "বিশেষায়িত চিকিৎসা ও মেডিকেল শিক্ষা কেন্দ্র", enDesc: "Specialized tertiary care and medical education complex" },
-                { title: "টাঙ্গাইল সিভিল সার্জন কার্যালয়", enTitle: "Civil Surgeon Office, Tangail", number: "02997752014", tel: "02997752014", type: "govt", desc: "জেলা স্বাস্থ্য প্রশাসন কন্ট্রোল রুম", enDesc: "District healthcare administration central control room" }
+                { title: "স্বাস্থ্য বাতায়ন", enTitle: "Shastho Batayon Health Line", number: "16263", tel: "16263", type: "hospital", desc: "২৪ ঘণ্টা ডাক্তারের পরামর্শ ও স্বাস্থ্য তথ্য", enDesc: "24/7 doctor's advice and health information" },
+                { title: "কুমুদিনী হাসপাতাল, মির্জাপুর", enTitle: "Kumudini Hospital, Mirzapur", number: "02-9842778", tel: "029842778", type: "hospital", desc: "হাসপাতালের হেল্পলাইন", enDesc: "Hospital helpline" },
+                { title: "টাঙ্গাইল ২৫০ শয্যা জেনারেল হাসপাতাল", enTitle: "Tangail 250-Bed General Hospital", number: "hospital.tangail.gov.bd", link: "https://hospital.tangail.gov.bd", type: "hospital", desc: "জরুরি বিভাগ ২৪ ঘণ্টা খোলা। যোগাযোগের তথ্য ওয়েবসাইটে দেখুন", enDesc: "Emergency department open 24 hours. See the website for contacts" }
             ]
         },
         {
             category: "অ্যাম্বুলেন্স সার্ভিস",
-            enCategory: "24/7 Ambulance Services",
+            enCategory: "Ambulance Services",
             items: [
-                { title: "টাঙ্গাইল রেড ক্রিসেন্ট অ্যাম্বুলেন্স", enTitle: "Red Crescent Ambulance Tangail", number: "01712-452189", tel: "01712452189", type: "ambulance", desc: "জরুরি রোগী পরিবহনে ২৪ ঘণ্টা প্রস্তুত", enDesc: "24/7 emergency critical patient transit support" },
-                { title: "সদর হাসপাতাল অ্যাম্বুলেন্স ড্রাইভ সেল", enTitle: "Sadar Hospital Ambulance Dispatch", number: "01716-890123", tel: "01716890123", type: "ambulance", desc: "আইসিইউ ও সাধারণ অ্যাম্বুলেন্স সহায়তা", enDesc: "ICU ambulance and basic emergency transport" },
-                { title: "কুমুদিনী হাসপাতাল অ্যাম্বুলেন্স", enTitle: "Kumudini Hospital Ambulance", number: "01711-123456", tel: "01711123456", type: "ambulance", desc: "মির্জাপুর ও ঢাকা রুটে জরুরি পরিবহন", enDesc: "Emergency transit for Mirzapur and Dhaka routes" }
+                { title: "জরুরি অ্যাম্বুলেন্স", enTitle: "Emergency Ambulance", number: "999", tel: "999", type: "ambulance", desc: "২৪ ঘণ্টা জাতীয় জরুরি সেবার মাধ্যমে অ্যাম্বুলেন্স", enDesc: "Ambulance through the national emergency service, 24/7" }
             ]
         },
         {
             category: "পুলিশ প্রশাসন",
             enCategory: "Police & Law Enforcement",
             items: [
-                { title: "টাঙ্গাইল জেলা পুলিশ কন্ট্রোল রুম", enTitle: "Tangail District Police Control Room", number: "01320-087298", tel: "01320087298", type: "police", desc: "সার্বক্ষণিক পুলিশি সহায়তা ও অভিযোগ কেন্দ্র", enDesc: "Round-the-clock emergency police assistance" },
-                { title: "পুলিশ সুপার (SP), টাঙ্গাইল", enTitle: "Superintendent of Police (SP) Tangail", number: "01320-087200", tel: "01320087200", type: "police", desc: "জেলা পুলিশ প্রধানের কার্যালয়", enDesc: "Office of the District Police Chief" },
-                { title: "টাঙ্গাইল সদর থানা ও ওসি", enTitle: "Tangail Sadar Police Station (OC)", number: "01320-087417", tel: "01320087417", type: "police", desc: "সদর এলাকার আইনশৃঙ্খলা রক্ষা", enDesc: "Law and order enforcement for Sadar area" },
-                { title: "টাঙ্গাইল ট্রাফিক পুলিশ ইনচার্জ", enTitle: "Tangail Traffic Police In-Charge", number: "01320-087285", tel: "01320087285", type: "police", desc: "মহাসড়ক ও শহর ট্রাফিক নিয়ন্ত্রণ", enDesc: "Highway and municipal traffic management" }
+                { title: "টাঙ্গাইল জেলা পুলিশ কন্ট্রোল রুম", enTitle: "Tangail District Police Control Room", number: "01320-097298", tel: "01320097298", type: "police", desc: "জেলা পুলিশের কন্ট্রোল রুম", enDesc: "District police control room" },
+                { title: "জেলা পুলিশ হটলাইন", enTitle: "District Police Hotline", number: "01320-097299", tel: "01320097299", type: "police", desc: "জেলা পুলিশের হটলাইন", enDesc: "District police hotline" },
+                { title: "পুলিশ সুপার (SP), টাঙ্গাইল", enTitle: "Superintendent of Police (SP), Tangail", number: "01320-096300", tel: "01320096300", type: "police", desc: "জেলা পুলিশ প্রধানের কার্যালয়", enDesc: "Office of the district police chief" },
+                { title: "টাঙ্গাইল সদর থানা (ওসি)", enTitle: "Tangail Sadar Police Station (OC)", number: "01320-096391", tel: "01320096391", type: "police", desc: "অফিসার ইনচার্জ, সদর থানা", enDesc: "Officer-in-Charge, Sadar Thana" },
+                { title: "ট্রাফিক ইন্সপেক্টর (প্রশাসন)", enTitle: "Traffic Inspector (Admin)", number: "01320-096759", tel: "01320096759", type: "police", desc: "ট্রাফিক সংক্রান্ত সহায়তা", enDesc: "Traffic assistance" }
             ]
         },
         {
-            category: "ফায়ার সার্ভিস ও উদ্ধার",
-            enCategory: "Fire Service & Rescue Squads",
+            category: "ফায়ার সার্ভিস ও উদ্ধার",
+            enCategory: "Fire Service & Rescue",
             items: [
-                { title: "টাঙ্গাইল ফায়ার সার্ভিস স্টেশন", enTitle: "Tangail Fire Service Station", number: "01730-002418", tel: "01730002418", type: "fire", desc: "অগ্নি দুর্ঘটনা ও যেকোনো জরুরি উদ্ধার অভিযান", enDesc: "Firefighting and critical disaster rescue operations" },
-                { title: "মির্জাপুর ফায়ার সার্ভিস", enTitle: "Mirzapur Fire Station", number: "01730-002420", tel: "01730002420", type: "fire", desc: "মির্জাপুর ও মহাসড়ক দুর্ঘটনা রেসকিউ", enDesc: "Highway collision rescue and fire prevention" },
-                { title: "মধুপুর ফায়ার স্টেশন", enTitle: "Madhupur Fire Station", number: "01730-002422", tel: "01730002422", type: "fire", desc: "মধুপুর ও পাহাড়ি অঞ্চল রেসকিউ টিম", enDesc: "Sal forest area and hilly tract disaster response" }
+                { title: "ফায়ার সার্ভিস হটলাইন", enTitle: "Fire Service Hotline", number: "102", tel: "102", type: "fire", desc: "অগ্নিকাণ্ড ও উদ্ধারের জাতীয় হটলাইন", enDesc: "National hotline for fire and rescue" },
+                { title: "ফায়ার সার্ভিস (বিকল্প হটলাইন)", enTitle: "Fire Service (Alternative Hotline)", number: "16163", tel: "16163", type: "fire", desc: "১০২ নম্বরে না পেলে এই নম্বরে কল করুন", enDesc: "Call this number if 102 is unavailable" }
             ]
         },
         {
-            category: "বিদ্যুৎ ও গ্যাস জরুরি সেবা",
-            enCategory: "Electricity & Utility Emergency",
+            category: "বিদ্যুৎ সেবা",
+            enCategory: "Electricity Services",
             items: [
-                { title: "টাঙ্গাইল পল্লী বিদ্যুৎ সমিতি-১", enTitle: "Tangail Palli Bidyut Samity-1", number: "01769-400111", tel: "01769400111", type: "power", desc: "পল্লী বিদ্যুৎ অভিযোগ কেন্দ্র ও লাইন মেরামত", enDesc: "Rural power supply complaint & grid repair" },
-                { title: "বিপিডিবি টাঙ্গাইল বিদ্যুৎ বিতরণ বিভাগ", enTitle: "BPDB Tangail Urban Power Distribution", number: "01713-850123", tel: "01713850123", type: "power", desc: "পৌরসভা ও শহর বিদ্যুৎ অভিযোগ", enDesc: "Municipal town power breakdown & emergency line repair" }
+                { title: "পল্লী বিদ্যুৎ হটলাইন", enTitle: "Palli Bidyut Hotline", number: "16899", tel: "16899", type: "power", desc: "পল্লী বিদ্যুৎ গ্রাহকের অভিযোগ ও সহায়তা", enDesc: "Complaints and support for rural electricity customers" }
             ]
         }
     ],
@@ -689,8 +686,8 @@ const TANGAIL_DATA = {
             website: "https://saadatcollege.gov.bd"
         },
         {
-            name: "শেখ হাসিনা মেডিকেল কলেজ, টাঙ্গাইল",
-            enName: "Sheikh Hasina Medical College, Tangail",
+            name: "টাঙ্গাইল মেডিকেল কলেজ",
+            enName: "Tangail Medical College",
             type: "সরকারি মেডিকেল কলেজ",
             enType: "Government Medical College",
             location: "টাঙ্গাইল সদর",
@@ -1082,8 +1079,6 @@ const TANGAIL_DATA = {
             enPriceRange: "350 - 550 BDT / kg",
             bestPlaces: "পোড়াবাড়ি বাজার মূল ঘাট ও টাঙ্গাইল পাঁচআনি বাজার",
             enBestPlaces: "Porabari Bazar Ghat & Panchani Bazar, Tangail",
-            phone: "০১৭১২-০৮৭০০১",
-            enPhone: "01712-087001",
             image: "images/porabari_chomchom.jpg",
             mapQuery: "Porabari Bazar, Tangail"
         },
@@ -1105,8 +1100,6 @@ const TANGAIL_DATA = {
             enPriceRange: "400 - 600 BDT / kg",
             bestPlaces: "পাঁচআনি বাজার মিষ্টি পট্টি, টাঙ্গাইল",
             enBestPlaces: "Panchani Bazar Sweet Street, Tangail",
-            phone: "০১৭১১-৩৮২৬০৪",
-            enPhone: "01711-382604",
             image: "https://images.unsplash.com/photo-1541781774459-bb2af2f05b55?auto=format&fit=crop&w=600&q=80",
             mapQuery: "Joykali Mishtanna Bhandar, Pachani Bazar, Tangail"
         },
@@ -1128,8 +1121,6 @@ const TANGAIL_DATA = {
             enPriceRange: "380 - 500 BDT / kg",
             bestPlaces: "পাঁচআনি বাজার, টাঙ্গাইল সদর",
             enBestPlaces: "Panchani Bazar, Tangail Sadar",
-            phone: "০১৭১২-১৮৪৫৯২",
-            enPhone: "01712-184592",
             image: "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=600&q=80",
             mapQuery: "Gopal Mishtanna Bhandar, Tangail"
         },
@@ -1151,8 +1142,6 @@ const TANGAIL_DATA = {
             enPriceRange: "360 - 480 BDT / kg",
             bestPlaces: "পাঁচআনি বাজার, টাঙ্গাইল সদর",
             enBestPlaces: "Panchani Bazar, Tangail Sadar",
-            phone: "০১৭১২-৫৯৮৪৪০",
-            enPhone: "01712-598440",
             image: "https://images.unsplash.com/photo-1579783900882-c0d3dad7b119?auto=format&fit=crop&w=600&q=80",
             mapQuery: "Phoni Mishtanna Bhandar, Tangail"
         },
@@ -1174,8 +1163,6 @@ const TANGAIL_DATA = {
             enPriceRange: "Tube Yogurt: 50-100 BDT/pc, Chomchom: 400-520 BDT/kg",
             bestPlaces: "ইনটু মিষ্টান্ন ভান্ডার, টাঙ্গাইল",
             enBestPlaces: "Intu Mishtanna Bhandar, Tangail Town",
-            phone: "০১৭১৫-২০৯৪২০",
-            enPhone: "01715-209420",
             image: "https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=600&q=80",
             mapQuery: "Intu Mishtanna Bhandar, Tangail"
         },
@@ -1197,8 +1184,6 @@ const TANGAIL_DATA = {
             enPriceRange: "350 - 550 BDT / kg",
             bestPlaces: "নিরালা মোড়, টাঙ্গাইল শহর",
             enBestPlaces: "Nirala Mor, Tangail Town",
-            phone: "০১৭৩০-৭৮৯৪৫০",
-            enPhone: "01730-789450",
             image: "https://images.unsplash.com/photo-1551024709-8f23befc6f87?auto=format&fit=crop&w=600&q=80",
             mapQuery: "Misti Mela, Nirala Mor, Tangail"
         },
@@ -1209,7 +1194,7 @@ const TANGAIL_DATA = {
             shopType: "স্বীকৃত জিআই পণ্য ও ঐতিহ্যবাহী মিষ্টি",
             enShopType: "GI Certified Traditional Confectionery",
             location: "জামুর্কি বাজার, দেলদুয়ার, টাঙ্গাইল",
-            enLocation: "Jamurki Bazar, Delduar, Tangail",
+            enLocation: "Jamurki Bazar, Mirzapur, Tangail",
             history: "ব্রিটিশ আমলে জামুর্কির মোদক পরিবারের হাত ধরে শুরু হওয়া প্রায় দেড় শতাব্দীর প্রাচীন ঐতিহ্য। এটি বাংলাদেশ সরকার ও আন্তর্জাতিকভাবে স্বীকৃত টাঙ্গাইল জেলার অন্যতম প্রধান ভৌগোলিক নির্দেশক (GI) পণ্য।",
             enHistory: "A 150-year heritage started by the Modak sweetmaker families during the British raj, recognized nationally as an official GI sweet.",
             speciality: "খাঁটি গাভীর দুধের তৈরি মাটির মতো নরম ও দানাদার ছানা এবং নিখুঁত এলাচের সুবাস। মুখে দিলেই মিলিয়ে যাওয়া মিষ্টির এক অনন্য স্বাদ। কোনো রাসায়নিক বা প্রিজারভেটিভ ছাড়া সম্পূর্ণ প্রাকৃতিক উপকরণে তৈরি।",
@@ -1219,11 +1204,9 @@ const TANGAIL_DATA = {
             priceRange: "৪৫০ - ৬৫০ টাকা / কেজি",
             enPriceRange: "450 - 650 BDT / kg",
             bestPlaces: "জামুর্কি বাজার মোদক মিষ্টি পট্টি, দেলদুয়ার",
-            enBestPlaces: "Jamurki Bazar Modak Patti, Delduar",
-            phone: "০১৭২০-৫৫৪৪৩৩",
-            enPhone: "01720-554433",
+            enBestPlaces: "Jamurki Bazar Modak Patti, Mirzapur",
             image: "images/jamurki_sondesh.jpg",
-            mapQuery: "Jamurki Bazar, Delduar, Tangail"
+            mapQuery: "Jamurki Bazar, Mirzapur, Tangail"
         }
     ],
 // জেলা প্রশাসন টাঙ্গাইল (DC Office Tangail) - সকল শাখা, কক্ষ নম্বর, কর্মকর্তা ও কর্মচারীবৃন্দ (Excel Sheet Dataset)
@@ -1234,7 +1217,7 @@ const TANGAIL_DATA = {
         enDcName: "Deputy Commissioner & District Magistrate",
         address: "জেলা প্রশাসকের কার্যালয়, কোর্ট রোড, টাঙ্গাইল - ১৯০০",
         enAddress: "DC Office, Court Road, Tangail - 1900",
-        phone: "০২-৯৯৭৭০০০০১",
+        phone: "02-997714902",
         email: "dctangail@mopa.gov.bd",
         website: "https://tangail.gov.bd",
         excelSheetName: "Tangail_DC_Office_Directory_2026.xlsx",
@@ -1251,8 +1234,7 @@ const TANGAIL_DATA = {
                 enOfficer: "Deputy Commissioner & District Magistrate",
                 designation: "উপসচিব, বিসিএস (প্রশাসন)",
                 enDesignation: "Deputy Secretary, BCS (Admin)",
-                phone: "০২-৯৯৭৭০০০০১",
-                mobile: "০১৩২২-৯১০১৫০",
+                phone: "02-997714902",
                 email: "dctangail@mopa.gov.bd",
                 staff: "গোপনীয় সহকারী (সিএ), প্রধান সহকারী, স্টেনো-টাইপিস্ট, প্রসেস সার্ভার",
                 enStaff: "Confidential Assistant (CA), Head Assistant, Steno-Typist, Orderly",
@@ -1271,9 +1253,8 @@ const TANGAIL_DATA = {
                 enOfficer: "Additional Deputy Commissioner (General)",
                 designation: "সিনিয়র সহকারী সচিব / উপসচিব, বিসিএস (প্রশাসন)",
                 enDesignation: "Senior Assistant Secretary, BCS (Admin)",
-                phone: "০২-৯৯৭৭০০০২২",
-                mobile: "০১৩২২-৯১০১৫২",
-                email: "adctangail@mopa.gov.bd",
+                phone: "02-997714902",
+                email: "dctangail@mopa.gov.bd",
                 staff: "সিএ টু এডিসি (সার্বিক), উচ্চমান সহকারী, অফিস সহকারী",
                 enStaff: "CA to ADC (Gen), Upper Division Assistant, Office Assistant",
                 services: "সাধারণ প্রশাসন, উপজেলা প্রশাসন সমন্বয়, আন্তঃদপ্তর সমন্বয়, সরকারি অনুষ্ঠান ও উন্নয়ন প্রকল্প পর্যবেক্ষণ।",
@@ -1291,9 +1272,8 @@ const TANGAIL_DATA = {
                 enOfficer: "Additional District Magistrate (ADM)",
                 designation: "সিনিয়র সহকারী সচিব, বিসিএস (প্রশাসন)",
                 enDesignation: "Senior Assistant Secretary, BCS (Admin)",
-                phone: "০২-৯৯৭৭০০০৩৩",
-                mobile: "০১৩২২-৯১০১৫৩",
-                email: "admtangail@mopa.gov.bd",
+                phone: "02-997714902",
+                email: "dctangail@mopa.gov.bd",
                 staff: "সিএ টু এডিএম, জুডিসিয়াল পেশকার, অফিস সহকারী",
                 enStaff: "CA to ADM, Judicial Peshkar, Office Assistant",
                 services: "ফৌজদারি কার্যবিধি অনুযায়ী এক্সিকিউটিভ কোর্ট পরিচালনা, জেলা আইনশৃঙ্খলা সেল, মোবাইল কোর্ট সমন্বয়, অস্ত্র লাইসেন্স অনুমোদন।",
@@ -1311,9 +1291,8 @@ const TANGAIL_DATA = {
                 enOfficer: "Additional Deputy Commissioner (Revenue)",
                 designation: "সিনিয়র সহকারী সচিব, বিসিএস (প্রশাসন)",
                 enDesignation: "Senior Assistant Secretary, BCS (Admin)",
-                phone: "০২-৯৯৭৭০০০৪৪",
-                mobile: "০১৩২২-৯১০১৫৪",
-                email: "adcrevtangail@mopa.gov.bd",
+                phone: "02-997714902",
+                email: "dctangail@mopa.gov.bd",
                 staff: "রাজস্ব পেশকার, প্রধান সহকারী, সহকারী রাজস্ব কর্মকর্তা",
                 enStaff: "Revenue Peshkar, Head Assistant, Assistant Revenue Officer",
                 services: "ভূমি রাজস্ব, নামজারি আপিল মামলা, অর্পিত ও খাস সম্পত্তি ব্যবস্থাপনা, জলমহাল ও বালুমহাল ইজারা তদারকি।",
@@ -1331,9 +1310,8 @@ const TANGAIL_DATA = {
                 enOfficer: "Additional Deputy Commissioner (Education & ICT)",
                 designation: "সিনিয়র সহকারী সচিব, বিসিএস (প্রশাসন)",
                 enDesignation: "Senior Assistant Secretary, BCS (Admin)",
-                phone: "০২-৯৯৭৭০০০৫৫",
-                mobile: "০১৩২২-৯১০১৫৫",
-                email: "adcedutangail@mopa.gov.bd",
+                phone: "02-997714902",
+                email: "dctangail@mopa.gov.bd",
                 staff: "সহকারী প্রোগ্রামার, প্রশাসনিক কর্মকর্তা, অফিস সহকারী",
                 enStaff: "Assistant Programmer, Administrative Officer, Office Assistant",
                 services: "শিক্ষা প্রতিষ্ঠান তদারকি, পাবলিক পরীক্ষা সুষ্ঠু পরিচালনা, জেলা ইনোভেশন কার্যক্রম, ডিজিটাল সেবা ও তথ্য বাতায়ন।",
@@ -1351,9 +1329,8 @@ const TANGAIL_DATA = {
                 enOfficer: "Deputy Director, Local Government",
                 designation: "উপসচিব, বিসিএস (প্রশাসন)",
                 enDesignation: "Deputy Secretary, BCS (Admin)",
-                phone: "০২-৯৯৭৭০০১৮৮",
-                mobile: "০১৩২২-৯১০১৫৬",
-                email: "ddlg.tangail@mopa.gov.bd",
+                phone: "02-997714902",
+                email: "dctangail@mopa.gov.bd",
                 staff: "প্রশাসনিক কর্মকর্তা, সাঁট মুদ্রাক্ষরিক, প্রসেস সার্ভার",
                 enStaff: "Administrative Officer, Typist, Process Server",
                 services: "টাঙ্গাইলের ১১টি পৌরসভা ও ১১৮টি ইউনিয়ন পরিষদের কার্যক্রম তদারকি, গ্রাম আদালত ও স্থানীয় সরকার বাজেট অনুমোদন।",
@@ -1371,9 +1348,8 @@ const TANGAIL_DATA = {
                 enOfficer: "Nejarat Deputy Collector (NDC)",
                 designation: "সহকারী কমিশনার ও এক্সিকিউটিভ ম্যাজিস্ট্রেট",
                 enDesignation: "Assistant Commissioner & Executive Magistrate",
-                phone: "০২-৯৯৭৭০০০৬৬",
-                mobile: "০১৩২২-৯১০১৬০",
-                email: "ndctangail@mopa.gov.bd",
+                phone: "02-997714902",
+                email: "dctangail@mopa.gov.bd",
                 staff: "নাজির (ভারপ্রাপ্ত), সহকারী নাজির, সার্কিট হাউস পরিদর্শক, স্টোরকিপার",
                 enStaff: "Nazir, Assistant Nazir, Circuit House Supervisor, Storekeeper",
                 services: "সার্কিট হাউস ভিআইপি কক্ষ বরাদ্দ, ভিভিআইপি প্রটোকল, জেলা সম্মেলন কক্ষ বুকিং, জাতীয় দিবস উদযাপন ও লজিস্টিক ব্যবস্থাপনা।",
@@ -1391,9 +1367,8 @@ const TANGAIL_DATA = {
                 enOfficer: "Assistant Commissioner (General Branch)",
                 designation: "সহকারী কমিশনার ও এক্সিকিউটিভ ম্যাজিস্ট্রেট",
                 enDesignation: "Assistant Commissioner & Executive Magistrate",
-                phone: "০২-৯৯৭৭০০০৭৭",
-                mobile: "০১৩২২-৯১০১৬১",
-                email: "genbranch.tangail@mopa.gov.bd",
+                phone: "02-997714902",
+                email: "dctangail@mopa.gov.bd",
                 staff: "প্রধান সহকারী, উচ্চমান সহকারী, অফিস সহকারী কাম কম্পিউটার মুদ্রাক্ষরিক",
                 enStaff: "Head Assistant, Senior Clerk, Office Assistant cum Typist",
                 services: "আগ্নেয়াস্ত্রের লাইসেন্স প্রদান ও বার্ষিক নবায়ন, পেট্রোল পাম্প ও বিস্ফোরক লাইসেন্স ছাড়পত্র, সিনেমা হল ও হোটেল পারমিট।",
@@ -1411,9 +1386,8 @@ const TANGAIL_DATA = {
                 enOfficer: "Assistant Commissioner (ICT & e-Service)",
                 designation: "সহকারী কমিশনার ও এক্সিকিউটিভ ম্যাজিস্ট্রেট",
                 enDesignation: "Assistant Commissioner & Executive Magistrate",
-                phone: "০২-৯৯৭৭০০০৮৮",
-                mobile: "০১৩২২-৯১০১৬৩",
-                email: "eservice.tangail@mopa.gov.bd",
+                phone: "02-997714902",
+                email: "dctangail@mopa.gov.bd",
                 staff: "তথ্য সেবা কর্মকর্তা, ওয়ান স্টপ সার্ভিস অপারেটর (৩ জন), ডিসপ্যাচ সহকারী",
                 enStaff: "Information Service Officer, One-Stop Operators (3), Dispatch Clerk",
                 services: "নাগরিকদের যেকোনো আবেদন গ্রহণ, প্রাপ্তিস্বীকার ও ট্র্যাকিং স্লিপ প্রদান, ওয়ান-স্টপ তথ্য পরামর্শ ও তাৎক্ষণিক সেবা।",
@@ -1431,9 +1405,8 @@ const TANGAIL_DATA = {
                 enOfficer: "Assistant Commissioner & Record Keeper",
                 designation: "সহকারী কমিশনার ও এক্সিকিউটিভ ম্যাজিস্ট্রেট",
                 enDesignation: "Assistant Commissioner & Executive Magistrate",
-                phone: "০২-৯৯৭৭০০০৯৯",
-                mobile: "০১৩২২-৯১০১৬৪",
-                email: "recordroom.tangail@mopa.gov.bd",
+                phone: "02-997714902",
+                email: "dctangail@mopa.gov.bd",
                 staff: "রেকর্ড কিপার, সহকারী রেকর্ড কিপার, খতিয়ান নকলকারক (মুহুরি), বাঁধাইকারক",
                 enStaff: "Record Keeper, Assistant Keeper, Record Scribes, Binder",
                 services: "সিএস (CS), এসএ (SA), আরএস (RS), বিএস (BS) খতিয়ান/পর্চার সার্টিফাইড জাবেদা নকল ও মৌজা ম্যাপের সরকারি অনুলিপি প্রদান।",
@@ -1451,9 +1424,8 @@ const TANGAIL_DATA = {
                 enOfficer: "Officer-in-Charge (Revenue Branch)",
                 designation: "সহকারী কমিশনার ও এক্সিকিউটিভ ম্যাজিস্ট্রেট",
                 enDesignation: "Assistant Commissioner & Executive Magistrate",
-                phone: "০২-৯৯৭৭০০১১০",
-                mobile: "০১৩২২-৯১০১৬৫",
-                email: "revenue.tangail@mopa.gov.bd",
+                phone: "02-997714902",
+                email: "dctangail@mopa.gov.bd",
                 staff: "প্রধান সহকারী (রাজস্ব), কানুনগো, সার্ভেয়ার, নামজারি সহকারী",
                 enStaff: "Head Assistant (Rev), Kanungo, Surveyor, Mutation Assistant",
                 services: "খাস জমি বন্দোবস্ত ও গুচ্ছগ্রাম প্রকল্প, বালুমহাল ও সায়রাত ইজারা, চা বাগান ও কৃষি খাসজমি তদারকি।",
@@ -1471,9 +1443,8 @@ const TANGAIL_DATA = {
                 enOfficer: "Land Acquisition Officer (LAO)",
                 designation: "সিনিয়র সহকারী কমিশনার, বিসিএস (প্রশাসন)",
                 enDesignation: "Senior Assistant Commissioner, BCS (Admin)",
-                phone: "০২-৯৯৭৭০০১২০",
-                mobile: "০১৩২২-৯১০১৬৬",
-                email: "la.tangail@mopa.gov.bd",
+                phone: "02-997714902",
+                email: "dctangail@mopa.gov.bd",
                 staff: "অতিরিক্ত ভূমি অধিগ্রহণ কর্মকর্তা, কানুনগো (২ জন), সার্ভেয়ার (৪ জন), পেশকার",
                 enStaff: "Additional LAO, Kanungo (2), Surveyors (4), Peshkar",
                 services: "মহাসড়ক, রেললাইন ও সরকারি মেগা প্রকল্পের ভূমি অধিগ্রহণ, ৪ ধারা, ৭ ধারা ও ৮ ধারার নোটিশ জারি এবং ক্ষতিগ্রস্তদের ক্ষতিপূরণ চেক প্রদান।",
@@ -1491,9 +1462,8 @@ const TANGAIL_DATA = {
                 enOfficer: "Assistant Commissioner (Establishment)",
                 designation: "সহকারী কমিশনার ও এক্সিকিউটিভ ম্যাজিস্ট্রেট",
                 enDesignation: "Assistant Commissioner & Executive Magistrate",
-                phone: "০২-৯৯৭৭০০১৩০",
-                mobile: "০১৩২২-৯১০১৬৭",
-                email: "est.tangail@mopa.gov.bd",
+                phone: "02-997714902",
+                email: "dctangail@mopa.gov.bd",
                 staff: "প্রশাসনিক কর্মকর্তা, প্রধান সহকারী, সার্ভিস বুক ও জিপিএফ সহকারী",
                 enStaff: "Administrative Officer, Head Assistant, GPF & Pension Clerk",
                 services: "ডিসি অফিস ও উপজেলা নির্বাহী অফিসের কর্মকর্তা-কর্মচারীদের বদলি, পদোন্নতি, বার্ষিক ছুটি, পেনশন ও জিপিএফ নিষ্পত্তি।",
@@ -1511,9 +1481,8 @@ const TANGAIL_DATA = {
                 enOfficer: "Treasury Officer (Assistant Commissioner)",
                 designation: "সহকারী কমিশনার ও এক্সিকিউটিভ ম্যাজিস্ট্রেট",
                 enDesignation: "Assistant Commissioner & Executive Magistrate",
-                phone: "০২-৯৯৭৭০০১৪০",
-                mobile: "০১৩২২-৯১০১৬৮",
-                email: "treasury.tangail@mopa.gov.bd",
+                phone: "02-997714902",
+                email: "dctangail@mopa.gov.bd",
                 staff: "ট্রেজারি হিসাবরক্ষক, সহকারী হিসাবরক্ষক, স্ট্যাম্প ভেন্ডর সহকারী",
                 enStaff: "Treasury Accountant, Assistant Accountant, Stamp Clerk",
                 services: "জুডিসিয়াল ও নন-জুডিসিয়াল স্ট্যাম্প, কোর্ট ফি ও রেভিনিউ স্ট্যাম্প সংরক্ষণ ও সরবরাহ, গোপনীয় মূল্যবান দলিলাদি সংরক্ষণ।",
@@ -1531,9 +1500,8 @@ const TANGAIL_DATA = {
                 enOfficer: "Assistant Commissioner (JM Branch)",
                 designation: "সহকারী কমিশনার ও এক্সিকিউটিভ ম্যাজিস্ট্রেট",
                 enDesignation: "Assistant Commissioner & Executive Magistrate",
-                phone: "০২-৯৯৭৭০০১৫০",
-                mobile: "০১৩২২-৯১০১৬৯",
-                email: "jm.tangail@mopa.gov.bd",
+                phone: "02-997714902",
+                email: "dctangail@mopa.gov.bd",
                 staff: "বেঞ্চ সহকারী (পেশকার), জারিকারক (প্রসেস সার্ভার ২ জন), অফিস সহকারী",
                 enStaff: "Bench Clerk (Peshkar), Process Servers (2), Office Assistant",
                 services: "জেলা ম্যাজিস্ট্রেটের আদালত পরিচালনা, ১৪৪ ধারা ও ফৌজদারি কার্যবিধির মামলা নিষ্পত্তি, নির্বাহী ম্যাজিস্ট্রেট কোর্ট ব্যবস্থাপনা।",
@@ -1551,9 +1519,8 @@ const TANGAIL_DATA = {
                 enOfficer: "District Relief & Rehabilitation Officer (DRRO)",
                 designation: "প্রথম শ্রেণির কর্মকর্তা, দুর্যোগ ব্যবস্থাপনা অধিদপ্তর",
                 enDesignation: "Class-1 Officer, Dept of Disaster Management",
-                phone: "০২-৯৯৭৭০০১৬০",
-                mobile: "০১৭৩০-৩৩৩৪৪৪",
-                email: "drro.tangail@modmr.gov.bd",
+                phone: "02-997714902",
+                email: "dctangail@mopa.gov.bd",
                 staff: "সহকারী ত্রাণ কর্মকর্তা, কম্পিউটার অপারেটর, গুদাম রক্ষক",
                 enStaff: "Assistant Relief Officer, Data Operator, Warehouse Incharge",
                 services: "বন্যা ও দুর্যোগে জরুরি খাদ্য সহায়তা, জিআর চাল ও নগদ অর্থ বণ্টন, ঢেউটিন ও গৃহনির্মাণ সহায়তা, কম্বল বিতরণ।",
@@ -1571,9 +1538,8 @@ const TANGAIL_DATA = {
                 enOfficer: "Assistant Commissioner (Expatriates' Cell)",
                 designation: "সহকারী কমিশনার ও এক্সিকিউটিভ ম্যাজিস্ট্রেট",
                 enDesignation: "Assistant Commissioner & Executive Magistrate",
-                phone: "০২-৯৯৭৭০০১৭০",
-                mobile: "০১৩২২-৯১০১৭০",
-                email: "probashi.tangail@mopa.gov.bd",
+                phone: "02-997714902",
+                email: "dctangail@mopa.gov.bd",
                 staff: "প্রবাসী কল্যাণ সহকারী, কম্পিউটার অপারেটর",
                 enStaff: "Expatriate Welfare Assistant, Computer Operator",
                 services: "বিদেশে অবস্থানরত টাঙ্গাইল প্রবাসীদের দেশে আইনি সহায়তা, মরদেহ দেশে আনা ও পরিবারের ক্ষতিপূরণ ভাতা প্রক্রিয়া।",
@@ -1591,9 +1557,8 @@ const TANGAIL_DATA = {
                 enOfficer: "Assistant Commissioner (Confidential)",
                 designation: "সহকারী কমিশনার ও এক্সিকিউটিভ ম্যাজিস্ট্রেট",
                 enDesignation: "Assistant Commissioner & Executive Magistrate",
-                phone: "০২-৯৯৭৭০০০১১",
-                mobile: "০১৩২২-৯১০১৫১",
-                email: "confidential.tangail@mopa.gov.bd",
+                phone: "02-997714902",
+                email: "dctangail@mopa.gov.bd",
                 staff: "গোপনীয় সহকারী, বিশেষ বার্তাবাহক, সাঁট লিপিকার",
                 enStaff: "Confidential Clerk, Special Messenger, Stenographer",
                 services: "মহামান্য রাষ্ট্রপতি ও প্রধানমন্ত্রীর কার্যালয়ের বিশেষ পত্রালাপ, স্পর্শকাতর গোয়েন্দা রিপোর্ট ও উচ্চপর্যায়ের সমন্বয়।",
@@ -1658,7 +1623,7 @@ const BOT_RESPONSES = [
         keywords: ["জামুর্কি", "সন্দেশ", "জামুর্কির সন্দেশ"],
         enKeywords: ["jamurki", "sondesh", "jamurki sandesh"],
         answer: "🧁 **জামুর্কির সন্দেশ**: টাঙ্গাইলের দেলদুয়ার উপজেলার জামুর্কি বাজারের শতবর্ষী ঐতিহ্যবাহী মিষ্টি। খাঁটি গাভীর দুধের ছানা ও চিনির সুষম পাকে তৈরি এই সন্দেশ টাঙ্গাইলের ৪টি স্বীকৃত **জিআই (GI) সনদপ্রাপ্ত** পণ্যের অন্যতম!",
-        enAnswer: "🧁 **Jamurki Sondesh**: A century-old traditional delicacy from Jamurki Bazar in Delduar upazila, Tangail. Made from pure cow milk curd and sugar without artificial preservatives, it is officially certified as one of Tangail's 4 recognized **Geographical Indication (GI)** heritage products!"
+        enAnswer: "🧁 **Jamurki Sondesh**: A century-old traditional delicacy from Jamurki Bazar in Mirzapur upazila, Tangail. Made from pure cow milk curd and sugar without artificial preservatives, it is officially certified as one of Tangail's 4 recognized **Geographical Indication (GI)** heritage products!"
     },
     {
         keywords: ["জিআই", "ভৌগোলিক নির্দেশক", "স্বীকৃত পণ্য", "জিআই সনদ"],
@@ -1668,13 +1633,13 @@ const BOT_RESPONSES = [
                 "২. **পোড়াবাড়ির চমচম** — জিআই সনদ নং ৪২\n" +
                 "৩. **মধুপুরের আনারস** — জিআই সনদ নং ৪১\n" +
                 "৪. **জামুর্কির সন্দেশ** — জিআই সনদ নং ৬৪\n\n" +
-                "বাংলাদেশের যেকোনো জেলার মধ্যে টাঙ্গাইল সর্বোচ্চ ৪টি জাতীয় ও আন্তর্জাতিকভাবে স্বীকৃত জিআই পণ্যের অধিকারী!",
+                "টাঙ্গাইলের ৪টি জাতীয় ও আন্তর্জাতিকভাবে স্বীকৃত জিআই পণ্যের অধিকারী!",
         enAnswer: "🏅 **Tangail's 4 Officially Recognized GI Certified Products**:\n" +
                   "1. **Tangail Handloom Saree** — GI Certificate #54\n" +
                   "2. **Porabari Chomchom** — GI Certificate #42\n" +
                   "3. **Madhupur Pineapple** — GI Certificate #41\n" +
                   "4. **Jamurki Sondesh** — GI Certificate #64\n\n" +
-                  "Tangail holds the highest number of recognized GI products among all districts in Bangladesh!"
+                  "These four recognized GI products are the pride of Tangail!"
     },
     {
         keywords: ["চমচম", "মিষ্টি", "পোড়াবাড়ি", "পোড়াবাড়ি", "মিষ্টান্ন", "দশরথ"],
@@ -1800,17 +1765,17 @@ const BOT_RESPONSES = [
         keywords: ["হাসপাতাল", "ডাক্তার", "অ্যাম্বুলেন্স", "জরুরি", "এম্বুলেন্স", "স্বাস্থ্য"],
         enKeywords: ["hospital", "doctor", "ambulance", "emergency", "health", "kumudini"],
         answer: "🏥 **জরুরি স্বাস্থ্যসেবা হটলাইন**:\n" +
-                "• টাঙ্গাইল ২৫০ শয্যা জেনারেল হাসপাতাল: **০১৭৩০-৩২৪৪৭৭**\n" +
-                "• মির্জাপুর কুমুদিনী হাসপাতাল: **০১৭১১-৪২৮৯১৫**\n" +
-                "• জেলা পুলিশ কন্ট্রোল রুম: **০১৩২০-০৮৭২৯৮**\n" +
+                "• স্বাস্থ্য বাতায়ন: **১৬২৬৩**\n" +
+                "• মির্জাপুর কুমুদিনী হাসপাতাল: **০২-৯৮৪২৭৭৮**\n" +
+                "• জেলা পুলিশ কন্ট্রোল রুম: **০১৩২০-০৯৭২৯৮**\n" +
                 "• ফায়ার সার্ভিস: **০১৭৩০-০০৩২১১**\n" +
                 "• জাতীয় জরুরি সেবা: **৯৯৯** (সার্বক্ষণিক ফ্রি কল)",
         enAnswer: "🏥 **Tangail Emergency Healthcare Hotlines**:\n" +
-                  "• Tangail 250-Bed General Hospital: **01730-324477**\n" +
-                  "• Kumudini Hospital (Mirzapur): **01711-428915**\n" +
-                  "• Police Control Room: **01320-087298**\n" +
-                  "• Fire Service & Rescue: **01730-003211**\n" +
-                  "• National Emergency Helpline: **999** (Toll-free 24/7)"
+                  "• Shastho Batayon Health Line: **16263**\n" +
+                  "• Kumudini Hospital (Mirzapur): **02-9842778**\n" +
+                  "• Police Control Room: **01320-097298**\n" +
+                  "• Fire Service & Rescue: **102**\n" +
+                  "• Ambulance & National Emergency: **999** (Toll-free 24/7)"
     },
     {
         keywords: ["ভাসানী", "মওলানা", "কাগমারী", "সন্তোষ", "এমবিএসটিইউ"],
@@ -1821,14 +1786,14 @@ const BOT_RESPONSES = [
     {
         keywords: ["পুলিশ", "নিরাপত্তা", "থানা", "এসপি"],
         enKeywords: ["police", "security", "sp", "police station", "law enforcement"],
-        answer: "🚓 **টাঙ্গাইল জেলা পুলিশ কন্ট্রোল রুম**: ০১৩২০-০৮৭২৯৮ | পুলিশ সুপার (SP): ০১৩২০-০৮৭২০০। যেকোনো তাৎক্ষণিক জরুরি প্রয়োজনে সরাসরি **৯৯৯** নম্বরে ডায়াল করুন।",
-        enAnswer: "🚓 **Tangail District Police Control Room**: 01320-087298 | Superintendent of Police (SP): 01320-087200. In any immediate emergency, dial **999** for instant assistance."
+        answer: "🚓 **টাঙ্গাইল জেলা পুলিশ কন্ট্রোল রুম**: ০১৩২০-০৯৭২৯৮ | পুলিশ সুপার (SP): ০১৩২০-০৯৬৩০০। যেকোনো তাৎক্ষণিক জরুরি প্রয়োজনে সরাসরি **৯৯৯** নম্বরে ডায়াল করুন।",
+        enAnswer: "🚓 **Tangail District Police Control Room**: 01320-097298 | Superintendent of Police (SP): 01320-096300. In any immediate emergency, dial **999** for instant assistance."
     },
     {
         keywords: ["যমুনা", "সেতু", "বঙ্গবন্ধু সেতু", "ভূঞাপুর"],
         enKeywords: ["jamuna", "bridge", "bangabandhu bridge", "bhuapur", "yamuna"],
-        answer: "🌉 **বঙ্গবন্ধু যমুনা সেতু**: ভূঞাপুর সীমান্তে অবস্থিত বাংলাদেশের যোগাযোগ ব্যবস্থার অন্যতম মাইলফলক। সেতু সংলগ্ন যমুনার মনোরম সূর্যাস্ত, চর এবং যমুনা রিসোর্ট পর্যটকদের জন্য আকর্ষণীয় গন্তব্য।",
-        enAnswer: "🌉 **Bangabandhu Jamuna Bridge**: Located in Bhuapur connecting northern Bangladesh with the capital. Features spectacular river sunsets, sandbars, and the scenic recreational Jamuna Resort."
+        answer: "🌉 **যমুনা সেতু** (সাবেক বঙ্গবন্ধু সেতু): ভূঞাপুর সীমান্তে অবস্থিত বাংলাদেশের যোগাযোগ ব্যবস্থার অন্যতম মাইলফলক। সেতু সংলগ্ন যমুনার মনোরম সূর্যাস্ত, চর এবং যমুনা রিসোর্ট পর্যটকদের জন্য আকর্ষণীয় গন্তব্য।",
+        enAnswer: "🌉 **Jamuna Bridge** (formerly Bangabandhu Bridge): Located in Bhuapur connecting northern Bangladesh with the capital. Features spectacular river sunsets, sandbars, and the scenic recreational Jamuna Resort."
     },
     {
         keywords: ["বাসুলিয়া", "চাপড়া বিল", "বাসাইল", "মিনি কক্সবাজার"],

@@ -102,6 +102,15 @@ To run it, open `index.html` in a browser, or run `python serve.py` and visit `h
 
 *This is not a government website. Please verify important information with official sources.*
 
+## তথ্যের উৎস
+
+- **থানা ও জেলা পুলিশ:** [জেলা পুলিশ, টাঙ্গাইল](https://tangail.police.gov.bd/content/14.html)
+- **ফায়ার সার্ভিস:** [ফায়ার সার্ভিস ও সিভিল ডিফেন্স অধিদপ্তর](https://fireservice.gov.bd/)
+- **কুমুদিনী হাসপাতাল:** [kumudinihospital.org.bd](https://kumudinihospital.org.bd/index.php?Page=ContactKH)
+- **জনসংখ্যা:** জনশুমারি ও গৃহগণনা ২০২২, বাংলাদেশ পরিসংখ্যান ব্যুরো
+
+যোগাযোগ নম্বরগুলো সর্বশেষ দেখা হয়েছে ডিসেম্বর ২০২৬-এ।
+
 ## যোগাযোগ
 
 তৈরি করেছেন [**Binoy Sarker**](https://binoy2003.github.io/master_folio/)। ভুল তথ্য সংশোধন বা নতুন তথ্য যোগ করতে [একটি Issue খুলুন](https://github.com/Binoy2003/T-Tangail-Info/issues)।

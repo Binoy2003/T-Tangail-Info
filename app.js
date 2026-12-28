@@ -70,7 +70,7 @@ const TRANSLATIONS = {
         chip_chomchom: "🍬 পোড়াবাড়ির চমচম",
         chip_joykali: "🏪 জয়কালী মিষ্টান্ন",
         chip_tube_doi: "🥛 ইনটু টিউব দই",
-        chip_bridge: "🌉 বঙ্গবন্ধু সেতু",
+        chip_bridge: "🌉 যমুনা সেতু",
         chip_mohera: "🏛️ মহেরা জমিদার বাড়ি",
         chip_mosque_201: "🕌 ২০১ গম্বুজ মসজিদ",
         chip_saree: "🥻 তাঁতের শাড়ি",
@@ -136,7 +136,7 @@ const TRANSLATIONS = {
         bot_chip_chomchom: "🍬 চমচমের ইতিহাস ও সেরা দোকান",
         bot_chip_joykali: "🏪 জয়কালী ও গোপাল মিষ্টান্ন",
         bot_chip_tube_doi: "🥛 ইনটুর টিউব দই",
-        bot_chip_bridge: "🌉 বঙ্গবন্ধু সেতু ও যমুনা নদী",
+        bot_chip_bridge: "🌉 যমুনা সেতু ও যমুনা নদী",
         bot_chip_mohera: "🏛️ মহেরা জমিদার বাড়ি",
         bot_chip_saree: "🥻 তাঁতের শাড়ির ইতিহাস",
         bot_chip_mosque_201: "🕌 ২০১ গম্বুজ মসজিদ",
@@ -217,7 +217,7 @@ const TRANSLATIONS = {
         chip_chomchom: "🍬 Porabari Chomchom",
         chip_joykali: "🏪 Joykali Sweets",
         chip_tube_doi: "🥛 Intu Tube Yogurt",
-        chip_bridge: "🌉 Bangabandhu Bridge",
+        chip_bridge: "🌉 Jamuna Bridge",
         chip_mohera: "🏛️ Mohera Zamindar Bari",
         chip_mosque_201: "🕌 201 Dome Mosque",
         chip_saree: "🥻 Handloom Saree",
@@ -283,7 +283,7 @@ const TRANSLATIONS = {
         bot_chip_chomchom: "🍬 Porabari Chomchom History",
         bot_chip_joykali: "🏪 Joykali & Gopal Confectioneries",
         bot_chip_tube_doi: "🥛 Intu\'s Famous Tube Yogurt",
-        bot_chip_bridge: "🌉 Bangabandhu Bridge & Jamuna",
+        bot_chip_bridge: "🌉 Jamuna Bridge & River",
         bot_chip_mohera: "🏛️ Mohera Zamindar Bari",
         bot_chip_saree: "🥻 Handloom Saree History",
         bot_chip_mosque_201: "🕌 201 Dome Mosque",
@@ -720,6 +720,7 @@ function renderEmergency() {
         const copyTitle = isEn ? "Copy Number" : "নম্বর কপি করুন";
         const callTitle = isEn ? "Call directly" : "সরাসরি কল করুন";
         const callText = isEn ? "Call" : "কল";
+        const siteTitle = isEn ? "Website" : "ওয়েবসাইট";
 
         return `
             <div class="bg-white dark:bg-slate-900 rounded-3xl p-6 border border-slate-200 dark:border-slate-800 shadow-sm">
@@ -743,9 +744,9 @@ function renderEmergency() {
                                     <button onclick="copyToClipboard('${item.number}')" title="${copyTitle}" class="p-2 rounded-xl bg-white dark:bg-slate-700 border border-slate-200 dark:border-slate-600 text-slate-600 dark:text-slate-200 hover:text-emerald-600 transition">
                                         <i data-lucide="copy" class="w-4 h-4"></i>
                                     </button>
-                                    <a href="tel:${item.tel || item.number}" title="${callTitle}" class="p-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-medium text-xs flex items-center gap-1 shadow-sm transition">
-                                        <i data-lucide="phone" class="w-4 h-4"></i>
-                                        <span class="hidden sm:inline">${callText}</span>
+                                    <a ${item.link ? `href="${item.link}" target="_blank" rel="noopener noreferrer" title="${siteTitle}"` : `href="tel:${item.tel || item.number}" title="${callTitle}"`} class="p-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-medium text-xs flex items-center gap-1 shadow-sm transition">
+                                        <i data-lucide="${item.link ? "external-link" : "phone"}" class="w-4 h-4"></i>
+                                        <span class="hidden sm:inline">${item.link ? siteTitle : callText}</span>
                                     </a>
                                 </div>
                             </div>
@@ -899,6 +900,18 @@ function quickSearch(term) {
 }
 
 function executeSearch(query) {
+    const exact = findMatches(query);
+    const words = query.split(/\s+/).filter(Boolean);
+    if (exact.length > 0 || words.length < 2) return exact;
+
+    // No phrase match: keep items that match every word separately
+    const perWord = words.map(word => findMatches(word));
+    return perWord[0].filter(item =>
+        perWord.every(list => list.some(other => other.type === item.type && other.title === item.title))
+    );
+}
+
+function findMatches(query) {
     const results = [];
     const isEn = (currentLang === "en");
 
@@ -997,7 +1010,10 @@ function executeSearch(query) {
                     type: isEn ? "Emergency Service" : "জরুরি সেবা",
                     title: isEn ? (item.enTitle || item.title) : item.title,
                     subtitle: item.number + " (" + (isEn ? (item.enDesc || item.desc) : item.desc) + ")",
-                    action: () => { window.location.href = `tel:${item.tel || item.number}`; }
+                    action: () => {
+                        if (item.link) window.open(item.link, "_blank", "noopener");
+                        else window.location.href = `tel:${item.tel || item.number}`;
+                    }
                 });
             }
         });
@@ -1109,26 +1125,41 @@ function generateBotReply(userQuery) {
     const isEn = (currentLang === "en");
 
     // 1. Check predefined bilingual knowledge base
+    let knowledgeReply = null;
     if (typeof BOT_RESPONSES !== "undefined") {
         for (const item of BOT_RESPONSES) {
             // Check Bengali keywords
             if (item.keywords && item.keywords.some(kw => lower.includes(kw.toLowerCase()))) {
-                return isEn ? (item.enAnswer || item.answer) : item.answer;
+                knowledgeReply = isEn ? (item.enAnswer || item.answer) : item.answer;
+                break;
             }
             // Check English keywords
-            if (item.enKeywords && item.enKeywords.some(kw => lower.includes(kw.toLowerCase()))) {
-                return isEn ? (item.enAnswer || item.answer) : item.answer;
+            if (item.enKeywords && item.enKeywords.some(kw => new RegExp(`\\b${kw.toLowerCase()}`).test(lower) && (kw.length > 3 || new RegExp(`\\b${kw.toLowerCase()}\\b`).test(lower)))) {
+                knowledgeReply = isEn ? (item.enAnswer || item.answer) : item.answer;
+                break;
             }
         }
     }
 
+    // Education match
+    const eduMatch = TANGAIL_DATA.education.find(s =>
+        [s.name, s.enName].filter(Boolean).some(n => lower.includes(n.toLowerCase().replace(/\s*[,(].*$/, "")))
+    );
+    if (eduMatch) {
+        return isEn
+            ? `🎓 **${eduMatch.enName || eduMatch.name}**\n\n• **Type:** ${eduMatch.enType || eduMatch.type}\n• **Location:** ${eduMatch.enLocation || eduMatch.location}\n• ${eduMatch.enEstablished || eduMatch.established}\n\n${eduMatch.enHighlights || eduMatch.highlights}`
+            : `🎓 **${eduMatch.name}**\n\n• ধরন: ${eduMatch.type}\n• অবস্থান: ${eduMatch.location}\n• প্রতিষ্ঠা: ${eduMatch.established}\n\n${eduMatch.highlights}`;
+    }
+
+    // A question about one named upazila beats the general knowledge base
+    const asksUpazila = /উপজেলা|থানা|upazila|thana/.test(lower);
     // 2. Upazila match in database
     const upazilaMatch = TANGAIL_DATA.upazilas.find(u => 
         lower.includes(u.name.toLowerCase()) || 
         lower.includes(u.enName.toLowerCase()) ||
         lower.includes(u.id.toLowerCase())
     );
-    if (upazilaMatch) {
+    if (upazilaMatch && (asksUpazila || !knowledgeReply)) {
         if (isEn) {
             return `🗺️ **${upazilaMatch.enName} Upazila (${upazilaMatch.name})**
 
@@ -1161,6 +1192,8 @@ function generateBotReply(userQuery) {
                    `• স্বাস্থ্যসেবা: ${upazilaMatch.hospital}`;
         }
     }
+
+    if (knowledgeReply) return knowledgeReply;
 
     // 3. Tourist spot match in database
     const touristMatch = TANGAIL_DATA.touristSpots.find(s => 
@@ -1242,34 +1275,42 @@ function generateBotReply(userQuery) {
 
 
 
+    // History / overview of the district
+    if (/ইতিহাস|পরিচিতি|history|about tangail/.test(lower)) {
+        const o = TANGAIL_DATA.overview;
+        return isEn
+            ? `🏛️ **${o.enTitle}**\n\n${o.enDescription || o.description}\n\n• **Established:** ${o.enEstablished}\n• **Area:** ${o.enArea}\n• **Population:** ${o.enPopulation}`
+            : `🏛️ **${o.title}**\n\n${o.description}\n\n• প্রতিষ্ঠা: ${o.established}\n• আয়তন: ${o.area}\n• জনসংখ্যা: ${o.population}`;
+    }
+
     // DC Office / District Administration match
     if (lower.includes("ডিসি অফিস") || lower.includes("জেলা প্রশাসন") || lower.includes("জেলা প্রশাসক") || lower.includes("dc office") || lower.includes("deputy commissioner") || lower.includes("শাখা") || lower.includes("কক্ষ নম্বর") || lower.includes("এডিসি")) {
         if (isEn) {
             return `🏛️ **Tangail District Administration (DC Office Directory)**:\n\n` +
                    `• **Head of District:** Deputy Commissioner & District Magistrate (Room 202, 2nd Floor)\n` +
-                   `• **Phone:** 02-997700001 | **Email:** dctangail@mopa.gov.bd\n` +
-                   `• **ADC General:** Room 204 (Phone: 02-997700022)\n` +
-                   `• **ADM (Judicial & Magistrate Court):** Room 206 (Phone: 02-997700033)\n` +
-                   `• **ADC Revenue:** Room 208 (Phone: 02-997700044)\n` +
-                   `• **ADC Education & ICT:** Room 211 (Phone: 02-997700055)\n` +
-                   `• **Land Acquisition (LA Branch):** Room 213 (Phone: 02-997700120)\n` +
+                   `• **Phone:** 02-997714902 | **Email:** dctangail@mopa.gov.bd\n` +
+                   `• **ADC General:** Room 204\n` +
+                   `• **ADM (Judicial & Magistrate Court):** Room 206\n` +
+                   `• **ADC Revenue:** Room 208\n` +
+                   `• **ADC Education & ICT:** Room 211\n` +
+                   `• **Land Acquisition (LA Branch):** Room 213\n` +
                    `• **Record Room (Certified Land Records):** Room 102 (Ground Floor)\n` +
                    `• **District e-Service Center & Front Desk:** Room 101 (Ground Floor Entrance)\n` +
-                   `• **Nejarat & Protocol (NDC):** Room 105 (Phone: 02-997700066)\n\n` +
-                   `Please visit the 'District Administration (DC Office)' Excel section on this website to view all 18 branches, room numbers, staff, and direct calling lines!`;
+                   `• **Nejarat & Protocol (NDC):** Room 105\n\n` +
+                   `See the District Admin section of this website for all 18 branches, room numbers and services.`;
         } else {
             return `🏛️ **জেলা প্রশাসন টাঙ্গাইল (জেলা প্রশাসকের কার্যালয় - ডিসি অফিস)**:\n\n` +
                    `• **জেলা প্রধান:** জেলা প্রশাসক ও বিজ্ঞ জেলা ম্যাজিস্ট্রেট (কক্ষ ২০২, ২য় তলা)\n` +
-                   `• **ফোন:** ০২-৯৯৭৭০০০০১ | **ইমেইল:** dctangail@mopa.gov.bd\n` +
-                   `• **এডিসি (সার্বিক):** কক্ষ ২০৪ (ফোন: ০২-৯৯৭৭০০০২২)\n` +
-                   `• **অতিরিক্ত জেলা ম্যাজিস্ট্রেট (এডিএম):** কক্ষ ২০৬ (ফোন: ০২-৯৯৭৭০০০৩৩)\n` +
-                   `• **এডিসি (রাজস্ব):** কক্ষ ২০৮ (ফোন: ০২-৯৯৭৭০০০৪৪)\n` +
-                   `• **এডিসি (শিক্ষা ও আইসিটি):** কক্ষ ২১১ (ফোন: ০২-৯৯৭৭০০০৫৫)\n` +
-                   `• **ভূমি হুকুমদখল (এলএ শাখা):** কক্ষ ২১৩ (ফোন: ০২-৯৯৭৭০০১২০)\n` +
+                   `• **ফোন:** ০২-৯৯৭৭১৪৯০২ | **ইমেইল:** dctangail@mopa.gov.bd\n` +
+                   `• **এডিসি (সার্বিক):** কক্ষ ২০৪\n` +
+                   `• **অতিরিক্ত জেলা ম্যাজিস্ট্রেট (এডিএম):** কক্ষ ২০৬\n` +
+                   `• **এডিসি (রাজস্ব):** কক্ষ ২০৮\n` +
+                   `• **এডিসি (শিক্ষা ও আইসিটি):** কক্ষ ২১১\n` +
+                   `• **ভূমি হুকুমদখল (এলএ শাখা):** কক্ষ ২১৩\n` +
                    `• **রেকর্ড রুম (খতিয়ান ও পর্চা নকল):** কক্ষ ১০২ (নিচতলা)\n` +
                    `• **জেলা ই-সেবা কেন্দ্র ও ফ্রন্ট ডেস্ক:** কক্ষ ১০১ (নিচতলা প্রধান ফটক)\n` +
-                   `• **নেজারত শাখা (এনডিসি):** কক্ষ ১০৫ (ফোন: ০২-৯৯৭৭০০০৬৬)\n\n` +
-                   `ওয়েবসাইটের 'জেলা প্রশাসন টাঙ্গাইল' এক্সেল স্প্রেডশীট সেকশনে গেলে ১৮টি শাখার সব কর্মকর্তা, কর্মচারী, কক্ষ নম্বর ও সেবার তালিকা সরাসরি দেখতে পারবেন!`;
+                   `• **নেজারত শাখা (এনডিসি):** কক্ষ ১০৫\n\n` +
+                   `১৮টি শাখার কক্ষ নম্বর ও সেবার তালিকা ওয়েবসাইটের 'জেলা প্রশাসন' অংশে দেখুন।`;
         }
     }
 
@@ -1753,7 +1794,7 @@ function openGIProductsOverviewModal() {
             <p class="text-xs text-slate-500 dark:text-slate-400 mt-1">
                 ${isEn 
                     ? "Highest among all districts in Bangladesh: 4 internationally certified Geographical Indication products" 
-                    : "বাংলাদেশের যেকোনো জেলার মধ্যে সর্বোচ্চ ৪টি অফিশিয়াল জিআই সনদপ্রাপ্ত ঐতিহ্যের অহংকার"}
+                    : "টাঙ্গাইলের ৪টি অফিশিয়াল জিআই সনদপ্রাপ্ত ঐতিহ্যের অহংকার"}
             </p>
         </div>
 
@@ -2228,12 +2269,12 @@ function renderHistoryTab(isSondesh, isEn) {
                     </h3>
                     <p class="leading-relaxed mb-3">
                         ${isEn 
-                            ? "Jamurki Sondesh originated during the British colonial period over 150 years ago in Jamurki Bazar, Delduar Upazila, Tangail. Pioneered by the skilled Modak artisan families, this sweet is prepared using fresh chhana of pure cow milk and refined sugar without any artificial chemicals."
+                            ? "Jamurki Sondesh originated during the British colonial period over 150 years ago in Jamurki Bazar, Mirzapur Upazila, Tangail. Pioneered by the skilled Modak artisan families, this sweet is prepared using fresh chhana of pure cow milk and refined sugar without any artificial chemicals."
                             : "টাঙ্গাইল জেলার দেলদুয়ার উপজেলার জামুর্কি বাজারে প্রায় দেড় শতাব্দী আগে ব্রিটিশ শাসনামলে মোদক পরিবারের হাত ধরে জামুর্কির সন্দেশের উৎপত্তি। খাঁটি গাভীর দুধের ছানা এবং চিনির নিখুঁত পাকে কোনো কৃত্রিম রাসায়নিক ছাড়াই প্রস্তুত করা হয় এই ঐতিহ্যবাহী মিষ্টি।"}
                     </p>
                     <p class="leading-relaxed">
                         ${isEn 
-                            ? "It received the prestigious Geographical Indication (GI) certification from the Government of Bangladesh, cementing Tangail's status as the district with the highest count of 4 GI recognized products in the nation."
+                            ? "It received the prestigious Geographical Indication (GI) certification from the Government of Bangladesh, making it one of Tangail's four recognized GI products."
                             : "বাংলাদেশ সরকার কর্তৃক এটি ভৌগোলিক নির্দেশক (GI) সনদপ্রাপ্ত টাঙ্গাইল জেলার অন্যতম প্রধান গৌরব। মুখে দিলেই মিলিয়ে যাওয়া এর নরম দানাদার গঠন ও এলাচের সুবাস একে অনন্য করেছে।"}
                     </p>
                 </div>
@@ -2248,7 +2289,7 @@ function renderHistoryTab(isSondesh, isEn) {
                     <div class="p-3.5 rounded-xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700">
                         <h4 class="font-bold text-slate-900 dark:text-white mb-1">📍 ${isEn ? "Where to Find Authentic Sondesh" : "আসল সন্দেশ প্রাপ্তিস্থান"}</h4>
                         <p class="text-[11px] text-slate-600 dark:text-slate-300 leading-relaxed">
-                            ${isEn ? "Jamurki Bazar Modak Sweet Lane in Delduar, along the Dhaka-Tangail Highway near Jamurki Bridge." : "ঢাকা-টাঙ্গাইল মহাসড়ক সংলগ্ন দেলদুয়ারের জামুর্কি বাজার মোদক মিষ্টি পট্টি।"}
+                            ${isEn ? "Jamurki Bazar Modak Sweet Lane in Mirzapur, along the Dhaka-Tangail Highway near Jamurki Bridge." : "ঢাকা-টাঙ্গাইল মহাসড়ক সংলগ্ন দেলদুয়ারের জামুর্কি বাজার মোদক মিষ্টি পট্টি।"}
                         </p>
                     </div>
                 </div>
@@ -2651,7 +2692,7 @@ function openAdminModal(branchId) {
         <!-- Action Buttons -->
         <div class="flex flex-col sm:flex-row gap-2.5">
             <a href="tel:${b.mobile || b.phone}" class="w-full sm:flex-1 py-3 sm:py-2.5 bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs rounded-xl text-center shadow-md transition flex items-center justify-center gap-1.5 min-h-[44px]">
-                <i data-lucide="phone-call" class="w-4 h-4"></i> ${isEn ? "Call Officer Directly" : "কর্মকর্তাকে কল করুন"}
+                <i data-lucide="phone-call" class="w-4 h-4"></i> ${isEn ? "Call DC Office" : "ডিসি অফিসে কল করুন"}
             </a>
             <a href="mailto:${b.email}" class="w-full sm:w-auto px-5 py-3 sm:py-2.5 bg-blue-600 hover:bg-blue-700 text-white font-bold text-xs rounded-xl text-center shadow-md transition flex items-center justify-center gap-1.5 min-h-[44px]">
                 <i data-lucide="mail" class="w-4 h-4"></i> ${isEn ? "Send Email" : "ইমেইল পাঠান"}
