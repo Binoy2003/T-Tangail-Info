@@ -657,19 +657,17 @@ function renderTouristSpots(category = 'all') {
     }
 
     container.innerHTML = spots.map((s, idx) => {
-        const isDC = (s.id === 'dc-office-tangail' || s.isDCOffice);
         const name = isEn ? (s.enName || s.name) : s.name;
         const cat = isEn ? (s.enCategory || s.category) : s.category;
         const location = isEn ? (s.enLocation || s.location) : s.location;
         const summary = isEn ? (s.enSummary || s.summary) : s.summary;
         const btnText = isEn ? "Details" : "বিস্তারিত";
         const mapTitle = isEn ? "View on Google Maps" : "গুগল ম্যাপে দেখুন";
-        const serialBadge = isDC ? (isEn ? "🏛️ DC Office" : "🏛️ ডিসি অফিস") : `#${String(idx + 1).padStart(2, '0')}`;
-        const cardAction = isDC ? "openDCOfficeModal()" : `openTouristModal('${s.id}')`;
-        const btnAction = isDC ? "openDCOfficeModal()" : `openTouristModal('${s.id}')`;
+        const serialBadge = `#${String(idx + 1).padStart(2, '0')}`;
+        const openCard = `openTouristModal('${s.id}')`;
 
         return `
-            <div onclick="${cardAction}" role="button" tabindex="0" class="bg-white dark:bg-slate-900 rounded-2xl overflow-hidden border ${isDC ? 'border-emerald-500/80 dark:border-emerald-600/80 ring-1 ring-emerald-500/20' : 'border-slate-200/90 dark:border-slate-800 hover:border-emerald-500/60'} shadow-sm hover:shadow-lg transition-all duration-300 flex flex-col group cursor-pointer active:scale-[0.98] select-none touch-manipulation">
+            <div onclick="${openCard}" role="button" tabindex="0" class="bg-white dark:bg-slate-900 rounded-2xl overflow-hidden border border-slate-200/90 dark:border-slate-800 hover:border-emerald-500/60 shadow-sm hover:shadow-lg transition-all duration-300 flex flex-col group cursor-pointer active:scale-[0.98] select-none touch-manipulation">
                 <div class="relative h-28 sm:h-32 bg-slate-200 dark:bg-slate-800 overflow-hidden">
                     <img src="${s.image}" alt="${name}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" decoding="async" onerror="this.onerror=null; this.src='images/mohera_palace.jpg';">
                     <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/25 to-transparent"></div>
@@ -701,7 +699,7 @@ function renderTouristSpots(category = 'all') {
                     </div>
 
                     <div class="flex items-center gap-1.5 pt-2 border-t border-slate-100 dark:border-slate-800">
-                        <button onclick="event.stopPropagation(); ${btnAction}" class="flex-1 py-2 ${isDC ? 'bg-gradient-to-r from-emerald-600 to-teal-600 hover:from-emerald-700 hover:to-teal-700' : 'bg-emerald-600 hover:bg-emerald-700'} text-white text-xs font-bold rounded-xl transition text-center shadow-xs flex items-center justify-center gap-1 min-h-[38px] active:scale-95 touch-manipulation">
+                        <button onclick="event.stopPropagation(); ${openCard}" class="flex-1 py-2 bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold rounded-xl transition text-center shadow-xs flex items-center justify-center gap-1 min-h-[38px] active:scale-95 touch-manipulation">
                             <span>${btnText}</span>
                         </button>
                         <a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(s.mapQuery)}" target="_blank" onclick="event.stopPropagation()" class="p-2 rounded-xl border border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition shrink-0 min-h-[38px] min-w-[38px] flex items-center justify-center active:scale-95 touch-manipulation" title="${mapTitle}">
@@ -1786,16 +1784,8 @@ function openUpazilaModal(id, showUnions = false) {
 
 // TOURIST SPOT DETAIL MODAL
 function openTouristModal(id) {
-    if (id === 'dc-office-tangail') {
-        openDCOfficeModal();
-        return;
-    }
     const s = TANGAIL_DATA.touristSpots.find(item => item.id === id);
     if (!s) return;
-    if (s.isDCOffice) {
-        openDCOfficeModal();
-        return;
-    }
     const isEn = (currentLang === "en");
 
     const modalContent = document.getElementById("modal-content");

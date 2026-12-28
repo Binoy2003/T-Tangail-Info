@@ -697,28 +697,6 @@ const TANGAIL_DATA = {
             howToGo: "টাঙ্গাইল বা ঢাকা থেকে সরাসরি মধুপুরগামী বাসে চড়ে রসুলপুর গেটে নামলে জাতীয় উদ্যানের প্রধান ফটক পাওয়া যায়।",
             enHowToGo: "Board a direct bus towards Madhupur from Dhaka or Tangail and get off at Rasulpur Gate to enter the main park.",
             mapQuery: "Madhupur National Park, Tangail"
-        },
-        {
-            id: "dc-office-tangail",
-            name: "জেলা প্রশাসকের কার্যালয় (DC Office)",
-            enName: "Office of the Deputy Commissioner (DC Office)",
-            location: "কোর্ট রোড, টাঙ্গাইল সদর",
-            enLocation: "Court Road, Tangail Sadar",
-            category: "প্রশাসনিক বাতায়ন ও সরকারি সেবা",
-            enCategory: "District Administration & Services",
-            entryFee: "নাগরিক সেবা উন্মুক্ত",
-            enEntryFee: "Citizen Services / Official Fees",
-            time: "সকাল ৯:০০ - বিকেল ৫:০০",
-            enTime: "9:00 AM - 5:00 PM (Sun-Thu)",
-            image: "images/dc_office.jpg",
-            summary: "টাঙ্গাইল জেলা প্রশাসনের প্রধান কেন্দ্র। ১৮টি সক্রিয় প্রশাসনিক শাখা, সকল কর্মকর্তা-কর্মচারী ও নাগরিক সেবার পূর্ণাঙ্গ সরকারি ডিরেক্টরি।",
-            enSummary: "Headquarters of Tangail District Administration featuring 18 active branches, designated officers, room numbers, and citizen services.",
-            details: "জেলা প্রশাসকের কার্যালয় টাঙ্গাইল জেলার সর্বপ্রধান প্রশাসনিক কার্যালয়। এখান থেকে জেলার রাজস্ব, সাধারণ প্রশাসন, শিক্ষা ও আইসিটি, এলএ শাখা, রেকর্ড রুম এবং নাগরিক সেবাসমূহ পরিচালিত হয়। ১৮টি শাখার সকল কর্মকর্তা, কর্মচারী, কক্ষ নম্বর ও সেবার তালিকা ডিজিটালভাবে সংরক্ষিত।",
-            enDetails: "The primary administrative headquarters of Tangail District, managing revenue, general administration, education & ICT, land acquisition, record room, and public services across 18 official branches.",
-            howToGo: "টাঙ্গাইল শহরের নিরালা মোড় বা পুরাতন/নতুন বাসস্ট্যান্ড থেকে কোর্ট রোডে অবস্থিত জেলা প্রশাসকের কার্যালয়ে রিকশা বা অটোতে মাত্র ৫ মিনিটে যাওয়া যায়।",
-            enHowToGo: "Located on Court Road, just a 5-minute auto-rickshaw ride from Nirala Mor or Tangail bus stand.",
-            mapQuery: "DC Office Tangail, Court Road, Tangail",
-            isDCOffice: true
         }
     ],
 
