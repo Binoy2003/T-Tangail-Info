@@ -333,7 +333,6 @@ document.addEventListener("DOMContentLoaded", () => {
     setupChatBot();
     setupMobileMenu();
     setupModalClosing();
-    setupReveal();
     setupChatButton();
     loadJobs();
     lucide.createIcons();
@@ -2919,22 +2918,6 @@ function setupModalClosing() {
     });
     document.addEventListener("keydown", (e) => {
         if (e.key === "Escape" && !modal?.classList.contains("hidden")) closeDetailModal();
-    });
-}
-
-// Sections fade in once while scrolling; skipped when the visitor prefers less motion
-function setupReveal() {
-    if (!("IntersectionObserver" in window) || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-    const observer = new IntersectionObserver((entries) => {
-        entries.filter(entry => entry.isIntersecting).forEach(({ target }) => {
-            target.classList.add("reveal-in");
-            observer.unobserve(target);
-        });
-    }, { rootMargin: "0px 0px -8% 0px" });
-    document.querySelectorAll("section[id] > div").forEach((block) => {
-        if (block.getBoundingClientRect().top < innerHeight) return;
-        block.classList.add("reveal");
-        observer.observe(block);
     });
 }
 

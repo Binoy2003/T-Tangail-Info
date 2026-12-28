@@ -1,0 +1,8 @@
+/* Motion and depth. Only transform and opacity are animated, so scrolling stays smooth on phones. */
+
+/* Waiting for its entrance (set by motion.js) */
+.m-wait { opacity: 0; }
+span.m-head { display: inline-block; }
+@media print {
+    .m-wait { opacity: 1; }
+}
