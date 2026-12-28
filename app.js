@@ -624,7 +624,7 @@ function renderUpazilas(filterText = '') {
                         </span>
                     </div>
                     <div class="space-y-1.5 text-xs text-slate-600 dark:text-slate-300 mb-3 sm:mb-4">
-                        <p class="flex items-start sm:items-center gap-1.5"><i data-lucide="layers" class="w-3.5 h-3.5 mt-0.5 sm:mt-0 shrink-0 text-emerald-600"></i> <span>${unions}</span></p>
+                        <button onclick="event.stopPropagation(); openUpazilaModal('${u.id}', true)" class="flex items-start sm:items-center gap-1.5 w-full min-h-[36px] py-1 text-left font-semibold hover:text-emerald-700 dark:hover:text-emerald-300"><i data-lucide="layers" class="w-3.5 h-3.5 mt-0.5 sm:mt-0 shrink-0 text-emerald-600"></i> <span class="underline decoration-dotted underline-offset-4">${unions}</span></button>
                         <p class="hidden sm:flex items-start gap-1.5"><i data-lucide="sparkles" class="w-3.5 h-3.5 text-amber-500 shrink-0 mt-0.5"></i> <span class="line-clamp-2">${highlights}</span></p>
                     </div>
                 </div>
@@ -1048,6 +1048,7 @@ function findMatches(query) {
         if (
             u.name.toLowerCase().includes(query) || 
             u.enName.toLowerCase().includes(query) || 
+            u.unionNames.some(names => names.some(name => name.toLowerCase().includes(query))) ||
             (u.highlights && u.highlights.toLowerCase().includes(query)) ||
             (u.enHighlights && u.enHighlights.toLowerCase().includes(query))
         ) {
@@ -1334,8 +1335,8 @@ function openUpazilasOverviewModal() {
             </h2>
             <p class="text-xs text-slate-500 dark:text-slate-400 mt-1">
                 ${isEn 
-                    ? "Total Area: 3,414.35 sq km • 11 Municipalities & 118 Unions across Tangail District" 
-                    : "মোট আয়তন: ৩,৪১৪.৩৫ বর্গ কিমি • ১১টি পৌরসভা ও ১১৮টি ইউনিয়ন নিয়ে গঠিত ঐতিহাসিক টাঙ্গাইল"}
+                    ? "Total Area: 3,414.35 sq km • 11 Municipalities & 120 Unions across Tangail District" 
+                    : "মোট আয়তন: ৩,৪১৪.৩৫ বর্গ কিমি • ১১টি পৌরসভা ও ১২০টি ইউনিয়ন নিয়ে গঠিত ঐতিহাসিক টাঙ্গাইল"}
             </p>
         </div>
 
@@ -1704,18 +1705,33 @@ function openGIProductsOverviewModal() {
 }
 
 // UPAZILA DETAIL MODAL
-function openUpazilaModal(id) {
+function openUpazilaModal(id, showUnions = false) {
     const u = TANGAIL_DATA.upazilas.find(item => item.id === id);
     if (!u) return;
     const isEn = (currentLang === "en");
     const field = key => (isEn && u["en" + key[0].toUpperCase() + key.slice(1)]) || u[key];
     const place = encodeURIComponent(`${u.enName} Upazila, Tangail, Bangladesh`);
     const phone = u.enPolice.match(/[\d-]{8,}/)?.[0];
+    const mapUrl = query => `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(query)}`;
     const inUpazila = item => item.enUpazila === u.enName || (item.enLocation || "").includes(u.enName);
+    const listed = new Set(u.attractions.map(([, , target]) => target));
     const places = [
-        ...TANGAIL_DATA.touristSpots.filter(inUpazila).map(s => ({ name: isEn ? s.enName : s.name, click: `openTouristModal('${s.id}')` })),
-        ...TANGAIL_DATA.temples.filter(inUpazila).map(t => ({ name: isEn ? t.enName : t.name, map: t.mapQuery }))
+        ...u.attractions.map(([bnName, enName, target]) => ({
+            name: isEn ? enName : bnName,
+            click: TANGAIL_DATA.touristSpots.some(s => s.id === target) && `openTouristModal('${target}')`,
+            map: TANGAIL_DATA.temples.find(t => t.id === target)?.mapQuery || target
+        })),
+        ...TANGAIL_DATA.touristSpots.filter(s => inUpazila(s) && !listed.has(s.id)).map(s => ({ name: isEn ? s.enName : s.name, click: `openTouristModal('${s.id}')` })),
+        ...TANGAIL_DATA.temples.filter(t => inUpazila(t) && !listed.has(t.id)).map(t => ({ name: isEn ? t.enName : t.name, map: t.mapQuery }))
     ];
+    const digits = n => isEn ? String(n) : String(n).replace(/\d/g, d => "০১২৩৪৫৬৭৮৯"[d]);
+    const nameList = (title, names, kind) => `
+        <h4 class="text-xs font-bold text-emerald-800 dark:text-emerald-300 mt-3 mb-2">${title}</h4>
+        ${names.length ? `<ol class="grid grid-cols-2 sm:grid-cols-3 gap-2">${names.map(([bnName, enName], i) => `
+            <li><a href="${mapUrl(`${enName} ${kind}, ${u.enName}, Tangail`)}" target="_blank" rel="noopener" class="glass-tile flex items-center gap-2 h-full min-h-[44px] px-2.5 py-1.5 rounded-xl text-sm font-semibold text-slate-800 dark:text-slate-100 hover:text-emerald-700 dark:hover:text-emerald-300 transition-colors">
+                <span class="w-6 h-6 shrink-0 rounded-full bg-emerald-100 dark:bg-emerald-900/70 text-emerald-800 dark:text-emerald-200 text-xs flex items-center justify-center">${digits(i + 1)}</span>
+                <span class="min-w-0 break-words">${isEn ? enName : bnName}</span></a></li>`).join("")}</ol>`
+            : `<p class="text-sm text-slate-600 dark:text-slate-300">${isEn ? "This upazila has no municipality." : "এই উপজেলায় কোনো পৌরসভা নেই।"}</p>`}`;
     const chip = "inline-flex items-center gap-1.5 min-h-[40px] px-3 rounded-full glass-tile text-xs font-semibold text-slate-800 dark:text-slate-100 hover:text-emerald-700 dark:hover:text-emerald-300 transition-colors";
     const row = (icon, label, value) => `
         <div class="glass-tile p-3.5 rounded-2xl flex gap-3">
@@ -1734,17 +1750,30 @@ function openUpazilaModal(id) {
 
         <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-4">
             ${row("ruler", isEn ? "Total area" : "মোট আয়তন", field("area"))}
-            ${row("layers", isEn ? "Unions and municipalities" : "ইউনিয়ন ও পৌরসভা", field("unions"))}
             ${row("shield", isEn ? "Police station" : "থানা", phone ? `<a href="tel:${phone.replace(/-/g, "")}" class="hover:underline">${field("police")}</a>` : field("police"))}
-            ${row("hospital", isEn ? "Health care" : "স্বাস্থ্যসেবা", field("hospital"))}
+            <div class="sm:col-span-2">${row("hospital", isEn ? "Health care" : "স্বাস্থ্যসেবা", field("hospital"))}</div>
         </div>
 
+        <details id="upazila-unions" class="union-list glass-tile rounded-2xl mb-4" ${showUnions ? "open" : ""}>
+            <summary class="flex items-center gap-3 p-3.5 min-h-[56px] cursor-pointer rounded-2xl">
+                <i data-lucide="layers" class="w-5 h-5 text-emerald-600 dark:text-emerald-400 shrink-0"></i>
+                <span class="flex-1 min-w-0">
+                    <span class="block text-xs text-slate-500 dark:text-slate-400">${isEn ? "Unions and municipalities (tap to see the names)" : "ইউনিয়ন ও পৌরসভা (নাম দেখতে চাপুন)"}</span>
+                    <span class="block text-sm font-semibold text-slate-900 dark:text-white">${field("unions")}</span>
+                </span>
+                <i data-lucide="chevron-down" class="union-arrow w-5 h-5 text-emerald-700 dark:text-emerald-300 shrink-0"></i>
+            </summary>
+            <div class="px-3.5 pb-4">
+                ${nameList(isEn ? `Municipalities: ${u.municipalityNames.length}` : `পৌরসভা: ${digits(u.municipalityNames.length)}টি`, u.municipalityNames, "Municipality")}
+                ${nameList(isEn ? `Unions: ${u.unionNames.length}` : `ইউনিয়ন: ${digits(u.unionNames.length)}টি`, u.unionNames, "Union")}
+            </div>
+        </details>
+
         <div class="glass-tile p-4 rounded-2xl mb-4">
-            <h3 class="text-sm font-bold text-slate-900 dark:text-white mb-1">${isEn ? "Highlights" : "প্রধান আকর্ষণ"}</h3>
-            <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">${field("highlights")}</p>
-            ${places.length ? `<div class="flex flex-wrap gap-2 mt-3">${places.map(p => p.click
+            <h3 class="text-sm font-bold text-slate-900 dark:text-white mb-3">${isEn ? "Highlights" : "প্রধান আকর্ষণ"}</h3>
+            ${places.length ? `<div class="flex flex-wrap gap-2">${places.map(p => p.click
                 ? `<button onclick="${p.click}" class="${chip}">${p.name}</button>`
-                : `<a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(p.map)}" target="_blank" rel="noopener" class="${chip}">${p.name}</a>`).join("")}</div>` : ""}
+                : `<a href="${mapUrl(p.map)}" target="_blank" rel="noopener" class="${chip}">${p.name}</a>`).join("")}</div>` : ""}
         </div>
 
         <a href="https://www.google.com/maps/search/?api=1&query=${place}" target="_blank" rel="noopener" class="w-full min-h-[48px] bg-emerald-700 hover:bg-emerald-800 text-white font-bold text-sm rounded-xl shadow-md transition-colors flex items-center justify-center gap-2">
@@ -1752,6 +1781,7 @@ function openUpazilaModal(id) {
         </a>
     `;
     showDetailModal();
+    if (showUnions) document.getElementById("upazila-unions").scrollIntoView({ block: "start" });
 }
 
 // TOURIST SPOT DETAIL MODAL

@@ -283,6 +283,18 @@ html:has(#detail-modal:not(.hidden)) {
     }
 }
 
+/* Union and municipality names inside an upazila */
+.union-list > summary { list-style: none; }
+.union-list > summary::-webkit-details-marker { display: none; }
+.union-arrow { transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1); }
+.union-list[open] .union-arrow { transform: rotate(180deg); }
+@media (prefers-reduced-motion: no-preference) {
+    .union-list[open] li { animation: unionIn 0.4s cubic-bezier(0.16, 1, 0.3, 1) backwards; }
+    .union-list[open] li:nth-child(3n + 2) { animation-delay: 0.05s; }
+    .union-list[open] li:nth-child(3n) { animation-delay: 0.1s; }
+}
+@keyframes unionIn { from { opacity: 0; transform: perspective(600px) rotateX(-35deg) translateY(12px); } }
+
 /* Education entry banner */
 .edu-banner {
     background: radial-gradient(circle at 85% 0%, rgba(251, 191, 36, 0.35), transparent 45%), linear-gradient(120deg, #065f46, #0f766e 60%, #155e75);
