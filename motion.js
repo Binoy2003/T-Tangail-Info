@@ -118,10 +118,28 @@
         document.documentElement.addEventListener("pointerleave", release);
     }
 
+    // The header shows how far down the page is and which section is on screen
+    function setupHeader() {
+        const bar = document.createElement("div");
+        bar.className = "m-progress";
+        bar.setAttribute("aria-hidden", "true");
+        document.querySelector("header").append(bar);
+        const links = [...document.querySelectorAll(".nav-link, .mobile-link")];
+        const observer = new IntersectionObserver(entries => entries.filter(entry => entry.isIntersecting).forEach(({ target }) => {
+            links.forEach(link => {
+                if (link.getAttribute("href") === `#${target.id}`) link.setAttribute("aria-current", "true");
+                else link.removeAttribute("aria-current");
+            });
+        }), { rootMargin: "-45% 0px -54% 0px" });
+        document.querySelectorAll("section[id]").forEach(section => observer.observe(section));
+    }
+
     document.addEventListener("DOMContentLoaded", () => {
         setupDepth();
         setupTilt();
-        if (calm || !("IntersectionObserver" in window)) return;
+        if (!("IntersectionObserver" in window)) return;
+        setupHeader();
+        if (calm) return;
         setupEntrances();
     });
 })();
