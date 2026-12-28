@@ -50,7 +50,9 @@ node serve.js
 
 ### Vercel-এ হোস্ট করা
 
-[Vercel-এ রিপোটি ইমপোর্ট করুন](https://vercel.com/new/import?s=https://github.com/Binoy2003/T-Tangail-Info)। **Root Directory** যেন `./` থাকে সেটা দেখে **Deploy** চাপুন। এরপর `main`-এ প্রতিটি পুশে সাইট নিজে থেকে আপডেট হবে।
+লাইভ লিংক: https://t-tangail-info.vercel.app
+
+নিজের অ্যাকাউন্টে আলাদা করে হোস্ট করতে চাইলে [Vercel-এ রিপোটি ইমপোর্ট করুন](https://vercel.com/new/import?s=https://github.com/Binoy2003/T-Tangail-Info)। **Root Directory** যেন `./` থাকে সেটা দেখে **Deploy** চাপুন। এরপর `main`-এ প্রতিটি পুশে সাইট নিজে থেকে আপডেট হবে।
 
 ### টেলিগ্রাম বট
 
