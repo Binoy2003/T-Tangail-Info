@@ -116,7 +116,7 @@ const TRANSLATIONS = {
         sec_emergency_title: "জরুরি যোগাযোগ ও স্বাস্থ্যসেবা হটলাইন",
         sec_emergency_desc: 'হাসপাতাল, অ্যাম্বুলেন্স, পুলিশ, ফায়ার সার্ভিস ও বিদ্যুৎ বিভাগের যোগাযোগ নম্বর। কল করতে নম্বরে ট্যাপ করুন। যেকোনো জরুরি প্রয়োজনে ৯৯৯-এ কল করুন।',
         sec_edu_title: "টাঙ্গাইলের শিক্ষা প্রতিষ্ঠান",
-        sec_persons_title: "টাঙ্গাইলের সূর্যসন্তান",
+        sec_persons_title: "টাঙ্গাইলের বিখ্যাত ব্যক্তি",
         sec_persons_desc: "রাজনীতি, মুক্তিযুদ্ধ, সমাজসেবা, শিক্ষা ও সংস্কৃতিতে টাঙ্গাইলের মুখ উজ্জ্বল করা মানুষেরা।",
         sec_jobs_tag: "ক্যারিয়ার ও বিজ্ঞপ্তি",
         sec_jobs_title: "টাঙ্গাইল জব পোর্টাল",
@@ -264,7 +264,7 @@ const TRANSLATIONS = {
         sec_emergency_title: "Emergency Contacts & Health Hotlines",
         sec_emergency_desc: 'Contact numbers for hospitals, ambulances, police, fire service and electricity. Tap a number to call. In any emergency, dial 999.',
         sec_edu_title: "Educational Institutions of Tangail",
-        sec_persons_title: "Notable People of Tangail",
+        sec_persons_title: "Famous People of Tangail",
         sec_persons_desc: "People who made Tangail proud in politics, the Liberation War, philanthropy, education and culture.",
         sec_jobs_tag: "Career & Notices",
         sec_jobs_title: "Tangail Job Portal",
@@ -752,17 +752,19 @@ function renderEmergency() {
                     <span class="w-2.5 h-2.5 rounded-full bg-emerald-500"></span>
                     <span>${catTitle}</span>
                 </h3>
-                <div class="space-y-3">
+                <div class="${cat.compact ? "space-y-2" : "space-y-3"}">
                     ${cat.items.map(item => {
                         const title = isEn ? (item.enTitle || item.title) : item.title;
                         const desc = isEn ? (item.enDesc || item.desc) : item.desc;
 
                         return `
-                            <div class="flex items-center justify-between p-3 rounded-2xl bg-slate-50 dark:bg-slate-800/50 border border-slate-100 dark:border-slate-800 hover:border-slate-300 dark:hover:border-slate-700 transition">
+                            <div class="flex items-center justify-between ${cat.compact ? "px-3 py-1.5" : "p-3"} rounded-2xl bg-slate-50 dark:bg-slate-800/50 border border-slate-100 dark:border-slate-800 hover:border-slate-300 dark:hover:border-slate-700 transition">
                                 <div class="pr-3">
                                     <h4 class="font-semibold text-xs sm:text-sm text-slate-900 dark:text-white leading-tight">${title}</h4>
-                                    <p class="text-[11px] text-slate-500 dark:text-slate-400 mt-0.5">${desc}</p>
-                                    <span class="font-mono text-xs font-bold text-emerald-600 dark:text-emerald-400 mt-1 inline-block">${item.number}</span>
+                                    ${cat.compact
+                                        ? `<p class="text-[11px] text-slate-500 dark:text-slate-400 mt-0.5"><span class="font-mono text-xs font-bold text-emerald-600 dark:text-emerald-400">${item.number}</span> • ${desc}</p>`
+                                        : `<p class="text-[11px] text-slate-500 dark:text-slate-400 mt-0.5">${desc}</p>
+                                    <span class="font-mono text-xs font-bold text-emerald-600 dark:text-emerald-400 mt-1 inline-block">${item.number}</span>`}
                                 </div>
                                 <div class="flex items-center gap-1.5 shrink-0">
                                     <button onclick="copyToClipboard('${item.number}')" title="${copyTitle}" class="p-2 rounded-xl bg-white dark:bg-slate-700 border border-slate-200 dark:border-slate-600 text-slate-600 dark:text-slate-200 hover:text-emerald-600 transition">
@@ -824,28 +826,54 @@ function showDetailModal({ wide = false } = {}) {
 }
 
 // 8. Famous Personalities
+function personPhoto(p, name) {
+    // Faces sit at different heights in the originals
+    const top = { "shamsul-huq": 45, "nawab-ali-chowdhury": 0 }[p.id] ?? 12;
+    return `<img src="${p.image}" alt="${name}" class="w-full h-full object-cover" style="object-position: 50% ${top}%" loading="lazy" decoding="async">`;
+}
+
 function renderPersonalities() {
     const container = document.getElementById("personalities-list");
     if (!container || !TANGAIL_DATA.famousPersonalities) return;
     const isEn = (currentLang === "en");
 
     container.innerHTML = TANGAIL_DATA.famousPersonalities.map(p => {
-        const name = isEn ? (p.enName || p.name) : p.name;
-        const initial = Array.from(new Intl.Segmenter("bn").segment(p.enName.replace(/^(Danobir|Principal) /, "")))[0].segment;
-        const portrait = p.image
-            ? `<img src="${p.image}" alt="${name}" width="330" height="400" class="w-full h-full object-cover" style="object-position: 50% ${p.id === "shamsul-huq" ? 45 : 12}%" loading="lazy" decoding="async">`
-            : `<div class="w-full h-full flex flex-col items-center justify-center gap-2 bg-gradient-to-br from-emerald-700 to-teal-900 text-white"><span class="text-6xl font-bold" aria-hidden="true">${initial}</span><span class="text-xs text-emerald-100">${isEn ? "Photo not available yet" : "ছবি এখনো পাওয়া যায়নি"}</span></div>`;
+        const name = isEn ? p.enName : p.name;
         return `
-            <article class="glass-tile card-hover rounded-2xl overflow-hidden flex flex-col">
-                <div class="h-80 bg-slate-200 dark:bg-slate-800">${portrait}</div>
-                <div class="p-4 flex-1 flex flex-col">
-                    <h3 class="font-bold text-base text-slate-900 dark:text-white">${name}</h3>
-                    <p class="text-xs font-semibold text-emerald-700 dark:text-emerald-400 mt-0.5 mb-2">${isEn ? p.enTitle : p.title} • ${isEn ? p.enYears : p.years}</p>
-                    <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed flex-1">${isEn ? p.enDesc : p.desc}</p>
-                    ${p.image ? `<a href="${p.creditLink}" target="_blank" rel="noopener" class="text-[11px] text-slate-500 dark:text-slate-400 hover:underline mt-3">${isEn ? "Photo" : "ছবি"}: ${isEn ? p.credit.replace("পাবলিক ডোমেইন", "Public domain") : p.credit}</a>` : ""}
+            <div onclick="openPersonModal('${p.id}')" class="glass-tile card-hover cursor-pointer rounded-2xl p-5 flex flex-col">
+                <div class="flex items-center gap-3 mb-3">
+                    <div class="w-16 h-16 rounded-2xl overflow-hidden bg-slate-200 dark:bg-slate-800 shrink-0">${personPhoto(p, name)}</div>
+                    <div class="min-w-0">
+                        <h3 class="font-bold text-sm leading-snug text-slate-900 dark:text-white">${name}</h3>
+                        <p class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">${isEn ? p.enYears : p.years}</p>
+                    </div>
                 </div>
-            </article>`;
+                <p class="text-xs font-semibold text-emerald-700 dark:text-emerald-400 mb-1">${isEn ? p.enTitle : p.title}</p>
+                <p class="text-xs text-slate-600 dark:text-slate-300 leading-relaxed line-clamp-2 mb-4 flex-1">${isEn ? p.enDesc : p.desc}</p>
+                <button onclick="event.stopPropagation(); openPersonModal('${p.id}')" class="w-full min-h-[40px] bg-white/70 dark:bg-slate-800/70 hover:bg-emerald-600 hover:text-white text-slate-700 dark:text-slate-200 font-medium text-xs rounded-lg transition text-center">${isEn ? "Details" : "বিস্তারিত জানুন"}</button>
+            </div>`;
     }).join("");
+}
+
+function openPersonModal(id) {
+    const p = TANGAIL_DATA.famousPersonalities.find(item => item.id === id);
+    if (!p) return;
+    const isEn = (currentLang === "en");
+    const name = isEn ? p.enName : p.name;
+    const credit = isEn ? p.credit.replace("পাবলিক ডোমেইন", "Public domain").replace("সংগৃহীত", "Collected") : p.credit;
+    document.getElementById("modal-content").innerHTML = `
+        <div class="flex flex-col sm:flex-row gap-5">
+            <figure class="sm:w-56 shrink-0">
+                <img src="${p.image}" alt="${name}" class="w-full max-h-80 object-contain rounded-2xl">
+                <figcaption class="text-[11px] text-slate-500 dark:text-slate-400 mt-2">${isEn ? "Photo" : "ছবি"}: ${p.creditLink ? `<a href="${p.creditLink}" target="_blank" rel="noopener" class="underline">${credit}</a>` : credit}</figcaption>
+            </figure>
+            <div class="sm:pr-10">
+                <h2 class="text-2xl font-bold text-slate-900 dark:text-white">${name}</h2>
+                <p class="text-sm font-semibold text-emerald-700 dark:text-emerald-400 mt-1 mb-3">${isEn ? p.enTitle : p.title} • ${isEn ? p.enYears : p.years}</p>
+                <p class="text-base text-slate-700 dark:text-slate-200 leading-relaxed">${isEn ? p.enDesc : p.desc}</p>
+            </div>
+        </div>`;
+    showDetailModal();
 }
 
 // 9. Jobs & Notices

@@ -626,8 +626,15 @@ const TANGAIL_DATA = {
         {
             category: "অ্যাম্বুলেন্স সার্ভিস",
             enCategory: "Ambulance Services",
+            compact: true,
             items: [
-                { title: "জরুরি অ্যাম্বুলেন্স", enTitle: "Emergency Ambulance", number: "999", tel: "999", type: "ambulance", desc: "২৪ ঘণ্টা জাতীয় জরুরি সেবার মাধ্যমে অ্যাম্বুলেন্স", enDesc: "Ambulance through the national emergency service, 24/7" }
+                { title: "জরুরি অ্যাম্বুলেন্স", enTitle: "Emergency Ambulance", number: "999", tel: "999", type: "ambulance", desc: "২৪ ঘণ্টা জাতীয় জরুরি সেবার মাধ্যমে অ্যাম্বুলেন্স", enDesc: "Ambulance through the national emergency service, 24/7" },
+                { title: "আঞ্জুমান মুফিদুল ইসলাম", enTitle: "Anjuman Mufidul Islam", number: "16795", tel: "16795", type: "ambulance", desc: "দাতব্য, ফ্রি অ্যাম্বুলেন্স", enDesc: "Charity, free ambulance" },
+                { title: "আল মারকাজুল ইসলামী", enTitle: "Al Markazul Islami", number: "01316-111688", tel: "01316111688", type: "ambulance", desc: "দাতব্য, ২৪ ঘণ্টা অ্যাম্বুলেন্স", enDesc: "Charity ambulance, 24/7" },
+                { title: "ঢাকা মেডিকেল কলেজ হাসপাতাল", enTitle: "Dhaka Medical College Hospital", number: "02-55165001", tel: "0255165001", type: "ambulance", desc: "হাসপাতালের মূল নম্বর", enDesc: "Main hospital number" },
+                { title: "নিউরোসায়েন্সেস হাসপাতাল, ঢাকা", enTitle: "National Institute of Neurosciences, Dhaka", number: "02-41024570", tel: "0241024570", type: "ambulance", desc: "হাসপাতালের মূল নম্বর", enDesc: "Main hospital number" },
+                { title: "ল্যাবএইড হাসপাতাল, ধানমন্ডি", enTitle: "Labaid Hospital, Dhanmondi", number: "10606", tel: "10606", type: "ambulance", desc: "হটলাইন", enDesc: "Hotline" },
+                { title: "এভারকেয়ার হাসপাতাল, ঢাকা", enTitle: "Evercare Hospital, Dhaka", number: "10678", tel: "10678", type: "ambulance", desc: "জরুরি বিভাগ ও অ্যাম্বুলেন্স", enDesc: "Emergency and ambulance" }
             ]
         },
         {
@@ -814,6 +821,19 @@ const TANGAIL_DATA = {
             highlights: "বস্ত্র প্রকৌশলে উচ্চশিক্ষার সরকারি প্রতিষ্ঠান।",
             enHighlights: "Public institution for higher education in textile engineering.",
             website: ""
+        },
+        {
+            name: "সৃষ্টি একাডেমিক স্কুল",
+            enName: "Sristy Academic School",
+            type: "বেসরকারি স্কুল",
+            enType: "Private School",
+            location: "টাঙ্গাইল সদর",
+            enLocation: "Tangail Sadar",
+            established: "২০০২ সাল",
+            enEstablished: "2002",
+            highlights: "ড. শরিফুল ইসলাম রিপন প্রতিষ্ঠিত স্কুল। প্লে থেকে দশম শ্রেণি পর্যন্ত পড়ানো হয়।",
+            enHighlights: "Founded by Dr. Shariful Islam Ripon. Classes run from Play to Class 10.",
+            website: "https://sristy.edu.bd/academic/"
         }
     ],
 
@@ -926,8 +946,8 @@ const TANGAIL_DATA = {
             enYears: "1896-1971",
             desc: "মির্জাপুরের কুমুদিনী হাসপাতাল ও ভারতেশ্বরী হোমসের প্রতিষ্ঠাতা। ১৯৭১ সালে পাকিস্তানি বাহিনী তাঁকে ধরে নিয়ে যায়। ১৯৭৮ সালে মরণোত্তর স্বাধীনতা পুরস্কার পান।",
             enDesc: "Founder of Kumudini Hospital and Bharateswari Homes in Mirzapur. He was abducted by the Pakistan army in 1971 and honoured with the Independence Award in 1978.",
-            image: "",
-            credit: "",
+            image: "images/people/rp-saha.jpg",
+            credit: "সংগৃহীত",
             creditLink: ""
         },
         {
@@ -936,12 +956,12 @@ const TANGAIL_DATA = {
             enName: "Principal Ibrahim Khan",
             title: "সাহিত্যিক ও শিক্ষাবিদ",
             enTitle: "Writer & Educationist",
-            years: "শিক্ষাবিদ",
-            enYears: "Educationist",
+            years: "১৮৯৪-১৯৭৮",
+            enYears: "1894-1978",
             desc: "করটিয়া সা'দত কলেজের প্রতিষ্ঠাতা অধ্যক্ষ। নাটক, প্রবন্ধ ও শিক্ষাবিস্তারে অবদানের জন্য স্মরণীয়।",
             enDesc: "Founding principal of Saadat College, Korotia, remembered for his plays, essays and work in spreading education.",
-            image: "",
-            credit: "",
+            image: "images/people/ibrahim-khan.jpg",
+            credit: "সংগৃহীত",
             creditLink: ""
         }
     ],

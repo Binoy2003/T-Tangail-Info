@@ -99,7 +99,7 @@ TangailBot/       টেলিগ্রাম বট
 
 **প্রযুক্তি:** HTML, JavaScript, Tailwind CSS, Lucide Icons, Python
 
-**ছবির উৎস:** সূর্যসন্তানদের ছবি Wikimedia Commons থেকে, প্রতিটির লাইসেন্স ও লিংক ছবির নিচে দেওয়া আছে। জেলা প্রশাসকের কার্যালয়ের ছবি [tangail.gov.bd](https://tangail.gov.bd) থেকে।
+**ছবির উৎস:** বিখ্যাত ব্যক্তিদের ছবি Wikimedia Commons থেকে, লাইসেন্স ও লিংক বিস্তারিত প্যানেলে দেওয়া আছে। রণদা প্রসাদ সাহা ও ইব্রাহীম খাঁর ছবি সংগৃহীত। জেলা প্রশাসকের কার্যালয়ের ছবি [tangail.gov.bd](https://tangail.gov.bd) থেকে।
 
 ---
 

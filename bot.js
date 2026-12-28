@@ -123,7 +123,8 @@ const generateBotReply = (() => {
         "কুমুদিনী কলেজ|কুমুদিনী সরকারি কলেজ|কুমুদিনী মহিলা কলেজ|kumudini college|kumudini government college",
         "এম এম আলী কলেজ|মোহাম্মদ আলী কলেজ|কাগমারী কলেজ|mm ali college|m m ali college|mohammad ali college",
         "ভারতেশ্বরী|ভারতেশ্বরী হোমস|bharateswari|bharateswari homes|bharateshwari",
-        "টেক্সটাইল কলেজ|টেক্সটাইল ইঞ্জিনিয়ারিং|টেক্সটাইল ইঞ্জিনিয়ারিং কলেজ|textile college|textile engineering"
+        "টেক্সটাইল কলেজ|টেক্সটাইল ইঞ্জিনিয়ারিং|টেক্সটাইল ইঞ্জিনিয়ারিং কলেজ|textile college|textile engineering",
+        "সৃষ্টি|সৃষ্টি স্কুল|সৃষ্টি একাডেমিক|সৃষ্টি একাডেমিক স্কুল|সৃষ্টি একাডেমি|sristy|srishti|sristy academic school|sristy school"
     ];
     const PEOPLE = {
         bhashani: "ভাসানী|মওলানা ভাসানী|মাওলানা ভাসানী|আবদুল হামিদ খান|কাগমারী সম্মেলন|bhashani|bhasani|mawlana bhashani|maulana bhashani",
@@ -210,7 +211,7 @@ const generateBotReply = (() => {
         uno: "ইউএনও|উপজেলা নির্বাহী|uno",
         jobs: "চাকরি|চাকুরি|জব|নিয়োগ|নিয়োগ বিজ্ঞপ্তি|job|jobs|career|recruitment|circular|chakri",
         schools: "শিক্ষা প্রতিষ্ঠান|কলেজ|স্কুল|বিশ্ববিদ্যালয়|বিদ্যালয়|মাদ্রাসা|school|college|university|educational institution|education",
-        people: "সূর্যসন্তান|সূর্য সন্তান|বিখ্যাত ব্যক্তি|বিখ্যাত মানুষ|কৃতি সন্তান|কৃতী সন্তান|গুণী|বরেণ্য|মুক্তিযোদ্ধা|famous people|famous person|notable people|personalities",
+        people: "বিখ্যাত ব্যক্তিরা|সূর্যসন্তান|সূর্য সন্তান|বিখ্যাত ব্যক্তি|বিখ্যাত মানুষ|কৃতি সন্তান|কৃতী সন্তান|গুণী|বরেণ্য|মুক্তিযোদ্ধা|famous people|famous person|notable people|personalities",
         famous: "কিসের জন্য বিখ্যাত|কেন বিখ্যাত|বিখ্যাত কি|বিখ্যাত|famous for|famous|bikkhato"
     }).map(([id, words]) => ({ id, aliases: aliasList(words) }));
 
@@ -251,8 +252,9 @@ const generateBotReply = (() => {
     const mapLink = (query, en) =>
         `📍 [${en ? "Open in Google Maps" : "গুগল ম্যাপে দেখুন"}](https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(query)})`;
     const head = (icon, title) => `${icon} **${title}**\n`;
-    const phoneRows = (title, en) => data.emergencyServices.flatMap(c => c.items)
-        .filter(item => title.test(item.enTitle)).map(item => `${pick(item, "title", en)}: **${item.number}**`);
+    const phoneRows = (title, en, type) => data.emergencyServices.flatMap(c => c.items)
+        .filter(item => title.test(item.enTitle) && (!type || item.type === type))
+        .map(item => `${pick(item, "title", en)}: **${item.number}**${type === "ambulance" ? ` (${pick(item, "desc", en)})` : ""}`);
 
     function mapQueryOf({ type, item }) {
         if (item.mapQuery) return item.mapQuery;
@@ -446,8 +448,8 @@ const generateBotReply = (() => {
             case "upazilas": return lines(head("🗺️", en ? "Tangail has 12 upazilas" : "টাঙ্গাইলে ১২টি উপজেলা"), data.upazilas.map(u => nameOf(u, en)).join(", "));
             case "women": return lines(head("🛡️", en ? "Women and child helpline" : "নারী ও শিশু সহায়তা"), list(phoneRows(/women/i, en)));
             case "corruption": return lines(head("☎️", en ? "Report corruption" : "দুর্নীতির অভিযোগ"), list(phoneRows(/corruption/i, en)));
-            case "ambulance": return lines(head("🚑", en ? "Ambulance" : "অ্যাম্বুলেন্স"), list(phoneRows(/ambulance$/i, en)));
-            case "hospital": return lines(head("🏥", en ? "Hospitals and health care" : "হাসপাতাল ও স্বাস্থ্যসেবা"), list(phoneRows(/shastho|hospital/i, en)), "", mapLink("hospital, Tangail", en));
+            case "ambulance": return lines(head("🚑", en ? "Ambulance" : "অ্যাম্বুলেন্স"), list(phoneRows(/./, en, "ambulance")));
+            case "hospital": return lines(head("🏥", en ? "Hospitals and health care" : "হাসপাতাল ও স্বাস্থ্যসেবা"), list(phoneRows(/shastho|hospital/i, en, "hospital")), "", mapLink("hospital, Tangail", en));
             case "police": return lines(head("🚓", en ? "Tangail police" : "টাঙ্গাইল পুলিশ"), list(phoneRows(/police (control|hotline|station)|superintendent/i, en)), en ? "Emergency: **999**" : "জরুরি প্রয়োজনে: **৯৯৯**");
             case "sp": return lines(head("🚓", en ? "Superintendent of Police" : "পুলিশ সুপার"), list(phoneRows(/superintendent/i, en)));
             case "kumudini": return lines(head("🏥", en ? "Kumudini Hospital" : "কুমুদিনী হাসপাতাল"), en ? "Mirzapur, Tangail" : "মির্জাপুর, টাঙ্গাইল", list(phoneRows(/kumudini/i, en)), "", mapLink("Kumudini Hospital, Mirzapur, Tangail", en));
@@ -468,7 +470,7 @@ const generateBotReply = (() => {
                 en ? "The Jobs section of this page shows current openings. You can also look here:" : "এই পেজের জব পোর্টালে চলমান চাকরির তালিকা আছে। সরাসরি দেখতে পারেন:",
                 list(data.jobsAndNotices.map(j => `[${pick(j, "title", en)}](${j.link})`)));
             case "schools": return lines(head("🎓", en ? "Educational institutions" : "টাঙ্গাইলের শিক্ষা প্রতিষ্ঠান"), names(data.education));
-            case "people": return lines(head("🌟", en ? "Notable people of Tangail" : "টাঙ্গাইলের সূর্যসন্তান"), list(data.famousPersonalities.map(p => `**${nameOf(p, en)}**: ${pick(p, "title", en)}`)));
+            case "people": return lines(head("🌟", en ? "Famous people of Tangail" : "টাঙ্গাইলের বিখ্যাত ব্যক্তি"), list(data.famousPersonalities.map(p => `**${nameOf(p, en)}**: ${pick(p, "title", en)}`)));
             case "famous": return lines(head("✨", en ? "What Tangail is famous for" : "টাঙ্গাইল যে জন্য বিখ্যাত"), list([...data.giAndHeritages.map(h => nameOf(h, en)), en ? "Zamindar palaces, Atiya Mosque and the 201 Dome Mosque" : "জমিদার বাড়ি, আতিয়া মসজিদ ও ২০১ গম্বুজ মসজিদ"]));
         }
         return null;
