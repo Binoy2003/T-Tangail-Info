@@ -1144,6 +1144,18 @@ function findMatches(query) {
         });
     });
 
+    // Search social media and news links
+    Object.values(TANGAIL_DATA.mediaLinks).flat().forEach(m => {
+        if ([m.name, m.enName, m.note, m.enNote].some(text => text.toLowerCase().includes(query))) {
+            results.push({
+                type: isEn ? "Media" : "যোগাযোগ মাধ্যম",
+                title: isEn ? m.enName : m.name,
+                subtitle: isEn ? m.enNote : m.note,
+                action: () => window.open(m.link, "_blank", "noopener")
+            });
+        }
+    });
+
     // Demographics Match
     if (query.includes("জনসংখ্যা") || query.includes("শুমারি") || query.includes("ছেলে") || query.includes("মেয়ে") || query.includes("হিন্দু") || query.includes("মুসলিম") || query.includes("শিক্ষার হার") || query.includes("census") || query.includes("population") || query.includes("demographic")) {
         results.push({

@@ -209,6 +209,8 @@ const generateBotReply = (() => {
         info: "৩৩৩|সরকারি সেবা|333",
         dcoffice: "ডিসি|ডিসি অফিস|জেলা প্রশাসক|জেলা প্রশাসন|জেলা প্রশাসকের কার্যালয়|dc|dc office|deputy commissioner|district administration",
         uno: "ইউএনও|উপজেলা নির্বাহী|uno",
+        social: "ফেসবুক|ফেসবুক গ্রুপ|ফেসবুক পেজ|সামাজিক যোগাযোগ|সামাজিক যোগাযোগ মাধ্যম|facebook|facebook group|facebook page|social media",
+        news: "পত্রিকা|সংবাদপত্র|সংবাদ|খবর|আজকের খবর|নিউজ|নিউজ পোর্টাল|news|newspaper|news portal",
         jobs: "চাকরি|চাকুরি|জব|নিয়োগ|নিয়োগ বিজ্ঞপ্তি|job|jobs|career|recruitment|circular|chakri",
         schools: "শিক্ষা প্রতিষ্ঠান|কলেজ|স্কুল|বিশ্ববিদ্যালয়|বিদ্যালয়|মাদ্রাসা|school|college|university|educational institution|education",
         people: "বিখ্যাত ব্যক্তিরা|সূর্যসন্তান|সূর্য সন্তান|বিখ্যাত ব্যক্তি|বিখ্যাত মানুষ|কৃতি সন্তান|কৃতী সন্তান|গুণী|বরেণ্য|মুক্তিযোদ্ধা|famous people|famous person|notable people|personalities",
@@ -466,6 +468,8 @@ const generateBotReply = (() => {
                     `${en ? "Email" : "ইমেইল"}: ${admin.email}`,
                     `${en ? "Current officers and notices" : "বর্তমান কর্মকর্তা ও নোটিশ"}: ${admin.website}`]), "", mapLink("DC Office, Tangail", en));
             case "uno": return en ? "🏢 Which upazila's UNO office do you need? Please write the upazila name too." : "🏢 কোন উপজেলার ইউএনও অফিস জানতে চান? উপজেলার নামসহ লিখুন।";
+            case "social": return lines(head("👥", en ? "Tangail on Facebook" : "টাঙ্গাইলের ফেসবুক পেজ ও গ্রুপ"), list(data.mediaLinks.social.map(m => `[${nameOf(m, en)}](${m.link})`)));
+            case "news": return lines(head("📰", en ? "Tangail news" : "টাঙ্গাইলের পত্রিকা ও নিউজ পোর্টাল"), list(data.mediaLinks.news.map(m => `[${nameOf(m, en)}](${m.link})`)));
             case "jobs": return lines(head("💼", en ? "Jobs in Tangail" : "টাঙ্গাইলের চাকরি"),
                 en ? "The Jobs section of this page shows current openings. You can also look here:" : "এই পেজের জব পোর্টালে চলমান চাকরির তালিকা আছে। সরাসরি দেখতে পারেন:",
                 list(data.jobsAndNotices.map(j => `[${pick(j, "title", en)}](${j.link})`)));
