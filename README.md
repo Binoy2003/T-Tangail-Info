@@ -29,7 +29,7 @@ T-Tangail Info টাঙ্গাইল জেলার একটি দ্ব�
 
 | সেগমেন্ট | কী পাবেন |
 |---|---|
-| 🔎 হোম ও সার্চ | পুরো সাইটে লাইভ সার্চ, জনশুমারি ২০২২-এর পরিসংখ্যান ও জেলার ম্যাপ |
+| 🔎 হোম ও সার্চ | যেকোনো নাম বাংলা বা ইংরেজিতে লিখলে সরাসরি সেই অংশে নিয়ে যায় (১২০টি ইউনিয়নসহ), জনশুমারি ২০২২-এর পরিসংখ্যান ও জেলার ম্যাপ |
 | 🏅 ঐতিহ্য ও জিআই পণ্য | টাঙ্গাইল শাড়ি, পোড়াবাড়ির চমচম, মধুপুরের আনারস ও জামুর্কির সন্দেশ; সঙ্গে মিষ্টির দোকান ও গুগল ম্যাপ |
 | 🗺️ উপজেলা | ১২টি উপজেলার আয়তন, দর্শনীয় স্থান ও ম্যাপ, চাপলে সব ইউনিয়ন (১২০টি) ও পৌরসভার (১১টি) নাম |
 | 🕌 দর্শনীয় স্থান | জমিদার বাড়ি, ঐতিহাসিক মসজিদ, যমুনা সেতু, বিল ও শালবনের পরিচিতি, যাতায়াত ও ম্যাপ |
@@ -105,14 +105,15 @@ python TangailBot/bot.py
 
 ```text
 index.html        ওয়েবসাইটের মূল পেজ
-app.js            সার্চ, ভাষা, পপআপ ও সেকশন
+app.js            ভাষা, পপআপ ও সেকশন
 bot.js            AI বন্ধ থাকলে সাইটের তথ্য থেকে উত্তর
+search.js         সাইটের সার্চ
 data.js           টাঙ্গাইলের সব তথ্য (বাংলা ও ইংরেজি)
 style.css         ডিজাইন
 motion.css        3D ও গ্লাস ইফেক্টের ডিজাইন
 motion.js         স্ক্রল, হোভার ও টাচের অ্যানিমেশন
 tailwind.css      তৈরি করা CSS। ক্লাস বদলালে চালান: npm install, তারপর npm run build:css
-images/           ছবি (WebP), images/small/ কার্ডের ছোট কপি
+images/           ছবি (WebP), images/small/ কার্ডের ছোট কপি, images/logos/ সেকশনের লোগো
 fonts.css, fonts/ সাইটের ফন্ট
 icons.js          ব্যবহৃত আইকন। নতুন আইকন যোগ করলে চালান: npm run build:icons
 chat.js           চ্যাট উইন্ডো
@@ -135,7 +136,7 @@ TangailBot/       টেলিগ্রাম বট
 
 T-Tangail Info is a bilingual (Bangla and English) website about Tangail District, Bangladesh. In the order you see them on the site:
 
-- **Home and search:** live search across the site, Census 2022 figures and a district map
+- **Home and search:** search any name in Bangla or English and go straight to its place on the page (all 120 unions included), Census 2022 figures and a district map
 - **Heritage and GI products:** the district's four GI products and its famous sweet shops
 - **Upazilas:** area, unions, attractions and a map for all 12
 - **Tourist spots:** palaces, mosques, Jamuna Bridge, wetlands and forest, with directions
@@ -164,6 +165,7 @@ To run it, open `index.html` in a browser, or run `node serve.js` and visit `htt
 - **ফায়ার সার্ভিস:** [ফায়ার সার্ভিস ও সিভিল ডিফেন্স অধিদপ্তর](https://fireservice.gov.bd/)
 - **কুমুদিনী হাসপাতাল:** [kumudinihospital.org.bd](https://kumudinihospital.org.bd/index.php?Page=ContactKH)
 - **জনসংখ্যা:** জনশুমারি ও গৃহগণনা ২০২২, বাংলাদেশ পরিসংখ্যান ব্যুরো
+- **দর্শনীয় স্থান সেকশনের টাঙ্গাইল কোলাজ:** Sourav.Originals
 
 যোগাযোগ নম্বরগুলো সর্বশেষ দেখা হয়েছে ডিসেম্বর ২০২৬-এ।
 
