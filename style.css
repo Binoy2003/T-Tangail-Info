@@ -326,3 +326,8 @@ html:has(#detail-modal:not(.hidden)) {
     #tourist-category-filters > button { flex-shrink: 0; }
     footer li a { display: inline-block; padding: 0.375rem 0; }
 }
+
+@media screen and (max-width: 1023px) {
+    button[onclick^="sendSmartPrompt"] { min-height: 2.5rem; }
+}
+#media-social span, #media-news span { overflow-wrap: anywhere; }
