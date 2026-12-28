@@ -1156,25 +1156,6 @@ const TANGAIL_DATA = {
             mapQuery: "Boro Kali Bari, Tangail"
         },
         {
-            id: "joykali-mandir",
-            name: "শ্রী শ্রী জয়কালী মন্দির",
-            enName: "Shree Shree Joykali Mandir",
-            upazila: "টাঙ্গাইল সদর",
-            enUpazila: "Tangail Sadar",
-            location: "পাঁচআনি বাজার, টাঙ্গাইল",
-            enLocation: "Panchani Bazar, Tangail",
-            established: "প্রাচীন ঐতিহাসিক মন্দির",
-            enEstablished: "Ancient Heritage Temple",
-            significance: "পাঁচআনি বাজারের শতবর্ষী জাগ্রত কালী মন্দির, যার নামানুসারে বিখ্যাত জয়কালী মিষ্টান্ন ভান্ডারের উৎপত্তি।",
-            enSignificance: "Centuries-old revered shrine in Panchani Bazar, inspiring the famous Joykali Confectionery.",
-            details: "টাঙ্গাইল শহরের ঐতিহ্যবাহী পাঁচআনি বাজারে অবস্থিত শ্রী শ্রী জয়কালী মন্দির। এই মন্দিরের পবিত্র আঙিনাকে কেন্দ্র করেই গড়ে উঠেছে টাঙ্গাইলের বিশ্বখ্যাত চমচমের বাজার। স্থানীয় মিষ্টির কারিগর ও ব্যবসায়ীরা প্রতিদিন এই মন্দিরে পূজা দিয়ে ব্যবসায়িক কার্যক্রম শুরু করেন।",
-            enDetails: "Located in the sweet hub of Panchani Bazar, where local sweetmakers and artisans pray daily before opening business.",
-            features: ["জাগ্রত কালী বিগ্রহ", "প্রতিদিন সকাল-সন্ধ্যা আরতি ও পূজা", "পাঁচআনি বাজারের ঐতিহাসিক ঐতিহ্য"],
-            enFeatures: ["Sacred Kali Deity", "Daily Morning & Evening Aarti", "Heart of Sweetmaker Heritage"],
-            image: "https://images.unsplash.com/photo-1582510003544-4d00b7f74220?auto=format&fit=crop&w=800&q=80",
-            mapQuery: "Joykali Mandir, Pachani Bazar, Tangail"
-        },
-        {
             id: "baro-shibaloy-mandir",
             name: "উপেন্দ্র সরোবর বারো শিবালয় মন্দির",
             enName: "Upendra Sarobar 12 Shibaloy Temples",
@@ -1192,25 +1173,6 @@ const TANGAIL_DATA = {
             enFeatures: ["12 Aligned Ancient Shiva Temples", "Vast Upendra Sarobar Lake", "Terracotta Carvings & Arches"],
             image: "https://images.unsplash.com/photo-1564769625905-50e93615e769?auto=format&fit=crop&w=800&q=80",
             mapQuery: "Baro Shibaloy, Upendra Sarobar, Nagarpur, Tangail"
-        },
-        {
-            id: "santosh-jahnavi-mandir",
-            name: "সন্তোষ জাহ্নবী মহাশ্মশান ও শ্মশান কালী মন্দির",
-            enName: "Santosh Jahnavi Shamshan & Kali Mandir",
-            upazila: "টাঙ্গাইল সদর",
-            enUpazila: "Tangail Sadar",
-            location: "সন্তোষ, টাঙ্গাইল",
-            enLocation: "Santosh, Tangail",
-            established: "১৯ শতক",
-            enEstablished: "19th Century",
-            significance: "দানশীলা জাহ্নবী চৌধুরানীর দানকৃত জমিতে প্রতিষ্ঠিত ঐতিহাসিক মহাশ্মশান ও কালী মন্দির।",
-            enSignificance: "Historic sacred shrine and cremation grounds endowed by philanthropist Jahnavi Chowdhurani.",
-            details: "সন্তোষের জমিদার জাহ্নবী চৌধুরানীর স্মৃতিবিজড়িত লৌকিক ও আধ্যাত্মিক স্থান। এখানে অবস্থিত শ্মশান কালী মন্দিরটি অত্যন্ত প্রাচীন ও ভক্তদের কাছে এক পবিত্র ধাম হিসেবে পরিগণিত। প্রতি বছর দীপাবলিতে প্রদীপ প্রজ্বালন উৎসব অনুষ্ঠিত হয়।",
-            enDetails: "Situated on the banks of the Louhajang River, renowned for peaceful surroundings and annual Diwali lantern illumination festival.",
-            features: ["ঐতিহাসিক শ্মশান কালী মন্দির", "লৌহজং নদী তীরবর্তী শান্ত পরিবেশ", "বার্ষিক দীপাবলি ও শ্যামাপূজা"],
-            enFeatures: ["Historic Kali Shrine", "Serene Louhajang Riverfront", "Annual Diwali & Shyama Puja"],
-            image: "https://images.unsplash.com/photo-1519817650390-64a93db51149?auto=format&fit=crop&w=800&q=80",
-            mapQuery: "Santosh Jahnavi Mandir, Tangail"
         },
         {
             id: "pakutia-radhagobinda-mandir",

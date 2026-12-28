@@ -88,9 +88,7 @@ const generateBotReply = (() => {
     };
     const TEMPLES = {
         "boro-kali-bari": "বড় কালী বাড়ি|বড় কালীবাড়ি|কালীবাড়ি|কালী বাড়ি|boro kali bari|kali bari|kalibari",
-        "joykali-mandir": "জয়কালী মন্দির|joykali mandir|joykali temple",
         "baro-shibaloy-mandir": "বারো শিবালয়|শিবালয়|উপেন্দ্র সরোবর|baro shibaloy|shibaloy|upendra sarobar",
-        "santosh-jahnavi-mandir": "সন্তোষ মন্দির|জাহ্নবী|জাহ্নবী মন্দির|মহাশ্মশান|santosh temple|santosh mandir|jahnavi",
         "pakutia-radhagobinda-mandir": "পাকুটিয়া মন্দির|পাকুটিয়া রাধাগোবিন্দ|pakutia temple|pakutia mandir",
         "kumudini-mandir-complex": "কুমুদিনী মন্দির|নাটমন্দির|kumudini temple|kumudini mandir",
         "mohera-zamindar-temples": "মহেরা মন্দির|মহেরা জমিদার বাড়ি মন্দির|mohera temple|mohera mandir",
