@@ -1,4 +1,4 @@
-// TangailBot Main Application Logic - 100% Bilingual (BN / EN)
+// T-Tangail Info Main Application Logic - 100% Bilingual (BN / EN)
 
 let currentLang = localStorage.getItem("tangailbot_lang") || "bn";
 let currentTouristCategory = 'all';
@@ -12,9 +12,9 @@ const TRANSLATIONS = {
         top_slogan: "নদী, চর, খাল, বিল, গজারির বন — টাঙ্গাইলের শাড়ি, তার গরবের ধন।",
         top_location: "ঢাকা বিভাগ, বাংলাদেশ",
         top_emergency: "জরুরি ৯৯৯",
-        brand_name: 'টাঙ্গাইল<span class="text-emerald-600 dark:text-emerald-400">বট</span>',
-        footer_brand_name: 'টাঙ্গাইল<span class="text-emerald-400">বট</span>',
-        float_btn_text: "টাঙ্গাইল বট",
+        brand_name: 'T-Tangail<span class="text-emerald-600 dark:text-emerald-400"> Info</span>',
+        footer_brand_name: 'T-Tangail<span class="text-emerald-400"> Info</span>',
+        float_btn_text: "T-Tangail Info",
         logo_sub: "ঐতিহ্য ও তথ্যের পোর্টাল",
         nav_home: "হোম",
         nav_heritage: "ঐতিহ্য ও জিআই",
@@ -63,7 +63,7 @@ const TRANSLATIONS = {
         mobile_nav_jobs: "💼 জব ও নোটিশ",
         mobile_nav_emergency_call: "জরুরি সেবা কল (৯৯৯)",
         hero_pill: "টাঙ্গাইল জেলা ইনফরমেশন হাব ও ইন্টারেক্টিভ বট",
-        hero_title: 'ঐতিহ্যের টাঙ্গাইল জেলার সকল তথ্য<br>এখন <span class="gradient-text-green">টাঙ্গাইল বটে</span> এক ক্লিকে!',
+        hero_title: 'ঐতিহ্যের টাঙ্গাইল জেলার সকল তথ্য<br>এখন <span class="gradient-text-green">T-Tangail Info</span>-তে এক ক্লিকে!',
         hero_subtitle: "পোড়াবাড়ির সুস্বাদু চমচম, বিশ্বখ্যাত তাঁতের শাড়ি, ১২টি উপজেলা, প্রত্নতাত্ত্বিক দর্শনীয় স্থান, সরকারি দপ্তর এবং ২৪ ঘণ্টা জরুরি হটলাইনের পূর্ণাঙ্গ ডিজিটাল বাতায়ন।",
         search_placeholder: "যেকোনো তথ্য খুঁজুন (যেমন: চমচম, মহেরা জমিদার বাড়ি, অ্যাম্বুলেন্স, সদর উপজেলা)...",
         search_popular_label: "জনপ্রিয় অনুসন্ধান:",
@@ -125,12 +125,12 @@ const TRANSLATIONS = {
         sec_jobs_title: "টাঙ্গাইল জব ও নোটিশ পোর্টাল",
         sec_jobs_desc: "জেলা প্রশাসন, বিশ্ববিদ্যালয় ও স্থানীয় প্রতিষ্ঠানের সর্বশেষ নিয়োগ বিজ্ঞপ্তি।",
         sec_bot_tag: "ইন্টারেক্টিভ নলেজ বট",
-        sec_bot_title: "টাঙ্গাইল বটকে যে কোনো প্রশ্ন করুন",
+        sec_bot_title: "T-Tangail Info-কে যে কোনো প্রশ্ন করুন",
         sec_bot_desc: "টাঙ্গাইলের ইতিহাস, চমচমের দোকান, উপজেলা, দর্শনীয় স্থান বা যোগাযোগের নম্বর লিখে জিজ্ঞেস করুন।",
-        chat_header_title: "টাঙ্গাইল বট AI",
+        chat_header_title: "T-Tangail Info AI",
         chat_header_status: "অনলাইন • তাৎক্ষণিক উত্তর প্রদানকারী",
         chat_welcome_title: "আসসালামু আলাইকুম! 👋",
-        chat_welcome_msg: "আমি <strong>টাঙ্গাইল বট</strong>। টাঙ্গাইল জেলার যেকোনো স্থান, খাবার, উপজেলা বা জরুরি সেবা সম্পর্কে আমাকে প্রশ্ন করতে পারেন।",
+        chat_welcome_msg: "আমি <strong>T-Tangail Info</strong>। টাঙ্গাইল জেলার যেকোনো স্থান, খাবার, উপজেলা বা জরুরি সেবা সম্পর্কে আমাকে প্রশ্ন করতে পারেন।",
         chat_welcome_sub: "নিচে দেওয়া যেকোনো প্রশ্নে ক্লিক করে সরাসরি উত্তর দেখতে পারেন:",
         chat_input_placeholder: "টাঙ্গাইল সম্পর্কে আপনার প্রশ্ন লিখুন...",
         bot_chip_chomchom: "🍬 চমচমের ইতিহাস ও সেরা দোকান",
@@ -151,7 +151,7 @@ const TRANSLATIONS = {
         footer_contact_title: "যোগাযোগ ও ফিডব্যাক",
         footer_contact_desc: "নতুন তথ্য সংযোজন বা সংশোধনের জন্য যোগাযোগ করুন:",
         footer_version: "ভার্সন: ১.০.০ • টাঙ্গাইল জেলা",
-        footer_copy: "© ২০২৬ টাঙ্গাইল বট (TangailBot). সর্বস্বত্ব সংরক্ষিত।",
+        footer_copy: "© ২০২৬ T-Tangail Info. সর্বস্বত্ব সংরক্ষিত।",
         footer_disclaimer: "তথ্য ব্যবহারে সংশ্লিষ্ট অফিশিয়াল সূত্রের সাথে যাচাই বাঞ্ছনীয়।"
     },
     en: {
@@ -159,9 +159,9 @@ const TRANSLATIONS = {
         top_slogan: "Rivers, chars, canals, wetlands, and sal forests — Tangail's saree, its proudest treasure.",
         top_location: "Dhaka Division, Bangladesh",
         top_emergency: "Emergency 999",
-        brand_name: 'Tangail<span class="text-emerald-600 dark:text-emerald-400">Bot</span>',
-        footer_brand_name: 'Tangail<span class="text-emerald-400">Bot</span>',
-        float_btn_text: "TangailBot",
+        brand_name: 'T-Tangail<span class="text-emerald-600 dark:text-emerald-400"> Info</span>',
+        footer_brand_name: 'T-Tangail<span class="text-emerald-400"> Info</span>',
+        float_btn_text: "T-Tangail Info",
         logo_sub: "Heritage & Information Portal",
         nav_home: "Home",
         nav_heritage: "Heritage & GI",
@@ -210,7 +210,7 @@ const TRANSLATIONS = {
         mobile_nav_jobs: "💼 Jobs & Notices",
         mobile_nav_emergency_call: "Emergency Call (999)",
         hero_pill: "Tangail District Information Hub & Interactive AI Bot",
-        hero_title: 'All Information of Historic Tangail District<br>Now in <span class="gradient-text-green">TangailBot</span> in One Click!',
+        hero_title: 'All Information of Historic Tangail District<br>Now in <span class="gradient-text-green">T-Tangail Info</span> in One Click!',
         hero_subtitle: "The complete digital portal to Porabari\'s mouth-watering Chomchom, world-famous handloom saree, 12 upazilas, archaeological wonders, and 24/7 verified emergency services.",
         search_placeholder: "Search anything (e.g., Chomchom, Mohera Zamindar Bari, Ambulance, Sadar Upazila)...",
         search_popular_label: "Popular Searches:",
@@ -272,12 +272,12 @@ const TRANSLATIONS = {
         sec_jobs_title: "Tangail Job & Notice Portal",
         sec_jobs_desc: "Latest job circulars, notices, and examinations from district administration and local universities.",
         sec_bot_tag: "Interactive Knowledge Bot",
-        sec_bot_title: "Ask Anything to TangailBot AI",
+        sec_bot_title: "Ask Anything to T-Tangail Info AI",
         sec_bot_desc: "Ask about Tangail\'s history, sweet shops, upazilas, tourist spots, or emergency helplines in natural language.",
-        chat_header_title: "TangailBot AI",
+        chat_header_title: "T-Tangail Info AI",
         chat_header_status: "Online • Instant Knowledge Assistant",
         chat_welcome_title: "Welcome! 👋",
-        chat_welcome_msg: "I am <strong>TangailBot</strong>. Ask me anything about Tangail\'s history, famous food, upazilas, tourist sites, or emergency services.",
+        chat_welcome_msg: "I am <strong>T-Tangail Info</strong>. Ask me anything about Tangail\'s history, famous food, upazilas, tourist sites, or emergency services.",
         chat_welcome_sub: "Click any suggested prompt below or type your own question:",
         chat_input_placeholder: "Ask your question about Tangail here...",
         bot_chip_chomchom: "🍬 Porabari Chomchom History",
@@ -298,7 +298,7 @@ const TRANSLATIONS = {
         footer_contact_title: "Contact & Feedback",
         footer_contact_desc: "For inquiries, additions, or information updates:",
         footer_version: "Version: 1.0.0 • Tangail District",
-        footer_copy: "© 2026 TangailBot. All rights reserved.",
+        footer_copy: "© 2026 T-Tangail Info. All rights reserved.",
         footer_disclaimer: "Verification with official sources is recommended for official administrative use."
     }
 };
@@ -1210,7 +1210,7 @@ function appendBotMessage(text) {
         <div class="bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-2xl rounded-tl-sm p-4 text-sm text-slate-800 dark:text-slate-100 shadow-sm max-w-[85%]">
             <p class="leading-relaxed">${formatted}</p>
             <div class="mt-2.5 pt-2 border-t border-slate-100 dark:border-slate-700/60 flex items-center justify-between text-[11px] text-slate-400">
-                <span>${isEn ? "TangailBot AI" : "টাঙ্গাইল বট AI"}</span>
+                <span>T-Tangail Info AI</span>
                 <button onclick="copyToClipboard('${escapeHTML(text).replace(/'/g, "\\'")}')" class="hover:text-emerald-500 flex items-center gap-1 transition">
                     <i data-lucide="copy" class="w-3 h-3"></i> ${isEn ? "Copy" : "কপি করুন"}
                 </button>
@@ -2656,7 +2656,7 @@ window.openDCOfficeModal = function() {
             <div class="flex items-center gap-2 w-full sm:w-auto">
                 <button onclick="sendPresetPrompt('${isEn ? "Tell me about Tangail DC office branches, room numbers and services" : "টাঙ্গাইল জেলা প্রশাসন ও ডিসি অফিসের শাখা, কক্ষ নম্বর ও সেবাসমূহ সম্পর্কে বিস্তারিত বলো"}'); closeDetailModal(); scrollToBot();" class="flex-1 sm:flex-none px-4 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs flex items-center justify-center gap-1.5 transition shadow-sm">
                     <i data-lucide="bot" class="w-4 h-4"></i>
-                    <span>${isEn ? "Ask TangailBot AI" : "বটকে প্রশ্ন করুন"}</span>
+                    <span>${isEn ? "Ask T-Tangail Info AI" : "বটকে প্রশ্ন করুন"}</span>
                 </button>
                 <button onclick="closeDetailModal()" class="px-5 py-2.5 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-300 font-bold text-xs transition">
                     ${isEn ? "Close" : "বন্ধ করুন"}

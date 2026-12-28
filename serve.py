@@ -20,7 +20,7 @@ def run():
     with socketserver.TCPServer(("", PORT), handler) as httpd:
         url = f"http://localhost:{PORT}"
         print(f"==================================================")
-        print(f"🤖 টাঙ্গাইল বট (TangailBot) ওয়েবসাইট চালু হয়েছে!")
+        print(f"🤖 T-Tangail Info ওয়েবসাইট চালু হয়েছে!")
         print(f"🌐 ব্রাউজারে দেখতে ভিজিট করুন: {url}")
         print(f"🛑 বন্ধ করতে Ctrl+C চাপুন")
         print(f"==================================================")

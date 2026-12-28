@@ -58,7 +58,7 @@ MAIN_MENU = ReplyKeyboardMarkup(
 async def start(update: Update, context: ContextTypes.DEFAULT_TYPE):
 
     await update.message.reply_text(
-        "🏛️ Tangail District Info\n\n"
+        "🏛️ T-Tangail Info\n\n"
         "টাঙ্গাইল জেলার তথ্য জানতে নিচের মেনু থেকে "
         "যেকোনো একটি অপশন নির্বাচন করুন।",
         reply_markup=MAIN_MENU,
@@ -278,7 +278,7 @@ async def menu_handler(update: Update, context: ContextTypes.DEFAULT_TYPE):
     elif text == "👤 About":
 
         await update.message.reply_text(
-            "🏛️ Tangail District Info\n\n"
+            "🏛️ T-Tangail Info\n\n"
 
             "টাঙ্গাইল জেলার তথ্যভিত্তিক একটি "
             "Telegram Bot।\n\n"
@@ -344,7 +344,7 @@ def main():
         )
     )
 
-    print("🤖 Tangail Bot is running...")
+    print("🤖 T-Tangail Info bot is running...")
 
     app.run_polling()
 

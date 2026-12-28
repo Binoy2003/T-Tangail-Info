@@ -1,7 +1,7 @@
 @echo off
-title TangailBot Web Portal
+title T-Tangail Info Web Portal
 echo ==================================================
-echo   TangailBot (টাঙ্গাইল বট) ওয়েব পোর্টাল চালু হচ্ছে...
+echo   T-Tangail Info ওয়েব পোর্টাল চালু হচ্ছে...
 echo ==================================================
 python serve.py
 pause

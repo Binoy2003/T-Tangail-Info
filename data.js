@@ -1,4 +1,4 @@
-// TangailBot Knowledge Base & Comprehensive Data Store (100% Bilingual BN/EN)
+// T-Tangail Info Knowledge Base & Comprehensive Data Store (100% Bilingual BN/EN)
 
 const TANGAIL_DATA = {
     overview: {
@@ -1839,7 +1839,7 @@ const BOT_RESPONSES = [
     {
         keywords: ["হাই", "হ্যালো", "কেমন", "বট", "টাঙ্গাইল বট"],
         enKeywords: ["hello", "hi", "hey", "bot", "tangailbot"],
-        answer: "👋 আসসালামু আলাইকুম ও শুভেচ্ছা! আমি **টাঙ্গাইল বট** — ঐতিহ্যবাহী টাঙ্গাইল জেলার তথ্য সহায়তাকারী AI।\n\nটাঙ্গাইলের পোড়াবাড়ির চমচম, ৪টি জিআই পণ্য, তাঁতের শাড়ি, ১২টি উপজেলা, দর্শনীয় স্থান, ঐতিহাসিক মন্দির বা জরুরি হটলাইন সম্পর্কে যেকোনো প্রশ্ন করুন!",
-        enAnswer: "👋 Hello and welcome! I am **TangailBot** — your smart digital assistant for Tangail District.\n\nFeel free to ask me anything about Tangail\\'s Porabari Chomchom, 4 GI certified products, handloom sarees, 12 upazilas, tourist sites, historic temples, or 24/7 emergency hotlines!"
+        answer: "👋 আসসালামু আলাইকুম ও শুভেচ্ছা! আমি **T-Tangail Info** — ঐতিহ্যবাহী টাঙ্গাইল জেলার তথ্য সহায়তাকারী AI।\n\nটাঙ্গাইলের পোড়াবাড়ির চমচম, ৪টি জিআই পণ্য, তাঁতের শাড়ি, ১২টি উপজেলা, দর্শনীয় স্থান, ঐতিহাসিক মন্দির বা জরুরি হটলাইন সম্পর্কে যেকোনো প্রশ্ন করুন!",
+        enAnswer: "👋 Hello and welcome! I am **T-Tangail Info** — your smart digital assistant for Tangail District.\n\nFeel free to ask me anything about Tangail\\'s Porabari Chomchom, 4 GI certified products, handloom sarees, 12 upazilas, tourist sites, historic temples, or 24/7 emergency hotlines!"
     }
 ];
