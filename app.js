@@ -481,16 +481,11 @@ function renderHeritage() {
         return `
             <div onclick="openHeritageModal('${item.id}')" role="button" tabindex="0" class="bg-slate-50 dark:bg-slate-800/60 rounded-3xl p-5 border border-slate-200/80 dark:border-slate-800 flex flex-col justify-between hover:shadow-xl hover:border-amber-500/60 transition-all duration-300 group cursor-pointer">
                 <div>
-                    <div class="relative h-44 rounded-2xl overflow-hidden mb-4 bg-slate-200 dark:bg-slate-700">
+                    <div class="relative h-40 sm:h-44 rounded-2xl overflow-hidden mb-4 bg-slate-200 dark:bg-slate-700">
                         <img src="${item.image}" alt="${title}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy">
                         <span class="absolute top-3 left-3 px-2.5 py-1 text-xs font-bold rounded-lg border backdrop-blur-md ${item.badgeColor}">
                             ${tag}
                         </span>
-                        ${isSweet ? `
-                            <span class="absolute top-3 right-3 px-2 py-0.5 text-[10px] font-bold rounded-md bg-amber-500 text-white shadow-md flex items-center gap-1">
-                                <i data-lucide="map-pin" class="w-3 h-3"></i> ${isEn ? "Maps" : "গুগল ম্যাপ"}
-                            </span>
-                        ` : ''}
                     </div>
                     ${sweetPill}
                     <h3 class="font-bold text-lg text-slate-900 dark:text-white mb-1 group-hover:text-emerald-600 dark:group-hover:text-emerald-400 transition-colors">${title}</h3>
@@ -612,20 +607,20 @@ function renderUpazilas(filterText = '') {
         const btnText = isEn ? "Details & Map" : "বিস্তারিত ও ম্যাপ";
 
         return `
-            <div onclick="openUpazilaModal('${u.id}')" class="glass-tile card-hover cursor-pointer rounded-2xl p-5 flex flex-col justify-between">
+            <div onclick="openUpazilaModal('${u.id}')" role="button" tabindex="0" class="glass-tile card-hover cursor-pointer rounded-2xl p-3 sm:p-5 flex flex-col justify-between">
                 <div>
-                    <div class="flex items-center justify-between mb-3">
+                    <div class="flex flex-col items-start gap-1.5 sm:flex-row sm:items-center sm:justify-between mb-3">
                         <div>
-                            <h3 class="font-bold text-lg text-slate-900 dark:text-white">${name}</h3>
+                            <h3 class="font-bold text-base sm:text-lg text-slate-900 dark:text-white">${name}</h3>
                             <span class="text-xs text-slate-400">${subName}</span>
                         </div>
                         <span class="text-xs bg-emerald-50 dark:bg-emerald-950/60 text-emerald-700 dark:text-emerald-300 font-semibold px-2 py-0.5 rounded-full border border-emerald-200 dark:border-emerald-800">
                             ${area}
                         </span>
                     </div>
-                    <div class="space-y-1.5 text-xs text-slate-600 dark:text-slate-300 mb-4">
-                        <p class="flex items-center gap-1.5"><i data-lucide="layers" class="w-3.5 h-3.5 text-emerald-600"></i> <span>${unions}</span></p>
-                        <p class="flex items-start gap-1.5"><i data-lucide="sparkles" class="w-3.5 h-3.5 text-amber-500 shrink-0 mt-0.5"></i> <span class="line-clamp-2">${highlights}</span></p>
+                    <div class="space-y-1.5 text-xs text-slate-600 dark:text-slate-300 mb-3 sm:mb-4">
+                        <p class="flex items-start sm:items-center gap-1.5"><i data-lucide="layers" class="w-3.5 h-3.5 mt-0.5 sm:mt-0 shrink-0 text-emerald-600"></i> <span>${unions}</span></p>
+                        <p class="hidden sm:flex items-start gap-1.5"><i data-lucide="sparkles" class="w-3.5 h-3.5 text-amber-500 shrink-0 mt-0.5"></i> <span class="line-clamp-2">${highlights}</span></p>
                     </div>
                 </div>
                 <div class="pt-3 border-t border-slate-100 dark:border-slate-800 flex items-center gap-2">
@@ -837,17 +832,18 @@ function renderPersonalities() {
     container.innerHTML = TANGAIL_DATA.famousPersonalities.map(p => {
         const name = isEn ? p.enName : p.name;
         return `
-            <div onclick="openPersonModal('${p.id}')" class="glass-tile card-hover cursor-pointer rounded-2xl p-5 flex flex-col">
-                <div class="flex items-center gap-3 mb-3">
+            <div onclick="openPersonModal('${p.id}')" role="button" tabindex="0" class="glass-tile card-hover cursor-pointer rounded-2xl p-3 sm:p-5 flex flex-col">
+                <div class="flex items-center gap-3 sm:mb-3">
                     <div class="w-16 h-16 rounded-2xl overflow-hidden bg-slate-200 dark:bg-slate-800 shrink-0">${personPhoto(p, name)}</div>
                     <div class="min-w-0">
                         <h3 class="font-bold text-sm leading-snug text-slate-900 dark:text-white">${name}</h3>
                         <p class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">${isEn ? p.enYears : p.years}</p>
+                        <p class="sm:hidden text-xs font-semibold text-emerald-700 dark:text-emerald-400 mt-0.5">${isEn ? p.enTitle : p.title}</p>
                     </div>
                 </div>
-                <p class="text-xs font-semibold text-emerald-700 dark:text-emerald-400 mb-1">${isEn ? p.enTitle : p.title}</p>
-                <p class="text-xs text-slate-600 dark:text-slate-300 leading-relaxed line-clamp-2 mb-4 flex-1">${isEn ? p.enDesc : p.desc}</p>
-                <button onclick="event.stopPropagation(); openPersonModal('${p.id}')" class="w-full min-h-[40px] bg-white/70 dark:bg-slate-800/70 hover:bg-emerald-600 hover:text-white text-slate-700 dark:text-slate-200 font-medium text-xs rounded-lg transition text-center">${isEn ? "Details" : "বিস্তারিত জানুন"}</button>
+                <p class="hidden sm:block text-xs font-semibold text-emerald-700 dark:text-emerald-400 mb-1">${isEn ? p.enTitle : p.title}</p>
+                <p class="hidden text-xs text-slate-600 dark:text-slate-300 leading-relaxed sm:line-clamp-2 mb-4 flex-1">${isEn ? p.enDesc : p.desc}</p>
+                <button onclick="event.stopPropagation(); openPersonModal('${p.id}')" class="hidden sm:block w-full min-h-[40px] bg-white/70 dark:bg-slate-800/70 hover:bg-emerald-600 hover:text-white text-slate-700 dark:text-slate-200 font-medium text-xs rounded-lg transition text-center">${isEn ? "Details" : "বিস্তারিত জানুন"}</button>
             </div>`;
     }).join("");
 }
@@ -969,13 +965,13 @@ function renderMediaLinks() {
         const container = document.getElementById(`media-${group}`);
         if (!container) return;
         container.innerHTML = links.map(m => `
-            <a href="${m.link}" target="_blank" rel="noopener" class="glass-tile card-hover p-4 rounded-2xl flex items-center gap-3">
-                <i data-lucide="${m.icon}" class="w-6 h-6 text-emerald-600 dark:text-emerald-400 shrink-0"></i>
+            <a href="${m.link}" target="_blank" rel="noopener" class="glass-tile card-hover p-3 sm:p-4 rounded-2xl flex items-center gap-2.5 sm:gap-3">
+                <i data-lucide="${m.icon}" class="w-5 h-5 sm:w-6 sm:h-6 text-emerald-600 dark:text-emerald-400 shrink-0"></i>
                 <span class="flex-1 min-w-0">
                     <span class="block font-bold text-sm leading-snug text-slate-900 dark:text-white">${isEn ? m.enName : m.name}</span>
                     <span class="block text-xs text-slate-500 dark:text-slate-400 mt-0.5">${isEn ? m.enNote : m.note}</span>
                 </span>
-                <i data-lucide="arrow-up-right" class="w-4 h-4 text-slate-400 shrink-0"></i>
+                <i data-lucide="arrow-up-right" class="hidden sm:block w-4 h-4 text-slate-400 shrink-0"></i>
             </a>`).join("");
     });
     lucide.createIcons();
