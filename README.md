@@ -40,13 +40,17 @@ T-Tangail Info একটি দ্বিভাষিক ওয়েবসাই
 
 **সরাসরি:** `index.html` ফাইলটি ব্রাউজারে খুলুন। ডিজাইন ও আইকন লোড হতে ইন্টারনেট লাগবে।
 
-**লোকাল সার্ভারে:** Python 3 ইনস্টল করে নিচের কমান্ড দিন, অথবা Windows-এ `run_website.bat` ফাইলে ডাবল ক্লিক করুন।
+**লোকাল সার্ভারে:** Windows-এ `run_website.bat` ফাইলে ডাবল ক্লিক করুন, অথবা Node.js থাকলে নিচের কমান্ড দিন (Python থাকলে `python serve.py`)।
 
 ```bash
-python serve.py
+node serve.js
 ```
 
 তারপর ব্রাউজারে খুলুন: `http://localhost:5050`
+
+### Vercel-এ হোস্ট করা
+
+[Vercel-এ রিপোটি ইমপোর্ট করুন](https://vercel.com/new/import?s=https://github.com/Binoy2003/T-Tangail-Info) এবং **Deploy** চাপুন। বাড়তি কোনো সেটিংস লাগবে না। এরপর `main`-এ প্রতিটি পুশে সাইট নিজে থেকে আপডেট হবে।
 
 ### টেলিগ্রাম বট
 
@@ -73,7 +77,9 @@ app.js            সার্চ, ভাষা, পপআপ ও প্রশ�
 data.js           টাঙ্গাইলের সব তথ্য (বাংলা ও ইংরেজি)
 style.css         ডিজাইন
 images/           ছবি
-serve.py          লোকাল সার্ভার
+serve.js          লোকাল সার্ভার (Node.js)
+serve.py          লোকাল সার্ভার (Python)
+vercel.json       Vercel হোস্টিং সেটিংস
 run_website.bat   Windows-এ এক ক্লিকে চালু
 TangailBot/       টেলিগ্রাম বট
 ```
@@ -92,7 +98,7 @@ T-Tangail Info is a bilingual (Bangla and English) website about Tangail Distric
 - Education, notable people, Census 2022 figures and job links
 - Live search, dark mode and a question-and-answer bot that replies from the site's own data
 
-To run it, open `index.html` in a browser, or run `python serve.py` and visit `http://localhost:5050`. The Telegram bot in `TangailBot/` needs a `BOT_TOKEN` in a `.env` file; its main menu works today and detailed content is still being added.
+To run it, open `index.html` in a browser, or run `node serve.js` and visit `http://localhost:5050`. The Telegram bot in `TangailBot/` needs a `BOT_TOKEN` in a `.env` file; its main menu works today and detailed content is still being added.
 
 ---
 

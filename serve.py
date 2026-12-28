@@ -17,7 +17,7 @@ def run():
     os.chdir(os.path.dirname(os.path.abspath(__file__)))
     handler = CustomHTTPHandler
     
-    with socketserver.TCPServer(("", PORT), handler) as httpd:
+    with socketserver.TCPServer(("127.0.0.1", PORT), handler) as httpd:
         url = f"http://localhost:{PORT}"
         print(f"==================================================")
         print(f"🤖 T-Tangail Info ওয়েবসাইট চালু হয়েছে!")
