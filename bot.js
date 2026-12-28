@@ -137,6 +137,9 @@ const generateBotReply = (() => {
         "rp-saha": "রণদা|রণদা প্রসাদ|রণদা প্রসাদ সাহা|আর পি সাহা|আরপি সাহা|দানবীর|ranada|r p saha|rp saha|ranada prasad saha",
         "ibrahim-khan": "ইব্রাহীম খাঁ|ইব্রাহিম খান|প্রিন্সিপাল ইব্রাহীম|ibrahim khan|principal ibrahim"
     };
+    const CLUBS = {
+        "thunder-titans": "থান্ডার টাইটান|থান্ডার টাইটানস|থান্ডার টাইটান্স|থান্ডার টাইটেন|থান্ডার টাইটেনস|থান্ডার টাইটেন্স|থান্ডার|টাইটান|টাইটানস|টাইটান্স|thunder titans|thunder titan|thundertitans|thundertitan|thander titan|thander titans|thunder|titans|titan"
+    };
     const BRANCHES = {
         "adc-general": "এডিসি সার্বিক|adc general|এডিসি জেনারেল",
         "adm-office": "এডিএম|অতিরিক্ত জেলা ম্যাজিস্ট্রেট|adm",
@@ -168,6 +171,7 @@ const generateBotReply = (() => {
     addAll("sweet", data.famousSweets, SWEETS);
     addAll("heritage", data.giAndHeritages, HERITAGE);
     addAll("person", data.famousPersonalities, PEOPLE);
+    addAll("club", data.clubs, CLUBS);
     addAll("branch", data.districtAdministration.branches, BRANCHES);
     addAll("upazila", data.upazilas, UPAZILAS);
     data.education.forEach((item, i) => {
@@ -350,6 +354,17 @@ const generateBotReply = (() => {
                 services && `${en ? "Services" : "সেবা"}: ${Array.isArray(services) ? services.join(", ") : services}`
             ].filter(Boolean)));
         },
+        club(c, facet, en) {
+            const page = `👉 [${en ? "Visit the Facebook page" : "ফেসবুক পেজ দেখুন"}](${c.link})`;
+            const place = `${en ? "Location" : "অবস্থান"}: ${pick(c, "location", en)}`;
+            if (facet === "location" || facet === "howto") return lines(place, page);
+            if (facet === "phone" || facet === "website") return lines(en ? "Contact the club through its Facebook page:" : "ক্লাবের সঙ্গে যোগাযোগ করুন ফেসবুক পেজে:", page);
+            if (facet) return null;
+            return lines(pick(c, "desc", en), "", list([
+                place,
+                `${en ? "Activities" : "কার্যক্রম"}: ${pick(c, "activities", en).join(", ")}`
+            ]), "\n" + page);
+        },
         upazila(u, facet, en) {
             const text = {
                 area: `${en ? "Area" : "আয়তন"}: **${pick(u, "area", en)}**`,
@@ -369,7 +384,7 @@ const generateBotReply = (() => {
             ]));
         }
     };
-    const ICONS = { spot: "🏛️", temple: "🛕", sweet: "🍬", heritage: "🏅", person: "🌟", school: "🎓", branch: "🏢", upazila: "🗺️" };
+    const ICONS = { spot: "🏛️", temple: "🛕", sweet: "🍬", heritage: "🏅", person: "🌟", school: "🎓", branch: "🏢", upazila: "🗺️", club: "⚡" };
 
     function describe(entity, facet, en) {
         const { type, item } = entity;
@@ -378,7 +393,7 @@ const generateBotReply = (() => {
             : nameOf(item, en);
         let body = RENDER[type](item, facet, en);
         if (!body) body = lines(NO_DETAIL(en), "", RENDER[type](item, null, en));
-        const showMap = !["person", "branch"].includes(type) && (!facet || facet === "location" || facet === "howto");
+        const showMap = !["person", "branch", "club"].includes(type) && (!facet || facet === "location" || facet === "howto");
         return lines(head(ICONS[type], title), body, showMap && "\n" + mapLink(mapQueryOf(entity), en));
     }
 

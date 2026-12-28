@@ -966,6 +966,22 @@ const TANGAIL_DATA = {
         }
     ],
 
+    // Local clubs the assistant can introduce
+    clubs: [
+        {
+            id: "thunder-titans",
+            name: "থান্ডার টাইটান্স (Thunder Titans)",
+            enName: "Thunder Titans",
+            location: "রূপসী যাত্রা, সিলিমপুর ইউনিয়ন, টাঙ্গাইল সদর",
+            enLocation: "Rupsi Jatra, Silimpur Union, Tangail Sadar",
+            desc: "টাঙ্গাইলের সিলিমপুর ইউনিয়নের তরুণদের একটি ক্রীড়া ও সামাজিক সংগঠন। ক্লাবটি বিভিন্ন খেলাধুলার আয়োজন করে, এলাকার তরুণদের একসঙ্গে সংগঠিত করে এবং সামাজিক কাজে অংশ নেয়।",
+            enDesc: "A youth sports and social club from Silimpur Union, Tangail. It organises games, brings local young people together and takes part in community work.",
+            activities: ["খেলাধুলা", "যুব উন্নয়ন", "শিক্ষা কার্যক্রম", "সামাজিক কার্যক্রম"],
+            enActivities: ["Sports", "Youth development", "Education", "Community work"],
+            link: "https://www.facebook.com/share/1AG5RAKrrn/"
+        }
+    ],
+
     // Pages and news sites that post regular updates about Tangail
     mediaLinks: {
         social: [
