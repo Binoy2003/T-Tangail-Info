@@ -463,7 +463,7 @@ const generateBotReply = (() => {
             case "temples": return lines(head("🛕", en ? "Temples of Tangail" : "টাঙ্গাইলের মন্দির"), names(data.temples));
             case "mosques": return lines(head("🕌", en ? "Historic mosques" : "ঐতিহাসিক মসজিদ"), names(data.touristSpots.filter(s => /mosque/i.test(s.enName))));
             case "zamindar": return lines(head("🏛️", en ? "Zamindar palaces" : "জমিদার বাড়ি"), names(data.touristSpots.filter(s => /palace/i.test(s.enName))));
-            case "spots": return lines(head("🏞️", en ? "Places to visit in Tangail" : "টাঙ্গাইলের দর্শনীয় স্থান"), names(data.touristSpots.filter(s => !s.isDCOffice)));
+            case "spots": return lines(head("🏞️", en ? "Places to visit in Tangail" : "টাঙ্গাইলের দর্শনীয় স্থান"), names(data.touristSpots));
             case "upazilas": return lines(head("🗺️", en ? "Tangail has 12 upazilas" : "টাঙ্গাইলে ১২টি উপজেলা"), data.upazilas.map(u => nameOf(u, en)).join(", "));
             case "women": return lines(head("🛡️", en ? "Women and child helpline" : "নারী ও শিশু সহায়তা"), list(phoneRows(/women/i, en)));
             case "corruption": return lines(head("☎️", en ? "Report corruption" : "দুর্নীতির অভিযোগ"), list(phoneRows(/corruption/i, en)));
