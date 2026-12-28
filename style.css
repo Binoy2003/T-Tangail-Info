@@ -289,6 +289,10 @@ html:has(#detail-modal:not(.hidden)) {
 .union-arrow { transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1); }
 .union-list[open] .union-arrow { transform: rotate(180deg); }
 @media (prefers-reduced-motion: no-preference) {
+    /* The list unfolds smoothly where the browser supports it, and simply opens elsewhere */
+    .union-list { interpolate-size: allow-keywords; }
+    .union-list::details-content { height: 0; overflow: clip; transition: height 0.35s cubic-bezier(0.16, 1, 0.3, 1), content-visibility 0.35s allow-discrete; }
+    .union-list[open]::details-content { height: auto; }
     .union-list[open] li { animation: unionIn 0.4s cubic-bezier(0.16, 1, 0.3, 1) backwards; }
     .union-list[open] li:nth-child(3n + 2) { animation-delay: 0.05s; }
     .union-list[open] li:nth-child(3n) { animation-delay: 0.1s; }
