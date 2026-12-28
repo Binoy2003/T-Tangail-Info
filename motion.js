@@ -23,42 +23,57 @@
 
     function setupEntrances() {
         const observer = new IntersectionObserver(entries => {
-            entries.filter(entry => entry.isIntersecting).forEach(({ target }, order) => {
-                observer.unobserve(target);
+            entries.filter(entry => entry.isIntersecting && entry.target.classList.contains("m-wait")).forEach(({ target }, order) => {
                 target.classList.remove("m-wait");
                 const heading = target.classList.contains("m-head");
                 const section = target.closest("section")?.id;
                 const place = [...target.parentElement.children].indexOf(target);
                 // Turning something taller than the screen would look distorted, so it only rises
+                const delay = Math.min(order, 7) * (phone ? 45 : 70);
                 const from = heading ? "rotateX(-50deg) translateY(24px)"
                     : target.offsetHeight > innerHeight ? "translateY(40px)"
                     : ENTRANCES[section]?.(place) || "translateY(40px)";
                 target.animate(
                     [{ opacity: 0, transform: `perspective(1000px) ${from}` }, { opacity: 1, transform: "perspective(1000px)" }],
-                    { duration: phone ? 600 : 800, delay: Math.min(order, 7) * (phone ? 50 : 70), easing: "cubic-bezier(0.16, 1, 0.3, 1)", fill: "backwards" }
+                    { duration: phone ? 600 : 850, delay, easing: "cubic-bezier(0.16, 1, 0.3, 1)", fill: "backwards" }
                 );
+                // A flash of light passes over the glass as the card lands
+                if (!heading && target.parentElement.matches(GRIDS)) {
+                    target.animate({ opacity: [0, 1, 0] }, { duration: 900, delay: delay + 150, easing: "ease-in-out", pseudoElement: "::after" });
+                }
             });
         }, { rootMargin: "0px 0px -6% 0px" });
 
+        // Once something is fully below the screen again it waits, so scrolling back down replays its entrance
+        const leaving = new IntersectionObserver(entries => entries.forEach(({ isIntersecting, boundingClientRect, target }) => {
+            if (!isIntersecting && boundingClientRect.top >= innerHeight) target.classList.add("m-wait");
+        }));
+
         // Only what is still below the screen waits; anything already visible is left alone
         const watch = element => {
-            if (element.getBoundingClientRect().top < innerHeight) return;
-            element.classList.add("m-wait");
+            if (element.getBoundingClientRect().top >= innerHeight) element.classList.add("m-wait");
             observer.observe(element);
+            leaving.observe(element);
         };
         document.querySelectorAll('section[id]:not(#home) [data-i18n^="sec_"]').forEach(text => {
             if (text.closest(".edu-banner")) return;
             const heading = text.closest(".inline-flex") || text;
             heading.classList.add("m-head");
+            if (getComputedStyle(heading).textAlign === "center") heading.classList.add("m-center");
             watch(heading);
         });
         document.querySelectorAll(`${SINGLES}, ${PANELS}`).forEach(watch);
         document.querySelectorAll(GRIDS).forEach(grid => {
             [...grid.children].forEach(watch);
             // Filters, language changes and the job list redraw the cards
-            new MutationObserver(changes => changes.forEach(change => change.addedNodes.forEach(node => {
-                if (node.nodeType === 1) watch(node);
-            }))).observe(grid, { childList: true });
+            new MutationObserver(changes => changes.forEach(change => {
+                change.addedNodes.forEach(node => { if (node.nodeType === 1) watch(node); });
+                change.removedNodes.forEach(node => {
+                    if (node.nodeType !== 1) return;
+                    observer.unobserve(node);
+                    leaving.unobserve(node);
+                });
+            })).observe(grid, { childList: true });
         });
     }
 
@@ -77,6 +92,37 @@
             section.prepend(layer);
             section.classList.add("m-section");
         });
+    }
+
+    // Browsers without scroll-driven animations (older iPhones, Firefox) get the same depth from here.
+    // Only sections on screen are moved, once per frame.
+    function setupDepthFallback() {
+        if (CSS.supports("animation-timeline: view()")) return;
+        const bar = document.querySelector(".m-progress");
+        const shown = new Set();
+        let frame = 0;
+        const move = () => {
+            frame = 0;
+            const page = document.documentElement;
+            const places = [...shown].map(layer => [layer, layer.getBoundingClientRect()]);
+            const done = scrollY / Math.max(1, page.scrollHeight - innerHeight);
+            places.forEach(([layer, box]) => {
+                const p = Math.min(1, Math.max(0, (innerHeight - box.top) / (innerHeight + box.height)));
+                const [one, two, token] = layer.children;
+                one.style.transform = `translate3d(${p * 80}px, ${144 - p * 288}px, 0)`;
+                two.style.transform = `translate3d(${p * -80}px, ${p * 256 - 128}px, 0)`;
+                if (token) token.style.transform = `perspective(500px) translateY(${26 - p * 40}px) rotateY(${p * 107 - 75}deg) rotateX(${35 - p * 51}deg) scale(${0.7 + p * 0.3})`;
+            });
+            if (bar) bar.style.transform = `scaleX(${done})`;
+        };
+        const ask = () => { frame ||= requestAnimationFrame(move); };
+        const observer = new IntersectionObserver(entries => {
+            entries.forEach(({ isIntersecting, target }) => shown[isIntersecting ? "add" : "delete"](target));
+            ask();
+        });
+        document.querySelectorAll(".m-depth").forEach(layer => observer.observe(layer));
+        addEventListener("scroll", ask, { passive: true });
+        addEventListener("resize", ask, { passive: true });
     }
 
     // Cards lean toward the mouse, or toward a finger while it presses, with a light following it
@@ -140,6 +186,7 @@
         if (!("IntersectionObserver" in window)) return;
         setupHeader();
         if (calm) return;
+        setupDepthFallback();
         setupEntrances();
     });
 })();

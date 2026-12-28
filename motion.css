@@ -3,6 +3,13 @@
 /* Waiting for its entrance (set by motion.js) */
 .m-wait { opacity: 0; }
 span.m-head { display: inline-block; }
+/* A line draws itself under each section title */
+h2.m-head::after {
+    content: ""; display: block; width: 5.5rem; height: 4px; margin-top: 0.6rem; transform-origin: 0 50%; border-radius: 4px;
+    background: linear-gradient(90deg, #059669, #14b8a6, #f59e0b); transition: scale 0.9s cubic-bezier(0.16, 1, 0.3, 1) 0.25s;
+}
+h2.m-center::after { margin-inline: auto; transform-origin: 50% 50%; }
+h2.m-head.m-wait::after { scale: 0 1; transition: none; }
 @media print {
     .m-wait { opacity: 1; }
 }
@@ -99,6 +106,13 @@ span.m-head { display: inline-block; }
     -webkit-backdrop-filter: blur(14px) saturate(170%);
 }
 .dark :is(#home .glass-stat-card, #heritage-grid > *, #upazila-grid > *, #tourist-grid > *, #emergency-container > *, #personalities-list > *, #jobs-grid > *, #media-social > *, #media-news > *).m-tilt { background-color: rgba(30, 41, 59, 0.6); }
+
+/* Blurring what is behind is the heaviest effect on a phone, so there these stay plain */
+@media (max-width: 767px) {
+    header.sticky, .glass-stat-card, #heritage-grid *, #tourist-grid * { backdrop-filter: none !important; -webkit-backdrop-filter: none !important; }
+    header.sticky { background-color: rgba(255, 255, 255, 0.97); }
+    .dark header.sticky { background-color: rgba(15, 23, 42, 0.97); }
+}
 
 /* Buttons and small links answer a hover or a press */
 button, .nav-link, .mobile-link, .jobs-tab { transition: transform 0.2s cubic-bezier(0.16, 1, 0.3, 1), background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease; }
