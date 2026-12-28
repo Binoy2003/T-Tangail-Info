@@ -37,6 +37,13 @@
                     [{ opacity: 0, transform: `perspective(1000px) ${from}` }, { opacity: 1, transform: "perspective(1000px)" }],
                     { duration: phone ? 600 : 850, delay, easing: "cubic-bezier(0.16, 1, 0.3, 1)", fill: "backwards" }
                 );
+                // The section's logo pops up together with its title
+                if (target.matches('[data-i18n$="_title"], .m-head h2')) {
+                    target.closest("section").querySelector(".m-token > *")?.animate(
+                        [{ opacity: 0, transform: "translateZ(8px) scale(0.3) rotate(-25deg)" }, { opacity: 1, transform: "translateZ(8px)" }],
+                        { duration: 700, delay, easing: "cubic-bezier(0.34, 1.56, 0.64, 1)", fill: "backwards" }
+                    );
+                }
                 // A flash of light passes over the glass as the card lands
                 if (!heading && target.parentElement.matches(GRIDS)) {
                     target.animate({ opacity: [0, 1, 0] }, { duration: 900, delay: delay + 150, easing: "ease-in-out", pseudoElement: "::after" });
