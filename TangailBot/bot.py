@@ -296,9 +296,9 @@ async def menu_handler(update: Update, context: ContextTypes.DEFAULT_TYPE):
 
             "━━━━━━━━━━━━━━━━\n"
 
-            "👨‍💻 Developer:Binoy Sarker\n"
+            "👨‍💻 Developer: Binoy Sarker\n"
             "📧 Contact: binoysarker2003@gmail.com\n"
-            "📌 Version: 1.0.0\n\n"
+            "📌 Version: 1.1.0\n\n"
 
             "━━━━━━━━━━━━━━━━\n"
 

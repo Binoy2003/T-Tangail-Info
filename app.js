@@ -24,8 +24,8 @@ const TRANSLATIONS = {
         mobile_nav_admin: "🏛️ জেলা প্রশাসন (ডিসি অফিস)",
         sec_admin_tag: "প্রশাসনিক বাতায়ন ও নাগরিক সেবা",
         sec_admin_title: "জেলা প্রশাসন টাঙ্গাইল • জেলা প্রশাসকের কার্যালয় (DC Office)",
-        sec_admin_desc: "সকল প্রশাসনিক শাখা, দায়িত্বপ্রাপ্ত কর্মকর্তা, কর্মচারীবৃন্দ, কক্ষ নম্বর ও নাগরিক সেবার সম্পূর্ণ এক্সেল স্প্রেডশীট ডিরেক্টরি।",
-        admin_sheet_badge: "ভেরিফাইড সরকারি ডিরেক্টরি",
+        sec_admin_desc: 'জেলা প্রশাসকের কার্যালয়ের শাখা, কক্ষ নম্বর, দায়িত্বপ্রাপ্ত কর্মকর্তা ও নাগরিক সেবার তথ্য এক তালিকায়।',
+        admin_sheet_badge: 'ডিসি অফিস ডিরেক্টরি',
         admin_sheet_sub: "১৮টি সক্রিয় শাখা • কক্ষ নম্বর • কর্মকর্তা ও কর্মচারী তালিকা",
         admin_print_btn: "প্রিন্ট / ভিউ",
         admin_portal_btn: "অফিসিয়াল পোর্টাল",
@@ -62,9 +62,9 @@ const TRANSLATIONS = {
         mobile_nav_education: "🎓 শিক্ষা প্রতিষ্ঠান",
         mobile_nav_jobs: "💼 জব ও নোটিশ",
         mobile_nav_emergency_call: "জরুরি সেবা কল (৯৯৯)",
-        hero_pill: "টাঙ্গাইল জেলা ইনফরমেশন হাব ও ইন্টারেক্টিভ বট",
+        hero_pill: 'টাঙ্গাইল জেলার ডিজিটাল তথ্য বাতায়ন',
         hero_title: 'ঐতিহ্যের টাঙ্গাইল জেলার সকল তথ্য<br>এখন <span class="gradient-text-green">T-Tangail Info</span>-তে এক ক্লিকে!',
-        hero_subtitle: "পোড়াবাড়ির সুস্বাদু চমচম, বিশ্বখ্যাত তাঁতের শাড়ি, ১২টি উপজেলা, প্রত্নতাত্ত্বিক দর্শনীয় স্থান, সরকারি দপ্তর এবং ২৪ ঘণ্টা জরুরি হটলাইনের পূর্ণাঙ্গ ডিজিটাল বাতায়ন।",
+        hero_subtitle: '১২টি উপজেলা, দর্শনীয় স্থান, জিআই পণ্য, শিক্ষা প্রতিষ্ঠান, জেলা প্রশাসন ও জরুরি সেবা — টাঙ্গাইলের প্রয়োজনীয় তথ্য বাংলা ও ইংরেজিতে, এক জায়গায়।',
         search_placeholder: "যেকোনো তথ্য খুঁজুন (যেমন: চমচম, মহেরা জমিদার বাড়ি, অ্যাম্বুলেন্স, সদর উপজেলা)...",
         search_popular_label: "জনপ্রিয় অনুসন্ধান:",
         chip_chomchom: "🍬 পোড়াবাড়ির চমচম",
@@ -94,7 +94,7 @@ const TRANSLATIONS = {
         stat_popup_gi: "🏆 শাড়ি, চমচম, আনারস ও সন্দেশ — ৪টি জিআই সনদ তথ্য",
         sec_heritage_tag: "গৌরব ও স্বকীয়তা",
         sec_heritage_title: "টাঙ্গাইলের ৪টি স্বীকৃত জিআই (GI) পণ্য",
-        sec_heritage_desc: "টাঙ্গাইল শাড়ি, পোড়াবাড়ির চমচম, মধুপুরের আনারস ও জামুর্কির সন্দেশ — ৪টি স্বীকৃত জিআই পণ্য। চমচম ও সন্দেশে ক্লিক করলেই পাবেন ৭টি বিখ্যাত মিষ্টির দোকান ও সরাসরি গুগল ম্যাপ।",
+        sec_heritage_desc: 'টাঙ্গাইল শাড়ি, পোড়াবাড়ির চমচম, মধুপুরের আনারস ও জামুর্কির সন্দেশ। চমচম বা সন্দেশে ক্লিক করে দেখুন বিখ্যাত মিষ্টির দোকান ও গুগল ম্যাপ।',
         gi_sweet_modal_title: "পোড়াবাড়ির আসল চমচম ও ঐতিহ্যবাহী মিষ্টান্ন নির্দেশিকা",
         gi_sweet_tab_shops: "🏬 দোকানসমূহ ও লাইভ ম্যাপ",
         gi_sweet_tab_history: "📜 জিআই মিষ্টির ইতিহাস",
@@ -104,7 +104,7 @@ const TRANSLATIONS = {
         sec_sweets_desc: "পোড়াবাড়ির আসল চমচম, জয়কালী, গোপাল, ফণী মিষ্টান্ন ভান্ডার এবং ইনটুর বিখ্যাত টিউব দইয়ের নির্ভরযোগ্য তথ্য ও গাইড।",
         sec_upazila_tag: "উপজেলা পরিচিতি",
         sec_upazila_title: "টাঙ্গাইল জেলার ১২টি উপজেলা নির্দেশিকা",
-        sec_upazila_desc: "প্রতিটি উপজেলার আয়তন, পৌরসভা, ইউনিয়ন, দ্রষ্টব্য স্থান এবং প্রশাসনের জরুরি যোগাযোগের নম্বর।",
+        sec_upazila_desc: 'প্রতিটি উপজেলার আয়তন, পৌরসভা, ইউনিয়ন, দর্শনীয় স্থান ও প্রয়োজনীয় যোগাযোগের তথ্য।',
         upazila_filter_placeholder: "উপজেলার নাম দিয়ে ফিল্টার করুন...",
         sec_tourist_tag: "পর্যটন ও ভ্রমণ গাইড",
         sec_tourist_title: "টাঙ্গাইলের সেরা দর্শনীয় ও প্রত্নতাত্ত্বিক স্থান",
@@ -114,19 +114,19 @@ const TRANSLATIONS = {
         filter_tourist_nature: "প্রকৃতি ও উদ্যান",
         sec_emergency_tag: "সার্বক্ষণিক জরুরি সেবা",
         sec_emergency_title: "জরুরি যোগাযোগ ও স্বাস্থ্যসেবা হটলাইন",
-        sec_emergency_desc: "টাঙ্গাইল জেনারেল হাসপাতাল, কুমুদিনী হাসপাতাল, জেলা পুলিশ, অ্যাম্বুলেন্স এবং ফায়ার সার্ভিসের ভেরিফাইড নম্বর। যে কোনো নম্বরে সরাসরি কল করতে ট্যাপ করুন।",
+        sec_emergency_desc: 'হাসপাতাল, অ্যাম্বুলেন্স, পুলিশ, ফায়ার সার্ভিস ও বিদ্যুৎ বিভাগের যোগাযোগ নম্বর। কল করতে নম্বরে ট্যাপ করুন। যেকোনো জরুরি প্রয়োজনে ৯৯৯-এ কল করুন।',
         sec_edu_tag: "শিক্ষা ও বিদ্যাপিঠ",
         sec_edu_title: "ঐতিহ্যবাহী শিক্ষা প্রতিষ্ঠানসমূহ",
-        sec_edu_desc: "টাঙ্গাইলের উচ্চশিক্ষা ও ঐতিহ্যবাহী শতবর্ষী বিদ্যাপীঠের তথ্য।",
+        sec_edu_desc: 'টাঙ্গাইলের বিশ্ববিদ্যালয়, মেডিকেল কলেজ, কলেজ ও ঐতিহ্যবাহী বিদ্যালয়ের পরিচিতি।',
         sec_persons_tag: "কীর্তিমান ব্যক্তিত্ব",
         sec_persons_title: "টাঙ্গাইলের বরেণ্য সূর্যসন্তান",
-        sec_persons_desc: "যাঁদের আত্মত্যাগ, সমাজসেবা ও নেতৃত্বে আলোকিত হয়েছে সমগ্র বাংলাদেশ।",
+        sec_persons_desc: 'রাজনীতি, সমাজসেবা, শিক্ষা ও মুক্তিযুদ্ধে অবদান রাখা টাঙ্গাইলের বরেণ্য ব্যক্তিরা।',
         sec_jobs_tag: "ক্যারিয়ার ও বিজ্ঞপ্তি",
         sec_jobs_title: "টাঙ্গাইল জব ও নোটিশ পোর্টাল",
-        sec_jobs_desc: "জেলা প্রশাসন, বিশ্ববিদ্যালয় ও স্থানীয় প্রতিষ্ঠানের সর্বশেষ নিয়োগ বিজ্ঞপ্তি।",
+        sec_jobs_desc: 'জেলার বিভিন্ন প্রতিষ্ঠানের নিয়োগ তথ্য ও অফিসিয়াল ওয়েবসাইটের লিংক। আবেদনের আগে মূল বিজ্ঞপ্তি দেখে নিন।',
         sec_bot_tag: "ইন্টারেক্টিভ নলেজ বট",
         sec_bot_title: "T-Tangail Info-কে যে কোনো প্রশ্ন করুন",
-        sec_bot_desc: "টাঙ্গাইলের ইতিহাস, চমচমের দোকান, উপজেলা, দর্শনীয় স্থান বা যোগাযোগের নম্বর লিখে জিজ্ঞেস করুন।",
+        sec_bot_desc: 'টাঙ্গাইলের ইতিহাস, খাবার, উপজেলা, দর্শনীয় স্থান বা জরুরি নম্বর সম্পর্কে প্রশ্ন লিখুন, সঙ্গে সঙ্গে উত্তর পান।',
         chat_header_title: "T-Tangail Info AI",
         chat_header_status: "অনলাইন • তাৎক্ষণিক উত্তর প্রদানকারী",
         chat_welcome_title: "আসসালামু আলাইকুম! 👋",
@@ -142,7 +142,7 @@ const TRANSLATIONS = {
         bot_chip_mosque_201: "🕌 ২০১ গম্বুজ মসজিদ",
         bot_chip_upazilas: "🗺️ ১২টি উপজেলা",
         bot_chip_emergency: "🚑 জরুরি অ্যাম্বুলেন্স",
-        footer_desc: "ঐতিহ্যবাহী টাঙ্গাইল জেলার সকল তথ্য, উপজেলা পরিচিতি, ঐতিহ্য, দর্শনীয় স্থান ও নাগরিক সেবা সবার কাছে সহজে পৌঁছে দেওয়ার লক্ষ্যে একটি উন্মুক্ত তথ্য বাতায়ন।",
+        footer_desc: 'টাঙ্গাইল জেলার ইতিহাস, ঐতিহ্য, পর্যটন ও নাগরিক সেবার তথ্য সবার কাছে সহজে পৌঁছে দেওয়ার একটি উন্মুক্ত উদ্যোগ।',
         footer_links_title: "গুরুত্বপূর্ণ লিংক",
         footer_link_admin: "জেলা প্রশাসন টাঙ্গাইল",
         footer_link_mbstu: "মাওলানা ভাসানী বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়",
@@ -150,9 +150,9 @@ const TRANSLATIONS = {
         footer_link_999: "জাতীয় জরুরি সেবা (৯৯৯)",
         footer_contact_title: "যোগাযোগ ও ফিডব্যাক",
         footer_contact_desc: "নতুন তথ্য সংযোজন বা সংশোধনের জন্য যোগাযোগ করুন:",
-        footer_version: "ভার্সন: ১.০.০ • টাঙ্গাইল জেলা",
+        footer_version: 'ভার্সন ১.১.০ • টাঙ্গাইল, বাংলাদেশ',
         footer_copy: "© ২০২৬ T-Tangail Info. সর্বস্বত্ব সংরক্ষিত।",
-        footer_disclaimer: "তথ্য ব্যবহারে সংশ্লিষ্ট অফিশিয়াল সূত্রের সাথে যাচাই বাঞ্ছনীয়।"
+        footer_disclaimer: 'এটি সরকারি ওয়েবসাইট নয়। গুরুত্বপূর্ণ তথ্য ব্যবহারের আগে অফিসিয়াল উৎস থেকে যাচাই করুন।'
     },
     en: {
         top_badge: "Heritage",
@@ -171,8 +171,8 @@ const TRANSLATIONS = {
         mobile_nav_admin: "🏛️ District Administration (DC Office)",
         sec_admin_tag: "Civic Services & District Administration",
         sec_admin_title: "District Administration Tangail • DC Office Directory",
-        sec_admin_desc: "Comprehensive Excel spreadsheet directory of all branches, room numbers, designated officers, employees, and citizen services of Tangail DC Office.",
-        admin_sheet_badge: "Verified Official Directory",
+        sec_admin_desc: 'Branches, room numbers, designated officers and citizen services of the Deputy Commissioner\'s Office in one directory.',
+        admin_sheet_badge: 'DC Office Directory',
         admin_sheet_sub: "18 Active Branches • Room Numbers • Officers & Staff",
         admin_print_btn: "Print / View",
         admin_portal_btn: "Official Portal",
@@ -209,9 +209,9 @@ const TRANSLATIONS = {
         mobile_nav_education: "🎓 Educational Institutions",
         mobile_nav_jobs: "💼 Jobs & Notices",
         mobile_nav_emergency_call: "Emergency Call (999)",
-        hero_pill: "Tangail District Information Hub & Interactive AI Bot",
+        hero_pill: 'The Digital Information Portal of Tangail District',
         hero_title: 'All Information of Historic Tangail District<br>Now in <span class="gradient-text-green">T-Tangail Info</span> in One Click!',
-        hero_subtitle: "The complete digital portal to Porabari\'s mouth-watering Chomchom, world-famous handloom saree, 12 upazilas, archaeological wonders, and 24/7 verified emergency services.",
+        hero_subtitle: '12 upazilas, tourist attractions, GI products, education, district administration and emergency services — essential information about Tangail in Bangla and English, all in one place.',
         search_placeholder: "Search anything (e.g., Chomchom, Mohera Zamindar Bari, Ambulance, Sadar Upazila)...",
         search_popular_label: "Popular Searches:",
         chip_chomchom: "🍬 Porabari Chomchom",
@@ -241,7 +241,7 @@ const TRANSLATIONS = {
         stat_popup_gi: "🏆 Click to view 4 recognized GI certified products",
         sec_heritage_tag: "Pride & Authenticity",
         sec_heritage_title: "Tangail\'s 4 Recognized GI Products",
-        sec_heritage_desc: "Tangail Saree, Porabarir Chomchom, Madhupur Pineapple, and Jamurki Sondesh — 4 recognized GI icons. Click on Chomchom or Sondesh to explore 7 famous sweet shops and live Google Maps.",
+        sec_heritage_desc: 'Tangail Saree, Porabari Chomchom, Madhupur Pineapple and Jamurki Sondesh. Select Chomchom or Sondesh to explore famous sweet shops on Google Maps.',
         gi_sweet_modal_title: "Porabari Chomchom & Traditional Sweetmeats Directory",
         gi_sweet_tab_shops: "🏬 Famous Shops & Live Maps",
         gi_sweet_tab_history: "📜 GI Sweet History",
@@ -251,7 +251,7 @@ const TRANSLATIONS = {
         sec_sweets_desc: "Reliable guide to authentic Porabari Chomchom, Joykali, Gopal, Phani Confectionery, and Intu\'s famous tube yogurt.",
         sec_upazila_tag: "Upazila Directory",
         sec_upazila_title: "Tangail District 12 Upazilas Guide",
-        sec_upazila_desc: "Area, municipalities, unions, top attractions, and official administrative emergency contacts for each upazila.",
+        sec_upazila_desc: 'Area, municipalities, unions, attractions and key contacts for every upazila.',
         upazila_filter_placeholder: "Filter by upazila name...",
         sec_tourist_tag: "Tourism & Travel Guide",
         sec_tourist_title: "Tangail\'s Top Tourist Attractions & Heritage Sites",
@@ -261,19 +261,19 @@ const TRANSLATIONS = {
         filter_tourist_nature: "Nature & Sal Forests",
         sec_emergency_tag: "24/7 Emergency Services",
         sec_emergency_title: "Emergency Contacts & Health Hotlines",
-        sec_emergency_desc: "Verified contacts for Tangail General Hospital, Kumudini Hospital, District Police, Ambulance, and Fire Service. Tap to call directly.",
+        sec_emergency_desc: 'Contact numbers for hospitals, ambulances, police, fire service and electricity. Tap a number to call. In any emergency, dial 999.',
         sec_edu_tag: "Education & Academia",
         sec_edu_title: "Prestigious Educational Institutions",
-        sec_edu_desc: "Directory of renowned universities, government colleges, and century-old institutions in Tangail.",
+        sec_edu_desc: 'Profiles of universities, medical colleges, colleges and historic schools in Tangail.',
         sec_persons_tag: "Distinguished Luminaries",
         sec_persons_title: "Tangail\'s Eminent Historical Personalities",
-        sec_persons_desc: "Great leaders, philanthropists, and martyrs whose legacy illuminated the entire nation.",
+        sec_persons_desc: 'Notable people of Tangail who shaped politics, philanthropy, education and the Liberation War.',
         sec_jobs_tag: "Career & Notices",
         sec_jobs_title: "Tangail Job & Notice Portal",
-        sec_jobs_desc: "Latest job circulars, notices, and examinations from district administration and local universities.",
+        sec_jobs_desc: 'Recruitment information and official website links for institutions in the district. Check the original circular before applying.',
         sec_bot_tag: "Interactive Knowledge Bot",
         sec_bot_title: "Ask Anything to T-Tangail Info AI",
-        sec_bot_desc: "Ask about Tangail\'s history, sweet shops, upazilas, tourist spots, or emergency helplines in natural language.",
+        sec_bot_desc: 'Ask about Tangail\'s history, food, upazilas, attractions or emergency numbers and get an instant answer.',
         chat_header_title: "T-Tangail Info AI",
         chat_header_status: "Online • Instant Knowledge Assistant",
         chat_welcome_title: "Welcome! 👋",
@@ -289,7 +289,7 @@ const TRANSLATIONS = {
         bot_chip_mosque_201: "🕌 201 Dome Mosque",
         bot_chip_upazilas: "🗺️ 12 Upazilas Directory",
         bot_chip_emergency: "🚑 Emergency Ambulance",
-        footer_desc: "An open digital gateway designed to make the heritage, history, 12 upazilas, tourism, and civic services of Tangail accessible to everyone worldwide.",
+        footer_desc: 'An open initiative to make the history, heritage, tourism and civic service information of Tangail District easy for everyone to find.',
         footer_links_title: "Essential Links",
         footer_link_admin: "District Administration Tangail",
         footer_link_mbstu: "Mawlana Bhashani Science & Tech University",
@@ -297,9 +297,9 @@ const TRANSLATIONS = {
         footer_link_999: "National Emergency Service (999)",
         footer_contact_title: "Contact & Feedback",
         footer_contact_desc: "For inquiries, additions, or information updates:",
-        footer_version: "Version: 1.0.0 • Tangail District",
+        footer_version: 'Version 1.1.0 • Tangail, Bangladesh',
         footer_copy: "© 2026 T-Tangail Info. All rights reserved.",
-        footer_disclaimer: "Verification with official sources is recommended for official administrative use."
+        footer_disclaimer: 'This is not a government website. Please verify important information with official sources.'
     }
 };
 
@@ -331,6 +331,10 @@ function toggleLanguage() {
 
 function applyLanguage(lang) {
     const isEn = (lang === "en");
+    document.documentElement.lang = lang;
+    document.title = isEn
+        ? "T-Tangail Info | Tangail District Information Portal"
+        : "T-Tangail Info | টাঙ্গাইল জেলার ডিজিটাল তথ্য বাতায়ন";
 
     // Toggle button label
     const btnText = document.getElementById("lang-btn-text");
@@ -2689,7 +2693,7 @@ window.openDCOfficeModal = function() {
             <div class="flex flex-wrap items-center justify-between gap-3 mb-3">
                 <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-100 dark:bg-emerald-950 text-emerald-800 dark:text-emerald-300 text-xs font-bold border border-emerald-300 dark:border-emerald-800">
                     <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
-                    <span>${isEn ? "Verified Government Portal" : "সরকারি বাতায়ন ও নাগরিক সেবা ডিরেক্টরি"}</span>
+                    <span>${isEn ? "DC Office & Civic Services Directory" : "সরকারি বাতায়ন ও নাগরিক সেবা ডিরেক্টরি"}</span>
                     <span>•</span>
                     <span>${isEn ? `${branches.length} Official Branches` : `${branches.length}টি সক্রিয় প্রশাসনিক শাখা`}</span>
                 </div>
