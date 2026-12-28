@@ -79,8 +79,48 @@
         });
     }
 
+    // Cards lean toward the mouse, or toward a finger while it presses, with a light following it
+    function setupTilt() {
+        const cards = `#home .glass-stat-card, ${SINGLES}, ${GRIDS.split(", ").map(grid => `${grid} > *`).join(", ")}`;
+        let active = null, frame = 0, point = null;
+        const release = () => {
+            cancelAnimationFrame(frame);
+            frame = 0;
+            active?.classList.remove("m-tilt");
+            active = null;
+        };
+        const lean = () => {
+            frame = 0;
+            if (!active?.isConnected) return release();
+            const box = active.getBoundingClientRect();
+            const x = Math.min(1, Math.max(0, (point.x - box.left) / box.width));
+            const y = Math.min(1, Math.max(0, (point.y - box.top) / box.height));
+            const most = calm ? 0 : Math.min(9, 2600 / Math.max(box.width, box.height));
+            active.style.setProperty("--m-rx", `${((0.5 - y) * most).toFixed(2)}deg`);
+            active.style.setProperty("--m-ry", `${((x - 0.5) * most).toFixed(2)}deg`);
+            active.style.setProperty("--m-x", `${(x * 100).toFixed(1)}%`);
+            active.style.setProperty("--m-y", `${(y * 100).toFixed(1)}%`);
+            active.classList.add("m-tilt");
+        };
+        const follow = event => {
+            const card = event.target.closest?.(cards) || null;
+            if (card !== active) {
+                release();
+                active = card;
+            }
+            if (!card) return;
+            point = { x: event.clientX, y: event.clientY };
+            frame ||= requestAnimationFrame(lean);
+        };
+        addEventListener("pointermove", event => { if (event.pointerType === "mouse") follow(event); }, { passive: true });
+        addEventListener("pointerdown", event => { if (event.pointerType !== "mouse") follow(event); }, { passive: true });
+        ["pointerup", "pointercancel"].forEach(type => addEventListener(type, event => { if (event.pointerType !== "mouse") release(); }, { passive: true }));
+        document.documentElement.addEventListener("pointerleave", release);
+    }
+
     document.addEventListener("DOMContentLoaded", () => {
         setupDepth();
+        setupTilt();
         if (calm || !("IntersectionObserver" in window)) return;
         setupEntrances();
     });
