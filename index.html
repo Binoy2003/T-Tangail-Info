@@ -77,7 +77,7 @@
                     <div>
                         <div class="flex items-center gap-1.5">
                             <span class="font-bold text-lg md:text-2xl tracking-tight whitespace-nowrap text-slate-900 dark:text-white" data-i18n="brand_name">T-Tangail<span class="text-emerald-600 dark:text-emerald-400"> Info</span></span>
-                            <span class="text-[10px] bg-emerald-100 dark:bg-emerald-900/60 text-emerald-700 dark:text-emerald-300 font-semibold px-1.5 py-0.5 rounded">v1.0</span>
+                            <span class="hidden sm:inline text-[10px] bg-emerald-100 dark:bg-emerald-900/60 text-emerald-700 dark:text-emerald-300 font-semibold px-1.5 py-0.5 rounded">v1.0</span>
                         </div>
                         <p class="text-[11px] text-slate-500 dark:text-slate-400 leading-none" data-i18n="logo_sub">ঐতিহ্য ও তথ্যের পোর্টাল</p>
                     </div>
@@ -98,9 +98,9 @@
                 <!-- ACTIONS -->
                 <div class="flex items-center gap-2 sm:gap-3">
                     <!-- BOT CHAT TRIGGER BUTTON -->
-                    <button onclick="openChatModal()" class="flex items-center gap-1.5 bg-emerald-600 hover:bg-emerald-700 text-white text-xs sm:text-sm font-medium px-3 py-2 rounded-xl shadow-md shadow-emerald-600/20 transition hover:shadow-lg min-h-[40px]">
+                    <button onclick="scrollToBot()" aria-label="Bot Assistant" class="flex items-center gap-1.5 bg-emerald-600 hover:bg-emerald-700 text-white text-xs sm:text-sm font-medium px-3 py-2 rounded-xl shadow-md shadow-emerald-600/20 transition hover:shadow-lg min-h-[40px]">
                         <i data-lucide="bot" class="w-4 h-4 animate-bounce"></i>
-                        <span data-i18n="nav_bot_btn">বট অ্যাসিস্ট্যান্ট</span>
+                        <span class="hidden sm:inline" data-i18n="nav_bot_btn">বট অ্যাসিস্ট্যান্ট</span>
                     </button>
 
                     <!-- LANGUAGE TOGGLE (CIRCULAR BUTTON NEXT TO LIGHT/DARK MODE) -->

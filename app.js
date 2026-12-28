@@ -979,6 +979,145 @@ function executeSearch(query) {
     }
 
 
+    // Search Emergency
+    TANGAIL_DATA.emergencyServices.forEach(cat => {
+        cat.items.forEach(item => {
+            if (
+                item.title.toLowerCase().includes(query) || 
+                (item.enTitle && item.enTitle.toLowerCase().includes(query)) ||
+                item.number.includes(query) || 
+                item.desc.toLowerCase().includes(query) ||
+                (item.enDesc && item.enDesc.toLowerCase().includes(query))
+            ) {
+                results.push({
+                    type: isEn ? "Emergency Service" : "জরুরি সেবা",
+                    title: isEn ? (item.enTitle || item.title) : item.title,
+                    subtitle: item.number + " (" + (isEn ? (item.enDesc || item.desc) : item.desc) + ")",
+                    action: () => { window.location.href = `tel:${item.tel || item.number}`; }
+                });
+            }
+        });
+    });
+
+    // Demographics Match
+    if (query.includes("জনসংখ্যা") || query.includes("শুমারি") || query.includes("ছেলে") || query.includes("মেয়ে") || query.includes("হিন্দু") || query.includes("মুসলিম") || query.includes("শিক্ষার হার") || query.includes("census") || query.includes("population") || query.includes("demographic")) {
+        results.push({
+            type: isEn ? "Census 2022" : "জনশুমারি ২০২২",
+            title: isEn ? "Tangail District Census & Demographics (BBS)" : "টাঙ্গাইল জেলা সম্পূর্ণ জনমিতি ও পরিসংখ্যান (BBS)",
+            subtitle: isEn ? "4,037,016 People • Male 48.40% • Female 51.59% • Muslim 88.22% • Hindu 10.75%" : "৪০,৩৭,০১৬ জন • ছেলে ৪৮.৪০% • মেয়ে ৫১.৫৯% • মুসলিম ৮৮.২২% • হিন্দু ১০.৭৫%",
+            action: () => openDemographicsModal()
+        });
+    }
+
+    // Map & Boundaries Match
+    if (query.includes("ম্যাপ") || query.includes("মানচিত্র") || query.includes("map") || query.includes("সীমানা") || query.includes("boundary") || query.includes("আয়তন") || query.includes("area") || query.includes("river")) {
+        results.push({
+            type: isEn ? "District Map" : "মানচিত্র ও সীমানা",
+            title: isEn ? "Full Geographic Map & Boundaries of Tangail" : "টাঙ্গাইল জেলার সম্পূর্ণ মানচিত্র ও ভৌগোলিক চতুর্সীমা",
+            subtitle: isEn ? "Interactive Google Maps • 3,414.35 sq km • Jamuna River" : "ইন্টারেক্টিভ গুগল ম্যাপ • ৩,৪১৪.৩৫ বর্গ কিমি • যমুনা নদী ও নদী বিধৌত জনপদ",
+            action: () => openTangailMapModal()
+        });
+    }
+
+    return results;
+}
+
+function renderSearchResults(results, dropdown) {
+    const isEn = (currentLang === "en");
+    if (results.length === 0) {
+        dropdown.innerHTML = `
+            <div class="p-6 text-center text-slate-500 dark:text-slate-400 text-sm">
+                <i data-lucide="search-x" class="w-8 h-8 mx-auto mb-2 opacity-50"></i>
+                <p>${isEn ? "No information found. Try different keywords or ask T-Tangail Info below." : "কোনো তথ্য পাওয়া যায়নি। অন্য শব্দ লিখে চেষ্টা করুন বা নিচে T-Tangail Infoকে প্রশ্ন করুন।"}</p>
+            </div>
+        `;
+        dropdown.classList.remove("hidden");
+        lucide.createIcons();
+        return;
+    }
+
+    dropdown.innerHTML = results.slice(0, 8).map((item, index) => `
+        <div onclick="handleSearchSelect(${index})" class="p-3.5 hover:bg-slate-50 dark:hover:bg-slate-800/80 cursor-pointer transition flex items-center justify-between group">
+            <div>
+                <span class="text-[10px] font-bold uppercase tracking-wider text-emerald-600 dark:text-emerald-400 bg-emerald-50 dark:bg-emerald-950/60 px-2 py-0.5 rounded mr-1">
+                    ${item.type}
+                </span>
+                <span class="font-semibold text-sm text-slate-900 dark:text-white group-hover:text-emerald-600 transition">${item.title}</span>
+                <p class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">${item.subtitle}</p>
+            </div>
+            <i data-lucide="chevron-right" class="w-4 h-4 text-slate-400 group-hover:text-emerald-500 group-hover:translate-x-1 transition-all"></i>
+        </div>
+    `).join('');
+
+    dropdown.classList.remove("hidden");
+    window._lastSearchResults = results;
+    lucide.createIcons();
+}
+
+function handleSearchSelect(index) {
+    const item = window._lastSearchResults[index];
+    if (item && item.action) {
+        document.getElementById("search-results-dropdown").classList.add("hidden");
+        item.action();
+    }
+}
+
+// ==========================================
+// 7. T-TANGAIL INFO CHAT ENGINE (100% BILINGUAL)
+// ==========================================
+function setupChatBot() {
+    const form = document.getElementById("chat-form");
+    const input = document.getElementById("chat-input");
+
+    if (!form || !input) return;
+
+    form.addEventListener("submit", (e) => {
+        e.preventDefault();
+        const text = input.value.trim();
+        if (!text) return;
+
+        appendUserMessage(text);
+        input.value = "";
+
+        showTypingIndicator();
+        setTimeout(() => {
+            removeTypingIndicator();
+            const reply = generateBotReply(text);
+            appendBotMessage(reply);
+        }, 500);
+    });
+}
+
+function sendSmartPrompt(promptBn, promptEn) {
+    const text = (currentLang === "en") ? promptEn : promptBn;
+    sendPresetPrompt(text);
+}
+
+function sendPresetPrompt(promptText) {
+    const input = document.getElementById("chat-input");
+    if (!input) return;
+    input.value = promptText;
+    document.getElementById("chat-form").dispatchEvent(new Event('submit'));
+}
+
+function generateBotReply(userQuery) {
+    const lower = userQuery.toLowerCase().trim();
+    const isEn = (currentLang === "en");
+
+    // 1. Check predefined bilingual knowledge base
+    if (typeof BOT_RESPONSES !== "undefined") {
+        for (const item of BOT_RESPONSES) {
+            // Check Bengali keywords
+            if (item.keywords && item.keywords.some(kw => lower.includes(kw.toLowerCase()))) {
+                return isEn ? (item.enAnswer || item.answer) : item.answer;
+            }
+            // Check English keywords
+            if (item.enKeywords && item.enKeywords.some(kw => lower.includes(kw.toLowerCase()))) {
+                return isEn ? (item.enAnswer || item.answer) : item.answer;
+            }
+        }
+    }
+
     // 2. Upazila match in database
     const upazilaMatch = TANGAIL_DATA.upazilas.find(u => 
         lower.includes(u.name.toLowerCase()) || 
