@@ -62,7 +62,25 @@
         });
     }
 
+    // A glass token and two soft lights sit behind each section and move at their own speed
+    const TOKENS = {
+        heritage: "🥻", upazila: "🗺️", tourist: "🕌", emergency: "🚑", administration: "🏛️",
+        people: "🌟", jobs: "💼", media: "📰", "bot-section": "🤖"
+    };
+    function setupDepth() {
+        document.querySelectorAll("section[id]").forEach(section => {
+            const layer = document.createElement("div");
+            layer.className = "m-depth";
+            layer.setAttribute("aria-hidden", "true");
+            const token = TOKENS[section.id];
+            layer.innerHTML = `<i class="m-light"></i><i class="m-light m-light-2"></i>${token ? `<b class="m-token"><span>${token}</span></b>` : ""}`;
+            section.prepend(layer);
+            section.classList.add("m-section");
+        });
+    }
+
     document.addEventListener("DOMContentLoaded", () => {
+        setupDepth();
         if (calm || !("IntersectionObserver" in window)) return;
         setupEntrances();
     });

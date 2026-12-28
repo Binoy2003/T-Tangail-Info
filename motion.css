@@ -6,3 +6,65 @@ span.m-head { display: inline-block; }
 @media print {
     .m-wait { opacity: 1; }
 }
+
+/* Depth behind each section */
+.m-section { position: relative; overflow: clip; }
+.m-section > :not(.m-depth) { position: relative; }
+.m-depth { position: absolute; inset: 0; pointer-events: none; }
+.m-light {
+    position: absolute; top: 4%; left: -9rem; width: 26rem; height: 26rem; border-radius: 50%;
+    background: radial-gradient(circle, rgba(16, 185, 129, 0.2), transparent 68%);
+}
+.m-light-2 {
+    top: auto; bottom: 4%; left: auto; right: -9rem;
+    background: radial-gradient(circle, rgba(245, 158, 11, 0.17), transparent 68%);
+}
+.m-token {
+    position: absolute; top: 0.75rem; right: 1rem; width: 3rem; height: 3rem;
+    display: grid; place-items: center; font-size: 1.4rem; border-radius: 30%;
+    transform: perspective(500px) rotateY(-16deg) rotateX(10deg); transform-style: preserve-3d;
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.9), rgba(209, 250, 229, 0.45));
+    border: 1px solid rgba(255, 255, 255, 0.9);
+    box-shadow: 0 0 0 1px rgba(5, 150, 105, 0.12), 0 14px 28px -12px rgba(6, 95, 70, 0.45), inset 0 1px 0 #fff;
+}
+.m-token::before {
+    content: ""; position: absolute; inset: 0; border-radius: inherit; transform: translateZ(-14px);
+    background: rgba(16, 185, 129, 0.28);
+}
+.m-token > span { transform: translateZ(22px); }
+.dark .m-token {
+    background: linear-gradient(135deg, rgba(51, 65, 85, 0.9), rgba(6, 78, 59, 0.5));
+    border-color: rgba(148, 163, 184, 0.3);
+    box-shadow: 0 14px 28px -12px rgba(0, 0, 0, 0.8), inset 0 1px 0 rgba(255, 255, 255, 0.12);
+}
+@media (min-width: 1024px) {
+    .m-token { top: 2rem; right: max(2rem, calc(50% - 38rem)); width: 5rem; height: 5rem; font-size: 2.4rem; }
+}
+@media print {
+    .m-depth { display: none; }
+}
+
+/* Scroll-linked depth, run by the browser itself. Browsers without it show the still version. */
+@media (prefers-reduced-motion: no-preference) {
+    @supports (animation-timeline: view()) {
+        .m-light, .m-token { animation: linear both; animation-timeline: view(); }
+        .m-light { animation-name: mDrift; }
+        .m-light-2 { animation-name: mDriftBack; }
+        .m-token { animation-name: mToken; }
+
+        #home { view-timeline: --hero block; }
+        #home > :last-child { animation: mHeroAway linear both; animation-timeline: --hero; animation-range: exit 35% exit 100%; transform-origin: 50% 100%; }
+
+        /* The photo moves a little slower than its card */
+        #heritage-grid > *, #tourist-grid > * { view-timeline: --card block; }
+        #heritage-grid img, #tourist-grid img { scale: 1.14; animation: mPhoto linear both; animation-timeline: --card; }
+    }
+}
+@keyframes mDrift { from { translate: 0 9rem; } to { translate: 5rem -9rem; } }
+@keyframes mDriftBack { from { translate: 0 -8rem; } to { translate: -5rem 8rem; } }
+@keyframes mToken {
+    from { transform: perspective(500px) translateY(26px) rotateY(-75deg) rotateX(35deg) scale(0.7); }
+    to { transform: perspective(500px) translateY(-14px) rotateY(55deg) rotateX(-25deg); }
+}
+@keyframes mHeroAway { to { opacity: 0.25; transform: perspective(1200px) rotateX(16deg) scale(0.92); } }
+@keyframes mPhoto { from { translate: 0 -5.5%; } to { translate: 0 5.5%; } }
