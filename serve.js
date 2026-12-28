@@ -14,6 +14,8 @@ const TYPES = {
     ".css": "text/css; charset=utf-8",
     ".jpg": "image/jpeg",
     ".png": "image/png",
+    ".webp": "image/webp",
+    ".woff2": "font/woff2",
     ".svg": "image/svg+xml"
 };
 
