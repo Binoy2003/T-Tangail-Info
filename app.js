@@ -2705,12 +2705,20 @@ function setupModalClosing() {
     });
 }
 
-// The floating chat button would cover the send button while the chat itself is on screen
+// The floating chat button steps aside for the chat itself and, on phones, for the main search
+// and the footer text, which it would cover (the header keeps its own assistant button)
 function setupChatButton() {
     const button = document.getElementById("chat-widget-btn");
     const chat = document.getElementById("bot-section");
     if (!button || !chat || !("IntersectionObserver" in window)) return;
-    new IntersectionObserver(([entry]) => {
-        button.classList.toggle("invisible", entry.isIntersecting);
-    }, { threshold: 0.2 }).observe(chat);
+    const small = window.matchMedia("(max-width: 1023px)");
+    const onScreen = new Set();
+    const update = () => button.classList.toggle("invisible", onScreen.has(chat) || (small.matches && onScreen.size > 0));
+    const observer = new IntersectionObserver(entries => {
+        entries.forEach(entry => onScreen[entry.isIntersecting ? "add" : "delete"](entry.target));
+        update();
+    }, { threshold: 0.2 });
+    [chat, document.querySelector("#home input")?.parentElement, document.querySelector("footer")]
+        .forEach(element => element && observer.observe(element));
+    small.addEventListener?.("change", update);
 }
