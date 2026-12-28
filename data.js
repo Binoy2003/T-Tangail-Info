@@ -966,6 +966,16 @@ const TANGAIL_DATA = {
         }
     ],
 
+    // Pages and news sites that post regular updates about Tangail
+    mediaLinks: {
+        social: [
+            { icon: "landmark", name: "জেলা প্রশাসক, টাঙ্গাইল", enName: "Deputy Commissioner, Tangail", note: "ফেসবুক পেজ", enNote: "Facebook page", link: "https://www.facebook.com/dc.tangail" },
+            { icon: "megaphone", name: "নিউজ টাঙ্গাইল", enName: "News Tangail", note: "ফেসবুক পেজ", enNote: "Facebook page", link: "https://www.facebook.com/newstangailofficial" },
+            { icon: "megaphone", name: "টাঙ্গাইল নিউজ ২৪", enName: "Tangail News24.com", note: "ফেসবুক পেজ", enNote: "Facebook page", link: "https://www.facebook.com/nationalpublicwelfarebangladesh" },
+            { icon: "users", name: "টাঙ্গাইল সিটিজেন জার্নালিস্ট গ্রুপ", enName: "Tangail Citizen Journalist Group", note: "ফেসবুক গ্রুপ", enNote: "Facebook group", link: "https://www.facebook.com/groups/tangail.citizen.journalist/" },
+            { icon: "users", name: "আমাদের টাঙ্গাইল", enName: "Amader Tangail", note: "ফেসবুক গ্রুপ", enNote: "Facebook group", link: "https://www.facebook.com/groups/200326300472783/" }
+        ]
+    },
     jobsAndNotices: [
         {
             id: "bdjobs",

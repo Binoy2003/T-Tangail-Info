@@ -118,6 +118,9 @@ const TRANSLATIONS = {
         sec_edu_title: "টাঙ্গাইলের শিক্ষা প্রতিষ্ঠান",
         sec_persons_title: "টাঙ্গাইলের বিখ্যাত ব্যক্তি",
         sec_persons_desc: "রাজনীতি, মুক্তিযুদ্ধ, সমাজসেবা, শিক্ষা ও সংস্কৃতিতে টাঙ্গাইলের মুখ উজ্জ্বল করা মানুষেরা।",
+        sec_media_tag: "গুরুত্বপূর্ণ যোগাযোগ মাধ্যম",
+        sec_media_title: "সামাজিক যোগাযোগ মাধ্যম",
+        media_social_title: "ফেসবুক পেজ ও গ্রুপ",
         sec_jobs_tag: "ক্যারিয়ার ও বিজ্ঞপ্তি",
         sec_jobs_title: "টাঙ্গাইল জব পোর্টাল",
         jobs_tab_tangail: "টাঙ্গাইলের চাকরি",
@@ -266,6 +269,9 @@ const TRANSLATIONS = {
         sec_edu_title: "Educational Institutions of Tangail",
         sec_persons_title: "Famous People of Tangail",
         sec_persons_desc: "People who made Tangail proud in politics, the Liberation War, philanthropy, education and culture.",
+        sec_media_tag: "Important Media",
+        sec_media_title: "Social Media",
+        media_social_title: "Facebook pages and groups",
         sec_jobs_tag: "Career & Notices",
         sec_jobs_title: "Tangail Job Portal",
         jobs_tab_tangail: "Jobs in Tangail",
@@ -436,6 +442,7 @@ function renderAllSections() {
     renderAdministration();
     renderPersonalities();
     renderJobs();
+    renderMediaLinks();
 }
 
 // 1. Heritage Cards (4 Recognized GI Products)
@@ -963,6 +970,24 @@ function renderJobs() {
                 </span>
             </a>`).join("");
     }
+    lucide.createIcons();
+}
+
+function renderMediaLinks() {
+    const isEn = (currentLang === "en");
+    Object.entries(TANGAIL_DATA.mediaLinks).forEach(([group, links]) => {
+        const container = document.getElementById(`media-${group}`);
+        if (!container) return;
+        container.innerHTML = links.map(m => `
+            <a href="${m.link}" target="_blank" rel="noopener" class="glass-tile card-hover p-4 rounded-2xl flex items-center gap-3">
+                <i data-lucide="${m.icon}" class="w-6 h-6 text-emerald-600 dark:text-emerald-400 shrink-0"></i>
+                <span class="flex-1 min-w-0">
+                    <span class="block font-bold text-sm leading-snug text-slate-900 dark:text-white">${isEn ? m.enName : m.name}</span>
+                    <span class="block text-xs text-slate-500 dark:text-slate-400 mt-0.5">${isEn ? m.enNote : m.note}</span>
+                </span>
+                <i data-lucide="arrow-up-right" class="w-4 h-4 text-slate-400 shrink-0"></i>
+            </a>`).join("");
+    });
     lucide.createIcons();
 }
 
