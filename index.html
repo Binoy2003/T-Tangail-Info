@@ -56,14 +56,14 @@
 
     <!-- MAIN NAVBAR -->
     <header class="sticky top-0 z-40 bg-white/90 dark:bg-slate-900/90 backdrop-blur-md border-b border-slate-200 dark:border-slate-800 shadow-sm transition-colors">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8">
             <div class="flex items-center justify-between h-16">
                 <!-- LOGO -->
                 <a href="#home" class="flex items-center gap-2 sm:gap-3 group">
-                    <img src="images/logo.svg" alt="" width="48" height="48" class="w-11 h-11 sm:w-12 sm:h-12 shrink-0 rounded-xl shadow-md group-hover:scale-105 transition-transform">
+                    <img src="images/logo.svg" alt="" width="48" height="48" class="w-11 h-11 max-[359px]:w-9 max-[359px]:h-9 sm:w-12 sm:h-12 shrink-0 rounded-xl shadow-md group-hover:scale-105 transition-transform">
                     <div>
                         <div class="flex items-center gap-1.5">
-                            <span class="font-bold text-base sm:text-lg md:text-2xl tracking-tight whitespace-nowrap text-slate-900 dark:text-white" data-i18n="brand_name">T-Tangail<span class="text-emerald-600 dark:text-emerald-400"> Info</span></span>
+                            <span class="font-bold text-base max-[359px]:text-sm sm:text-lg md:text-2xl tracking-tight whitespace-nowrap text-slate-900 dark:text-white" data-i18n="brand_name">T-Tangail<span class="text-emerald-600 dark:text-emerald-400"> Info</span></span>
                             <span class="hidden sm:inline text-[10px] bg-emerald-100 dark:bg-emerald-900/60 text-emerald-700 dark:text-emerald-300 font-semibold px-1.5 py-0.5 rounded">v1.1</span>
                         </div>
                         <p class="text-[11px] text-slate-500 dark:text-slate-400 leading-none" data-i18n="logo_sub">ঐতিহ্য ও তথ্যের পোর্টাল</p>
@@ -71,7 +71,7 @@
                 </a>
 
                 <!-- DESKTOP NAV -->
-                <nav class="hidden lg:flex items-center gap-1">
+                <nav class="hidden xl:flex items-center gap-1">
                     <a href="#home" class="nav-link px-3 py-1.5 rounded-lg text-sm font-medium hover:text-emerald-600 dark:hover:text-emerald-400 transition" data-i18n="nav_home">হোম</a>
                     <a href="#heritage" class="nav-link px-3 py-1.5 rounded-lg text-sm font-medium hover:text-emerald-600 dark:hover:text-emerald-400 transition" data-i18n="nav_heritage">ঐতিহ্য ও জিআই</a>
                     <a href="#upazila" class="nav-link px-3 py-1.5 rounded-lg text-sm font-medium hover:text-emerald-600 dark:hover:text-emerald-400 transition" data-i18n="nav_upazila">উপজেলা</a>
@@ -91,18 +91,18 @@
                     </button>
 
                     <!-- LANGUAGE TOGGLE (CIRCULAR BUTTON NEXT TO LIGHT/DARK MODE) -->
-                    <button id="lang-toggle-btn" onclick="toggleLanguage()" aria-label="Switch Language / ভাষা পরিবর্তন" class="w-9 h-9 sm:w-10 sm:h-10 rounded-full flex items-center justify-center font-bold text-xs bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200 border border-slate-200 dark:border-slate-700 hover:border-emerald-500 hover:text-emerald-600 dark:hover:text-emerald-400 transition active:scale-95 shadow-sm" title="ভাষা পরিবর্তন / Switch Language">
+                    <button id="lang-toggle-btn" onclick="toggleLanguage()" aria-label="Switch Language / ভাষা পরিবর্তন" class="w-9 h-9 max-[359px]:w-8 max-[359px]:h-8 sm:w-10 sm:h-10 rounded-full flex items-center justify-center font-bold text-xs bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200 border border-slate-200 dark:border-slate-700 hover:border-emerald-500 hover:text-emerald-600 dark:hover:text-emerald-400 transition active:scale-95 shadow-sm" title="ভাষা পরিবর্তন / Switch Language">
                         <span id="lang-btn-text">EN</span>
                     </button>
 
                     <!-- THEME TOGGLE -->
-                    <button id="theme-toggle" aria-label="Toggle Theme" class="w-9 h-9 sm:w-10 sm:h-10 rounded-full flex items-center justify-center text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition">
+                    <button id="theme-toggle" aria-label="Toggle Theme" class="w-9 h-9 max-[359px]:w-8 max-[359px]:h-8 sm:w-10 sm:h-10 rounded-full flex items-center justify-center text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition">
                         <i data-lucide="moon" id="theme-icon-moon" class="w-5 h-5 hidden"></i>
                         <i data-lucide="sun" id="theme-icon-sun" class="w-5 h-5"></i>
                     </button>
 
                     <!-- MOBILE MENU BTN -->
-                    <button id="mobile-menu-btn" class="lg:hidden p-2 rounded-xl text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800">
+                    <button id="mobile-menu-btn" aria-label="Menu" aria-expanded="false" aria-controls="mobile-menu" class="xl:hidden p-2 max-[359px]:p-1.5 rounded-xl text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800">
                         <i data-lucide="menu" class="w-6 h-6"></i>
                     </button>
                 </div>
@@ -110,7 +110,7 @@
         </div>
 
         <!-- MOBILE NAV DRAWER -->
-        <div id="mobile-menu" class="hidden lg:hidden border-t border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 px-4 pt-3 pb-5 space-y-2">
+        <div id="mobile-menu" class="hidden xl:hidden border-t border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 px-4 pt-3 pb-5 sm:grid-cols-2 gap-x-4 gap-y-1 max-h-[calc(100dvh-4rem)] overflow-y-auto">
             <a href="#home" class="mobile-link block px-3 py-2 rounded-lg text-base font-medium hover:bg-slate-100 dark:hover:bg-slate-800" data-i18n="mobile_nav_home">🏠 হোম</a>
             <a href="#heritage" class="mobile-link block px-3 py-2 rounded-lg text-base font-medium hover:bg-slate-100 dark:hover:bg-slate-800" data-i18n="mobile_nav_heritage">🍬 ঐতিহ্য ও জিআই পণ্য</a>
             <a href="#upazila" class="mobile-link block px-3 py-2 rounded-lg text-base font-medium hover:bg-slate-100 dark:hover:bg-slate-800" data-i18n="mobile_nav_upazila">🗺️ ১২টি উপজেলা</a>

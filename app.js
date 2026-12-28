@@ -2871,12 +2871,16 @@ function setupMobileMenu() {
     if (!btn || !menu) return;
 
     btn.addEventListener("click", () => {
-        menu.classList.toggle("hidden");
+        const open = menu.classList.toggle("sm:grid");
+        menu.classList.toggle("hidden", !open);
+        btn.setAttribute("aria-expanded", open);
     });
 
     document.querySelectorAll(".mobile-link").forEach(link => {
         link.addEventListener("click", () => {
             menu.classList.add("hidden");
+            menu.classList.remove("sm:grid");
+            btn.setAttribute("aria-expanded", "false");
         });
     });
 }
