@@ -660,13 +660,7 @@ function renderTouristSpots(category = 'all') {
         const cat = isEn ? (s.enCategory || s.category) : s.category;
         const location = isEn ? (s.enLocation || s.location) : s.location;
         const summary = isEn ? (s.enSummary || s.summary) : s.summary;
-        const fee = isEn ? (s.enEntryFee || s.entryFee) : s.entryFee;
-        const time = isEn ? (s.enTime || s.time) : s.time;
-        const labelFee = isEn ? "Entry Fee:" : "প্রবেশ ফি:";
-        const labelTime = isEn ? "Timings:" : "সময়সূচি:";
-        const btnText = isDC 
-            ? (isEn ? "🏛️ View All DC Office Info & Branches →" : "🏛️ ডিসি অফিসের সব তথ্য ও ১৮টি শাখা দেখুন →")
-            : (isEn ? "How to Go & Info" : "কীভাবে যাবেন ও তথ্য");
+        const btnText = isEn ? "Details" : "বিস্তারিত";
         const mapTitle = isEn ? "View on Google Maps" : "গুগল ম্যাপে দেখুন";
         const serialBadge = isDC ? (isEn ? "🏛️ DC Office" : "🏛️ ডিসি অফিস") : `#${String(idx + 1).padStart(2, '0')}`;
         const cardAction = isDC ? "openDCOfficeModal()" : `openTouristModal('${s.id}')`;
@@ -674,7 +668,7 @@ function renderTouristSpots(category = 'all') {
 
         return `
             <div onclick="${cardAction}" role="button" tabindex="0" class="bg-white dark:bg-slate-900 rounded-2xl overflow-hidden border ${isDC ? 'border-emerald-500/80 dark:border-emerald-600/80 ring-1 ring-emerald-500/20' : 'border-slate-200/90 dark:border-slate-800 hover:border-emerald-500/60'} shadow-sm hover:shadow-lg transition-all duration-300 flex flex-col group cursor-pointer active:scale-[0.98] select-none touch-manipulation">
-                <div class="relative h-36 sm:h-40 bg-slate-200 dark:bg-slate-800 overflow-hidden">
+                <div class="relative h-28 sm:h-32 bg-slate-200 dark:bg-slate-800 overflow-hidden">
                     <img src="${s.image}" alt="${name}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" decoding="async" onerror="this.onerror=null; this.src='images/mohera_palace.jpg';">
                     <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/25 to-transparent"></div>
                     
@@ -683,35 +677,25 @@ function renderTouristSpots(category = 'all') {
                         <span class="px-2 py-0.5 rounded-md text-[10px] font-black bg-slate-900/80 text-emerald-400 border border-emerald-500/40 backdrop-blur-md shadow-xs">
                             ${serialBadge}
                         </span>
-                        <span class="text-[9px] font-bold uppercase tracking-wider bg-emerald-600/95 text-white px-2 py-0.5 rounded shadow-xs backdrop-blur-sm">
+                        <span class="hidden sm:inline text-[9px] font-bold uppercase tracking-wider bg-emerald-600/95 text-white px-2 py-0.5 rounded shadow-xs backdrop-blur-sm">
                             ${cat}
                         </span>
                     </div>
 
                     <div class="absolute bottom-2.5 left-3 right-3">
-                        <h3 class="font-bold text-base text-white leading-snug drop-shadow-sm">${name}</h3>
+                        <h3 class="font-bold text-sm text-white leading-snug line-clamp-2 drop-shadow-sm">${name}</h3>
                     </div>
                 </div>
 
-                <div class="p-3.5 sm:p-4 flex-1 flex flex-col justify-between">
+                <div class="p-3 flex-1 flex flex-col justify-between">
                     <div>
                         <div class="flex items-center gap-1.5 text-[11px] text-slate-500 dark:text-slate-400 mb-1.5">
                             <i data-lucide="map-pin" class="w-3 h-3 text-emerald-600 shrink-0"></i>
                             <span class="line-clamp-1">${location}</span>
                         </div>
-                        <p class="text-[11px] sm:text-xs text-slate-600 dark:text-slate-300 leading-relaxed mb-2.5 line-clamp-2">
+                        <p class="hidden sm:block text-xs text-slate-600 dark:text-slate-300 leading-relaxed mb-2.5 line-clamp-2">
                             ${summary}
                         </p>
-                        <div class="grid grid-cols-2 gap-1.5 text-[10px] bg-slate-50 dark:bg-slate-800/60 p-2 rounded-xl border border-slate-100 dark:border-slate-800 mb-3">
-                            <div class="pr-1">
-                                <span class="text-slate-400 block text-[9px] uppercase tracking-wider">${labelFee}</span>
-                                <span class="font-bold text-slate-700 dark:text-slate-200 line-clamp-1 text-[11px]">${fee}</span>
-                            </div>
-                            <div class="pl-1 border-l border-slate-200/60 dark:border-slate-700/60">
-                                <span class="text-slate-400 block text-[9px] uppercase tracking-wider">${labelTime}</span>
-                                <span class="font-semibold text-slate-700 dark:text-slate-200 line-clamp-1 text-[11px]">${time}</span>
-                            </div>
-                        </div>
                     </div>
 
                     <div class="flex items-center gap-1.5 pt-2 border-t border-slate-100 dark:border-slate-800">
