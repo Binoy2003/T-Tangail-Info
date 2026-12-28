@@ -3,7 +3,7 @@
 const { readFileSync, writeFileSync } = require("fs");
 const { icons } = require("lucide/dist/umd/lucide.min.js");
 
-const sources = ["index.html", "app.js", "bot.js", "chat.js", "data.js", "motion.js"];
+const sources = ["index.html", "app.js", "bot.js", "search.js", "chat.js", "data.js", "motion.js"];
 const words = new Set(sources.flatMap(file => readFileSync(file, "utf8").match(/[a-z][a-z0-9]*(?:-[a-z0-9]+)*/g)));
 const kebab = name => name.replace(/([a-z])([A-Z0-9])/g, "$1-$2").replace(/([0-9])([A-Z])/g, "$1-$2").replace(/([A-Z])([A-Z][a-z])/g, "$1-$2").toLowerCase();
 

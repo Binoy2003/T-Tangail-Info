@@ -295,6 +295,17 @@ html:has(#detail-modal:not(.hidden)) {
 }
 @keyframes unionIn { from { opacity: 0; transform: perspective(600px) rotateX(-35deg) translateY(12px); } }
 
+/* The card a search result points at */
+.is-found { animation: found 0.9s ease-in-out 4 !important; }
+@keyframes found {
+    0%, 100% { outline: 3px solid rgba(245, 158, 11, 0); outline-offset: 0; }
+    50% { outline: 3px solid #f59e0b; outline-offset: 4px; }
+}
+/* Without motion the card keeps a plain outline instead */
+@media (prefers-reduced-motion: reduce) {
+    .is-found { outline: 3px solid #f59e0b; outline-offset: 3px; }
+}
+
 /* Education entry banner */
 .edu-banner {
     background: radial-gradient(circle at 85% 0%, rgba(251, 191, 36, 0.35), transparent 45%), linear-gradient(120deg, #065f46, #0f766e 60%, #155e75);

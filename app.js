@@ -68,6 +68,7 @@ const TRANSLATIONS = {
         hero_title: 'ঐতিহ্যের টাঙ্গাইল জেলার সকল তথ্য<br>এখন <span class="gradient-text-green">T-Tangail Info</span>-তে এক ক্লিকে!',
         hero_subtitle: "১২টি উপজেলা, দর্শনীয় স্থান, জিআই পণ্য, শিক্ষা প্রতিষ্ঠান, চাকরির খবর, জেলা প্রশাসন ও জরুরি সেবা। টাঙ্গাইলের দরকারি তথ্য বাংলা ও ইংরেজিতে, এক জায়গায়।",
         search_placeholder: "যেকোনো তথ্য খুঁজুন (যেমন: চমচম, মহেরা জমিদার বাড়ি, অ্যাম্বুলেন্স, সদর উপজেলা)...",
+        search_btn: "খুঁজুন",
         search_popular_label: "জনপ্রিয় অনুসন্ধান:",
         chip_chomchom: "🍬 পোড়াবাড়ির চমচম",
         chip_joykali: "🏪 জয়কালী মিষ্টান্ন",
@@ -225,6 +226,7 @@ const TRANSLATIONS = {
         hero_title: 'All Information of Historic Tangail District<br>Now in <span class="gradient-text-green">T-Tangail Info</span> in One Click!',
         hero_subtitle: "12 upazilas, tourist attractions, GI products, education, job news, district administration and emergency services. Essential information about Tangail in Bangla and English, all in one place.",
         search_placeholder: "Search anything (e.g., Chomchom, Mohera Zamindar Bari, Ambulance, Sadar Upazila)...",
+        search_btn: "Search",
         search_popular_label: "Popular Searches:",
         chip_chomchom: "🍬 Porabari Chomchom",
         chip_joykali: "🏪 Joykali Sweets",
@@ -984,247 +986,6 @@ function renderMediaLinks() {
 }
 
 // ==========================================
-// 6. GLOBAL UNIFIED SEARCH & AUTOCOMPLETE
-// ==========================================
-function setupSearch() {
-    const input = document.getElementById("global-search-input");
-    const dropdown = document.getElementById("search-results-dropdown");
-    const clearBtn = document.getElementById("clear-search-btn");
-
-    if (!input || !dropdown) return;
-
-    input.addEventListener("input", (e) => {
-        const query = e.target.value.trim().toLowerCase();
-        if (query.length === 0) {
-            dropdown.classList.add("hidden");
-            clearBtn?.classList.add("hidden");
-            return;
-        }
-
-        clearBtn?.classList.remove("hidden");
-        const results = executeSearch(query);
-        renderSearchResults(results, dropdown);
-    });
-
-    clearBtn?.addEventListener("click", () => {
-        input.value = "";
-        dropdown.classList.add("hidden");
-        clearBtn.classList.add("hidden");
-        input.focus();
-    });
-
-    document.addEventListener("click", (e) => {
-        if (!input.contains(e.target) && !dropdown.contains(e.target)) {
-            dropdown.classList.add("hidden");
-        }
-    });
-}
-
-function quickSearch(term) {
-    const input = document.getElementById("global-search-input");
-    if (!input) return;
-    input.value = term;
-    input.dispatchEvent(new Event('input'));
-    input.focus();
-}
-
-function executeSearch(query) {
-    const exact = findMatches(query);
-    const words = query.split(/\s+/).filter(Boolean);
-    if (exact.length > 0 || words.length < 2) return exact;
-
-    // No phrase match: keep items that match every word separately
-    const perWord = words.map(word => findMatches(word));
-    return perWord[0].filter(item =>
-        perWord.every(list => list.some(other => other.type === item.type && other.title === item.title))
-    );
-}
-
-function findMatches(query) {
-    const results = [];
-    const isEn = (currentLang === "en");
-
-    // Search Upazilas
-    TANGAIL_DATA.upazilas.forEach(u => {
-        if (
-            u.name.toLowerCase().includes(query) || 
-            u.enName.toLowerCase().includes(query) || 
-            u.unionNames.some(names => names.some(name => name.toLowerCase().includes(query))) ||
-            (u.highlights && u.highlights.toLowerCase().includes(query)) ||
-            (u.enHighlights && u.enHighlights.toLowerCase().includes(query))
-        ) {
-            results.push({
-                type: isEn ? "Upazila" : "উপজেলা",
-                title: isEn ? u.enName : u.name,
-                subtitle: (isEn ? u.name : u.enName) + " • " + (isEn ? u.enArea : u.area),
-                action: () => openUpazilaModal(u.id)
-            });
-        }
-    });
-
-    // Search Tourist Spots
-    TANGAIL_DATA.touristSpots.forEach(s => {
-        if (
-            s.name.toLowerCase().includes(query) || 
-            (s.enName && s.enName.toLowerCase().includes(query)) ||
-            s.location.toLowerCase().includes(query) || 
-            (s.enLocation && s.enLocation.toLowerCase().includes(query)) ||
-            s.category.toLowerCase().includes(query) || 
-            (s.enCategory && s.enCategory.toLowerCase().includes(query)) ||
-            s.summary.toLowerCase().includes(query) ||
-            (s.enSummary && s.enSummary.toLowerCase().includes(query))
-        ) {
-            results.push({
-                type: isEn ? "Tourist Spot" : "দর্শনীয় স্থান",
-                title: isEn ? (s.enName || s.name) : s.name,
-                subtitle: (isEn ? (s.enLocation || s.location) : s.location) + " (" + (isEn ? (s.enCategory || s.category) : s.category) + ")",
-                action: () => openTouristModal(s.id)
-            });
-        }
-    });
-
-    // Search Heritage & GI
-    TANGAIL_DATA.giAndHeritages.forEach(h => {
-        if (
-            h.title.toLowerCase().includes(query) || 
-            (h.enTitle && h.enTitle.toLowerCase().includes(query)) ||
-            h.shortDesc.toLowerCase().includes(query) || 
-            (h.enShortDesc && h.enShortDesc.toLowerCase().includes(query)) ||
-            h.tag.toLowerCase().includes(query) ||
-            (h.enTag && h.enTag.toLowerCase().includes(query))
-        ) {
-            results.push({
-                type: isEn ? "Heritage & GI" : "ঐতিহ্য ও জিআই",
-                title: isEn ? (h.enTitle || h.title) : h.title,
-                subtitle: isEn ? (h.enTag || h.tag) : h.tag,
-                action: () => openHeritageModal(h.id)
-            });
-        }
-    });
-
-    // Search Sweets & Confectioneries
-    if (TANGAIL_DATA.famousSweets) {
-        TANGAIL_DATA.famousSweets.forEach(shop => {
-            if (
-                shop.name.toLowerCase().includes(query) || 
-                (shop.enName && shop.enName.toLowerCase().includes(query)) ||
-                shop.location.toLowerCase().includes(query) || 
-                (shop.enLocation && shop.enLocation.toLowerCase().includes(query)) ||
-                shop.speciality.toLowerCase().includes(query) || 
-                (shop.enSpeciality && shop.enSpeciality.toLowerCase().includes(query)) ||
-                shop.famousItems.some(i => i.toLowerCase().includes(query)) ||
-                (shop.enFamousItems && shop.enFamousItems.some(i => i.toLowerCase().includes(query)))
-            ) {
-                results.push({
-                    type: isEn ? "Sweet & Chomchom" : "মিষ্টান্ন ও চমচম",
-                    title: isEn ? (shop.enName || shop.name) : shop.name,
-                    subtitle: (isEn ? (shop.enLocation || shop.location) : shop.location) + " • " + (isEn ? (shop.enPriceRange || shop.priceRange) : shop.priceRange),
-                    action: () => openSweetModal(shop.id)
-                });
-            }
-        });
-    }
-
-
-    // Search Emergency
-    TANGAIL_DATA.emergencyServices.forEach(cat => {
-        cat.items.forEach(item => {
-            if (
-                item.title.toLowerCase().includes(query) || 
-                (item.enTitle && item.enTitle.toLowerCase().includes(query)) ||
-                item.number.includes(query) || 
-                item.desc.toLowerCase().includes(query) ||
-                (item.enDesc && item.enDesc.toLowerCase().includes(query))
-            ) {
-                results.push({
-                    type: isEn ? "Emergency Service" : "জরুরি সেবা",
-                    title: isEn ? (item.enTitle || item.title) : item.title,
-                    subtitle: item.number + " (" + (isEn ? (item.enDesc || item.desc) : item.desc) + ")",
-                    action: () => {
-                        if (item.link) window.open(item.link, "_blank", "noopener");
-                        else window.location.href = `tel:${item.tel || item.number}`;
-                    }
-                });
-            }
-        });
-    });
-
-    // Search social media and news links
-    Object.values(TANGAIL_DATA.mediaLinks).flat().forEach(m => {
-        if ([m.name, m.enName, m.note, m.enNote].some(text => text.toLowerCase().includes(query))) {
-            results.push({
-                type: isEn ? "Media" : "যোগাযোগ মাধ্যম",
-                title: isEn ? m.enName : m.name,
-                subtitle: isEn ? m.enNote : m.note,
-                action: () => window.open(m.link, "_blank", "noopener")
-            });
-        }
-    });
-
-    // Demographics Match
-    if (query.includes("জনসংখ্যা") || query.includes("শুমারি") || query.includes("ছেলে") || query.includes("মেয়ে") || query.includes("হিন্দু") || query.includes("মুসলিম") || query.includes("শিক্ষার হার") || query.includes("census") || query.includes("population") || query.includes("demographic")) {
-        results.push({
-            type: isEn ? "Census 2022" : "জনশুমারি ২০২২",
-            title: isEn ? "Tangail District Census & Demographics (BBS)" : "টাঙ্গাইল জেলা সম্পূর্ণ জনমিতি ও পরিসংখ্যান (BBS)",
-            subtitle: isEn ? "4,037,016 People • Male 48.40% • Female 51.59% • Muslim 88.22% • Hindu 10.75%" : "৪০,৩৭,০১৬ জন • ছেলে ৪৮.৪০% • মেয়ে ৫১.৫৯% • মুসলিম ৮৮.২২% • হিন্দু ১০.৭৫%",
-            action: () => openDemographicsModal()
-        });
-    }
-
-    // Map & Boundaries Match
-    if (query.includes("ম্যাপ") || query.includes("মানচিত্র") || query.includes("map") || query.includes("সীমানা") || query.includes("boundary") || query.includes("আয়তন") || query.includes("area") || query.includes("river")) {
-        results.push({
-            type: isEn ? "District Map" : "মানচিত্র ও সীমানা",
-            title: isEn ? "Full Geographic Map & Boundaries of Tangail" : "টাঙ্গাইল জেলার সম্পূর্ণ মানচিত্র ও ভৌগোলিক চতুর্সীমা",
-            subtitle: isEn ? "Interactive Google Maps • 3,414.35 sq km • Jamuna River" : "ইন্টারেক্টিভ গুগল ম্যাপ • ৩,৪১৪.৩৫ বর্গ কিমি • যমুনা নদী ও নদী বিধৌত জনপদ",
-            action: () => openTangailMapModal()
-        });
-    }
-
-    return results;
-}
-
-function renderSearchResults(results, dropdown) {
-    const isEn = (currentLang === "en");
-    if (results.length === 0) {
-        dropdown.innerHTML = `
-            <div class="p-6 text-center text-slate-500 dark:text-slate-400 text-sm">
-                <i data-lucide="search-x" class="w-8 h-8 mx-auto mb-2 opacity-50"></i>
-                <p>${isEn ? "No information found. Try different keywords or ask T-Tangail Info below." : "কোনো তথ্য পাওয়া যায়নি। অন্য শব্দ লিখে চেষ্টা করুন বা নিচে T-Tangail Infoকে প্রশ্ন করুন।"}</p>
-            </div>
-        `;
-        dropdown.classList.remove("hidden");
-        lucide.createIcons();
-        return;
-    }
-
-    dropdown.innerHTML = results.slice(0, 8).map((item, index) => `
-        <div onclick="handleSearchSelect(${index})" class="p-3.5 hover:bg-slate-50 dark:hover:bg-slate-800/80 cursor-pointer transition flex items-center justify-between group">
-            <div>
-                <span class="text-[11px] font-bold uppercase tracking-wider text-emerald-600 dark:text-emerald-400 bg-emerald-50 dark:bg-emerald-950/60 px-2 py-0.5 rounded mr-1">
-                    ${item.type}
-                </span>
-                <span class="font-semibold text-sm text-slate-900 dark:text-white group-hover:text-emerald-600 transition">${item.title}</span>
-                <p class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">${item.subtitle}</p>
-            </div>
-            <i data-lucide="chevron-right" class="w-4 h-4 text-slate-400 group-hover:text-emerald-500 group-hover:translate-x-1 transition-all"></i>
-        </div>
-    `).join('');
-
-    dropdown.classList.remove("hidden");
-    window._lastSearchResults = results;
-    lucide.createIcons();
-}
-
-function handleSearchSelect(index) {
-    const item = window._lastSearchResults[index];
-    if (item && item.action) {
-        document.getElementById("search-results-dropdown").classList.add("hidden");
-        item.action();
-    }
-}
-
-// ==========================================
 // 7. T-TANGAIL INFO CHAT ENGINE (100% BILINGUAL)
 // ==========================================
 function sendSmartPrompt(promptBn, promptEn) {
@@ -1726,9 +1487,9 @@ function openUpazilaModal(id, showUnions = false) {
         ...TANGAIL_DATA.temples.filter(t => inUpazila(t) && !listed.has(t.id)).map(t => ({ name: isEn ? t.enName : t.name, map: t.mapQuery }))
     ];
     const digits = n => isEn ? String(n) : String(n).replace(/\d/g, d => "০১২৩৪৫৬৭৮৯"[d]);
-    const nameList = (title, names, kind) => `
+    const nameList = (title, names, kind, id) => `
         <h4 class="text-xs font-bold text-emerald-800 dark:text-emerald-300 mt-3 mb-2">${title}</h4>
-        ${names.length ? `<ol class="grid grid-cols-2 sm:grid-cols-3 gap-2">${names.map(([bnName, enName], i) => `
+        ${names.length ? `<ol data-list="${id}" class="grid grid-cols-2 sm:grid-cols-3 gap-2">${names.map(([bnName, enName], i) => `
             <li><a href="${mapUrl(`${enName} ${kind}, ${u.enName}, Tangail`)}" target="_blank" rel="noopener" class="glass-tile flex items-center gap-2 h-full min-h-[44px] px-2.5 py-1.5 rounded-xl text-sm font-semibold text-slate-800 dark:text-slate-100 hover:text-emerald-700 dark:hover:text-emerald-300 transition-colors">
                 <span class="w-6 h-6 shrink-0 rounded-full bg-emerald-100 dark:bg-emerald-900/70 text-emerald-800 dark:text-emerald-200 text-xs flex items-center justify-center">${digits(i + 1)}</span>
                 <span class="min-w-0 break-words">${isEn ? enName : bnName}</span></a></li>`).join("")}</ol>`
@@ -1765,8 +1526,8 @@ function openUpazilaModal(id, showUnions = false) {
                 <i data-lucide="chevron-down" class="union-arrow w-5 h-5 text-emerald-700 dark:text-emerald-300 shrink-0"></i>
             </summary>
             <div class="px-3.5 pb-4">
-                ${nameList(isEn ? `Municipalities: ${u.municipalityNames.length}` : `পৌরসভা: ${digits(u.municipalityNames.length)}টি`, u.municipalityNames, "Municipality")}
-                ${nameList(isEn ? `Unions: ${u.unionNames.length}` : `ইউনিয়ন: ${digits(u.unionNames.length)}টি`, u.unionNames, "Union")}
+                ${nameList(isEn ? `Municipalities: ${u.municipalityNames.length}` : `পৌরসভা: ${digits(u.municipalityNames.length)}টি`, u.municipalityNames, "Municipality", "municipalities")}
+                ${nameList(isEn ? `Unions: ${u.unionNames.length}` : `ইউনিয়ন: ${digits(u.unionNames.length)}টি`, u.unionNames, "Union", "unions")}
             </div>
         </details>
 
