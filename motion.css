@@ -46,16 +46,14 @@ h2.m-head.m-wait::after { scale: 0 1; transition: none; }
 }
 /* Picture logos keep a light plate in dark mode too, so dark drawings stay visible */
 .m-picture, .dark .m-picture { background: linear-gradient(135deg, #fff, #ecfdf5); border-color: rgba(255, 255, 255, 0.9); }
-.m-picture { top: 1.1rem; width: 3.4rem; height: 3.4rem; }
-.m-picture > img { width: 82%; height: 82%; object-fit: contain; transform: translateZ(8px); }
-#tourist .m-picture { top: 0.9rem; width: 4.5rem; height: 4.5rem; }
+.m-picture { top: 1.1rem; }
+.m-picture > img { width: 78%; height: 78%; object-fit: contain; transform: translateZ(8px); }
 #tourist .m-picture > img, #bot-section .m-picture > img { width: 100%; height: 100%; object-fit: cover; border-radius: inherit; }
 #administration .m-picture, #bot-section .m-picture { border-radius: 50%; }
 #administration .m-picture > img { width: 94%; height: 94%; }
 @media (min-width: 1024px) {
     .m-token { top: 2rem; right: max(2rem, calc(50% - 38rem)); width: 5rem; height: 5rem; font-size: 2.4rem; }
-    .m-picture { top: 1.5rem; width: 6.5rem; height: 6.5rem; }
-    #tourist .m-picture { top: 1rem; width: 8.5rem; height: 8.5rem; }
+    .m-picture { top: 2rem; }
 }
 @media print {
     .m-depth { display: none; }
