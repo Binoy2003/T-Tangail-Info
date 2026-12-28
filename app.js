@@ -1030,7 +1030,7 @@ function showTypingIndicator() {
     div.className = "flex items-center gap-3";
     div.innerHTML = `
         <div class="w-8 h-8 rounded-full bg-emerald-100 dark:bg-emerald-900 text-emerald-700 dark:text-emerald-300 flex items-center justify-center text-sm shrink-0">
-            <img src="images/logos/assistant.webp" alt="" width="96" height="96" decoding="async" class="w-full h-full rounded-full object-cover">
+            <img src="images/logos/assistant.webp" alt="" width="32" height="32" decoding="async" class="w-full h-full rounded-full object-cover">
         </div>
         <div class="bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-2xl p-3 text-xs text-slate-400 flex items-center gap-1.5 shadow-sm">
             <span class="w-2 h-2 rounded-full bg-emerald-500 animate-bounce"></span>
@@ -1057,7 +1057,7 @@ function clearChatHistory() {
     chatContainer.innerHTML = `
         <div class="flex items-start gap-3">
             <div class="w-8 h-8 rounded-full bg-emerald-100 dark:bg-emerald-900 text-emerald-700 dark:text-emerald-300 flex items-center justify-center text-sm shrink-0">
-                <img src="images/logos/assistant.webp" alt="" width="96" height="96" decoding="async" class="w-full h-full rounded-full object-cover">
+                <img src="images/logos/assistant.webp" alt="" width="32" height="32" decoding="async" class="w-full h-full rounded-full object-cover">
             </div>
             <div class="bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-2xl rounded-tl-sm p-4 text-sm text-slate-800 dark:text-slate-100 shadow-sm max-w-[85%]">
                 <p class="font-semibold text-emerald-700 dark:text-emerald-400 mb-1">${isEn ? "Chat history reset!" : "চ্যাট হিস্ট্রি রিসেট করা হয়েছে!"}</p>

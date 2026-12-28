@@ -146,7 +146,7 @@ function createBotBubble() {
     const row = document.createElement("div");
     row.className = "flex items-start gap-3";
     row.innerHTML = `
-        <div class="w-8 h-8 rounded-full bg-emerald-100 dark:bg-emerald-900 text-emerald-700 dark:text-emerald-300 flex items-center justify-center text-sm shrink-0"><img src="images/logos/assistant.webp" alt="" width="96" height="96" decoding="async" class="w-full h-full rounded-full object-cover"></div>
+        <div class="w-8 h-8 rounded-full bg-emerald-100 dark:bg-emerald-900 text-emerald-700 dark:text-emerald-300 flex items-center justify-center text-sm shrink-0"><img src="images/logos/assistant.webp" alt="" width="32" height="32" decoding="async" class="w-full h-full rounded-full object-cover"></div>
         <div class="min-w-0 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-2xl rounded-tl-sm p-4 text-sm text-slate-800 dark:text-slate-100 shadow-sm max-w-[85%]">
             <div class="chat-text leading-relaxed space-y-2 break-words"></div>
         </div>`;
