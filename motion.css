@@ -111,8 +111,11 @@ h2.m-head.m-wait::after { scale: 0 1; transition: none; }
 /* Blurring what is behind is the heaviest effect on a phone, so there these stay plain */
 @media (max-width: 767px) {
     header.sticky, .glass-stat-card, #heritage-grid *, #tourist-grid * { backdrop-filter: none !important; -webkit-backdrop-filter: none !important; }
-    header.sticky { background-color: rgba(255, 255, 255, 0.97); }
-    .dark header.sticky { background-color: rgba(15, 23, 42, 0.97); }
+}
+/* Phones and tablets: a solid header, which iOS Safari extends up behind the clock and camera */
+@media (max-width: 767px), (pointer: coarse) {
+    header.sticky { background-color: #fff; backdrop-filter: none; -webkit-backdrop-filter: none; }
+    .dark header.sticky { background-color: #0f172a; }
 }
 
 /* Buttons and small links answer a hover or a press */
