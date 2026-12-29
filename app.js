@@ -2708,7 +2708,7 @@ function setupModalClosing() {
 
 // Marks the page once the top banner has scrolled away (see .is-scrolled in style.css)
 function setupScrollEdges() {
-    const banner = document.getElementById("top-banner");
+    const banner = document.getElementById("site-strip");
     if (!banner || !("IntersectionObserver" in window)) return;
     new IntersectionObserver(([entry]) => {
         document.documentElement.classList.toggle("is-scrolled", !entry.isIntersecting);
