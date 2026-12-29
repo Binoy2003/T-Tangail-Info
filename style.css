@@ -375,6 +375,20 @@ body::before {
     padding-right: max(1rem, var(--safe-right));
 }
 header.sticky { top: var(--safe-top); }
+/* Scrolled past the banner: the header also covers the strip above it, so no text shows beside the camera */
+.is-scrolled header.sticky::before {
+    content: "";
+    position: absolute;
+    inset: auto 0 100%;
+    height: 8rem;
+    background: inherit;
+    pointer-events: none;
+}
+/* What shows when the page is pulled past its ends: banner green on top, footer colour below */
+@media screen {
+    html { background-color: #047857; }
+    html.is-scrolled { background-color: #0f172a; overscroll-behavior-y: none; }
+}
 @media (max-width: 359px) {
     #top-banner [data-i18n="top_badge"] { display: none; }
     #top-banner [data-i18n="top_slogan"] { font-size: 0.6875rem; }

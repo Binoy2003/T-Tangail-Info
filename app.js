@@ -335,6 +335,7 @@ document.addEventListener("DOMContentLoaded", () => {
     setupChatBot();
     setupMobileMenu();
     setupModalClosing();
+    setupScrollEdges();
     setupChatButton();
     loadJobs();
     lucide.createIcons();
@@ -2703,6 +2704,15 @@ function setupModalClosing() {
     document.addEventListener("keydown", (e) => {
         if (e.key === "Escape" && !modal?.classList.contains("hidden")) closeDetailModal();
     });
+}
+
+// Marks the page once the top banner has scrolled away (see .is-scrolled in style.css)
+function setupScrollEdges() {
+    const banner = document.getElementById("top-banner");
+    if (!banner || !("IntersectionObserver" in window)) return;
+    new IntersectionObserver(([entry]) => {
+        document.documentElement.classList.toggle("is-scrolled", !entry.isIntersecting);
+    }).observe(banner);
 }
 
 // The floating chat button steps aside for the chat itself and, on phones, for the main search
