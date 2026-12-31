@@ -4,10 +4,10 @@
     --slate-50: 240 244 239; --slate-100: 230 236 230; --slate-200: 213 223 215; --slate-300: 208 220 211; --slate-400: 169 187 175; --slate-500: 64 86 75; --slate-600: 42 64 53; --slate-700: 27 51 40; --slate-800: 18 56 42; --slate-900: 7 45 32; --slate-950: 0 31 21;
     --orange-400: 255 127 77; --sand-300: 234 194 103; --sand-400: 223 171 66;
 }
-/* Dark mode is a neutral ash: #727272 behind, darker ash for cards, near-white text, orange as the only accent */
+/* Dark mode is the same forest green, softened and lighter, with near-white text */
 .dark {
-    --green-50: 242 242 242; --green-100: 230 230 230; --green-200: 244 244 244; --green-300: 250 250 250; --green-400: 250 250 250; --green-500: 107 107 107; --green-600: 58 58 58; --green-700: 48 48 48; --green-800: 39 39 39; --green-900: 58 58 58; --green-950: 54 54 54;
-    --slate-50: 244 244 244; --slate-100: 252 252 252; --slate-200: 244 244 244; --slate-300: 252 252 252; --slate-400: 250 250 250; --slate-500: 250 250 250; --slate-600: 122 122 122; --slate-700: 84 84 84; --slate-800: 74 74 74; --slate-900: 95 95 95; --slate-950: 114 114 114;
+    --green-50: 237 244 239; --green-100: 219 233 224; --green-200: 217 240 227; --green-300: 205 239 220; --green-400: 192 236 211; --green-500: 40 122 86; --green-600: 29 107 75; --green-700: 23 89 62; --green-800: 20 76 54; --green-900: 34 87 63; --green-950: 30 75 56;
+    --slate-50: 240 244 239; --slate-100: 243 248 245; --slate-200: 230 239 233; --slate-300: 230 240 234; --slate-400: 219 233 225; --slate-500: 219 233 225; --slate-600: 106 145 129; --slate-700: 79 117 102; --slate-800: 66 104 87; --slate-900: 56 90 75; --slate-950: 47 77 64;
     --orange-400: 255 212 193; --sand-300: 250 226 172; --sand-400: 248 220 158;
 }
 
@@ -84,14 +84,14 @@ button, a, input, select {
     background: #e6ece6;
 }
 .dark ::-webkit-scrollbar-track {
-    background: #4a4a4a;
+    background: #426857;
 }
 ::-webkit-scrollbar-thumb {
     background: #b9c8bd;
     border-radius: 4px;
 }
 .dark ::-webkit-scrollbar-thumb {
-    background: #a3a3a3;
+    background: #8fb3a4;
 }
 ::-webkit-scrollbar-thumb:hover {
     background: #8fa396;
@@ -249,8 +249,8 @@ button, a, input, select {
     box-shadow: 0 0 0 1px rgba(7, 45, 32, 0.06), 0 6px 20px -10px rgba(7, 45, 32, 0.25), inset 0 1px 0 rgba(255, 255, 255, 0.9);
 }
 .dark .glass-tile {
-    background: #4a4a4a;
-    border-color: #666;
+    background: #426857;
+    border-color: #5f8575;
     box-shadow: 0 6px 20px -10px rgba(0, 0, 0, 0.6), inset 0 1px 0 rgba(255, 255, 255, 0.06);
 }
 .glass-modal {
@@ -261,8 +261,8 @@ button, a, input, select {
     overscroll-behavior: contain;
 }
 .dark .glass-modal {
-    background: #5a5a5a;
-    border-color: #7d7d7d;
+    background: #345445;
+    border-color: #7ba292;
 }
 /* The page behind an open modal stays still */
 html:has(#detail-modal:not(.hidden)) {
@@ -322,8 +322,8 @@ html:has(#detail-modal:not(.hidden)) {
 .union-btn[aria-expanded="true"] .union-arrow { transform: rotate(180deg); }
 .dark .union-btn[aria-expanded="true"] { border-color: #ffb89a; box-shadow: 0 0 0 2px #ffb89a; }
 #village-panel { background: rgba(209, 240, 224, 0.75); border: 1px solid rgba(11, 122, 83, 0.35); }
-.dark #village-panel { background: #383838; border-color: #7d7d7d; }
-.dark .village-link { border-bottom-color: #595959; }
+.dark #village-panel { background: #2b4a3d; border-color: #7ba292; }
+.dark .village-link { border-bottom-color: #4c7060; }
 .village-link { border-bottom: 1px solid rgba(11, 122, 83, 0.16); }
 
 /* Popular searches: a tap fills the search box, then the search button shows where to press */
@@ -331,7 +331,7 @@ html:has(#detail-modal:not(.hidden)) {
 .search-chip-small { min-height: 34px; padding: 4px 11px; font-size: 12px; }
 .search-chip:hover, .search-chip[aria-pressed="true"] { border-color: #0b7a53; color: #0b6646; }
 .search-chip[aria-pressed="true"] { box-shadow: 0 0 0 1px #0b7a53; }
-.dark .search-chip { background: #4a4a4a; border-color: #8a8a8a; color: #fff; }
+.dark .search-chip { background: #426857; border-color: #7ba292; color: #fff; }
 .dark .search-chip:hover, .dark .search-chip[aria-pressed="true"] { border-color: #ffb89a; color: #ffd2bf; }
 .search-ready { animation: searchReady 0.7s ease-in-out 2; }
 @keyframes searchReady { 50% { transform: scale(1.1); box-shadow: 0 0 0 6px rgba(250, 84, 28, 0.25); } }
@@ -462,36 +462,36 @@ footer { padding-bottom: calc(2rem + var(--safe-bottom)); }
 
 /* Colour details of the green, off-white and orange palette (the palette itself is in tailwind.config.js) */
 .gradient-text-green { background: none; -webkit-text-fill-color: currentColor; color: #dd3f0b; }
-.dark .gradient-text-green { color: #ffcdb8; }
+.dark .gradient-text-green { color: #ffa27b; }
 #home [data-i18n^="stat_"][data-i18n$="_num"] { color: #d63c0a; font-size: clamp(1.625rem, 1.3rem + 1.4vw, 2.375rem); line-height: 1.2; font-weight: 800; }
 .dark #home [data-i18n^="stat_"][data-i18n$="_num"] { color: #ffb08c; }
 html:not(.dark) section .text-slate-400 { color: #4a6055; }
 footer :is(.text-slate-500, .text-slate-600) { color: #a9bbaf; }
-.dark :is(.text-emerald-500, .text-emerald-600, .text-emerald-700, .text-teal-600):not([class*="dark:text"]) { color: #fafafa; }
+.dark :is(.text-emerald-500, .text-emerald-600, .text-emerald-700, .text-teal-600):not([class*="dark:text"]) { color: #c0ecd3; }
 .dark :is(.text-amber-500, .text-amber-600, .text-orange-500):not([class*="dark:text"]) { color: #ffb89a; }
 .font-mono { font-variant-numeric: tabular-nums; }
 ::selection { background: #fa541c; color: #fff; }
 html:not(.dark) ::placeholder { color: #566c60; opacity: 1; }
-.dark ::placeholder { color: #e4e4e4; opacity: 1; }
+.dark ::placeholder { color: #dbe9e1; opacity: 1; }
 /* Orange buttons keep the full orange in dark mode */
 .dark .bg-amber-400 { background-color: #ff7f4d; }
 .dark .bg-amber-400:hover { background-color: #ffa27b; }
-/* Ash dark mode: flat surfaces, so every line of text keeps the same clear contrast */
+/* Dark mode: flat surfaces, so every line of text keeps the same clear contrast */
 .dark section[id] { background-image: none; background-color: rgb(var(--slate-950)); }
-.dark section[id]:nth-of-type(even) { background-color: #6a6a6a; }
-.dark .edu-banner { background: #3a3a3a; border-color: #8a8a8a; }
-.dark footer { background-color: #454545; }
-.dark footer :is(.text-slate-500, .text-slate-600) { color: #ececec; }
-.dark .text-slate-950 { color: #1f1f1f; }
+.dark section[id]:nth-of-type(even) { background-color: #345445; }
+.dark footer { background-color: #264236; }
+.dark footer :is(.text-slate-500, .text-slate-600) { color: #dbe9e1; }
+.dark .text-slate-950 { color: #00241a; }
 /* White text on orange needs the deeper orange */
 .dark :is(.bg-amber-500, .bg-orange-500).text-white, .dark #detail-modal-box .bg-amber-500 { background-color: #b83a0e; color: #fff; }
 .dark :is(.from-amber-500, .from-orange-500):is(.text-white), .dark .sweet-tab-pill.active { background: linear-gradient(135deg, #cb400f, #a9360d); }
-.dark .jobs-tab { border-color: #a3a3a3; }
+.dark .jobs-tab { border-color: #8fb3a4; }
 .dark .jobs-tab:hover { border-color: #ffc8b0; }
-.dark .jobs-tab[aria-pressed="true"] { background: #2e2e2e; border-color: #2e2e2e; }
+.dark .jobs-tab[aria-pressed="true"] { background: #17382b; border-color: #17382b; }
 .dark :focus-visible { outline-color: #ffc8b0; }
 .dark #detail-modal-box :is(.text-amber-300, .text-purple-300, [class*="text-amber-200/"]) { color: #fff1ea; }
-/* Chart bars and status dots carry no text, so they turn light to stand out on the ash cards */
-.dark :is(.bg-emerald-500, .bg-emerald-600, .bg-teal-500, .bg-teal-600, .bg-blue-500, .bg-blue-600, .bg-sky-500, .bg-indigo-500, .bg-green-500):empty { background-color: #dedede; }
+/* Chart bars and status dots carry no text, so they turn light to stand out on the cards */
+.dark :is(.bg-emerald-500, .bg-emerald-600, .bg-teal-500, .bg-teal-600, .bg-blue-500, .bg-blue-600, .bg-sky-500, .bg-indigo-500, .bg-green-500):empty { background-color: #b9e5cd; }
 .dark .edu-banner { box-shadow: 0 18px 40px -18px rgba(0, 0, 0, 0.6); }
-.dark :is(.from-blue-500, .from-emerald-500, .from-teal-500, .from-emerald-600, .from-teal-600, .from-sky-500, .from-indigo-500):empty { background: #dedede; }
+.dark :is(.from-blue-500, .from-emerald-500, .from-teal-500, .from-emerald-600, .from-teal-600, .from-sky-500, .from-indigo-500):empty { background: #b9e5cd; }
+.dark .bg-amber-400.text-emerald-950, .dark .bg-amber-400 .text-emerald-950, .dark .bg-amber-400 { color: #00241a; }
