@@ -19,6 +19,7 @@ body {
 }
 
 body {
+    font-weight: 500;
     font-family: 'Tangail Sans', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
     -webkit-font-smoothing: antialiased;
     -webkit-tap-highlight-color: transparent;
@@ -427,13 +428,15 @@ footer { padding-bottom: calc(2rem + var(--safe-bottom)); }
 }
 
 /* Colour details of the green, off-white and orange palette (the palette itself is in tailwind.config.js) */
-.gradient-text-green { background: none; -webkit-text-fill-color: currentColor; color: #e8440f; }
+.gradient-text-green { background: none; -webkit-text-fill-color: currentColor; color: #dd3f0b; }
 .dark .gradient-text-green { color: #ff6a35; }
-#home [data-i18n^="stat_"][data-i18n$="_num"] { color: #e8440f; }
+#home [data-i18n^="stat_"][data-i18n$="_num"] { color: #d63c0a; font-size: clamp(1.625rem, 1.3rem + 1.4vw, 2.375rem); line-height: 1.2; font-weight: 800; }
 .dark #home [data-i18n^="stat_"][data-i18n$="_num"] { color: #ff6a35; }
-html:not(.dark) section .text-slate-400 { color: #587064; }
-footer :is(.text-slate-500, .text-slate-600) { color: #8fa396; }
+html:not(.dark) section .text-slate-400 { color: #4a6055; }
+footer :is(.text-slate-500, .text-slate-600) { color: #a9bbaf; }
 .dark :is(.text-emerald-500, .text-emerald-600, .text-emerald-700, .text-teal-600):not([class*="dark:text"]) { color: #5cbb8c; }
 .dark :is(.text-amber-500, .text-amber-600, .text-orange-500):not([class*="dark:text"]) { color: #ff7f4d; }
 .font-mono { font-variant-numeric: tabular-nums; }
 ::selection { background: #fa541c; color: #fff; }
+html:not(.dark) ::placeholder { color: #566c60; opacity: 1; }
+.dark ::placeholder { color: #a9bbaf; opacity: 1; }
