@@ -296,17 +296,36 @@ html:has(#detail-modal:not(.hidden)) {
 .union-list > summary { list-style: none; }
 .union-list > summary::-webkit-details-marker { display: none; }
 .union-arrow { transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1); }
-.union-list[open] .union-arrow { transform: rotate(180deg); }
+.union-list[open] > summary .union-arrow { transform: rotate(180deg); }
 @media (prefers-reduced-motion: no-preference) {
     /* The list unfolds smoothly where the browser supports it, and simply opens elsewhere */
     .union-list { interpolate-size: allow-keywords; }
     .union-list::details-content { height: 0; overflow: clip; transition: height 0.35s cubic-bezier(0.16, 1, 0.3, 1), content-visibility 0.35s allow-discrete; }
     .union-list[open]::details-content { height: auto; }
-    .union-list[open] li { animation: unionIn 0.4s cubic-bezier(0.16, 1, 0.3, 1) backwards; }
+    .union-list[open] li:not(#village-panel li) { animation: unionIn 0.4s cubic-bezier(0.16, 1, 0.3, 1) backwards; }
     .union-list[open] li:nth-child(3n + 2) { animation-delay: 0.05s; }
     .union-list[open] li:nth-child(3n) { animation-delay: 0.1s; }
 }
 @keyframes unionIn { from { opacity: 0; transform: perspective(600px) rotateX(-35deg) translateY(12px); } }
+
+/* Villages under a union */
+.union-btn[aria-expanded="true"] { border-color: #0b7a53; box-shadow: 0 0 0 2px #0b7a53; }
+.union-btn[aria-expanded="true"] .union-arrow { transform: rotate(180deg); }
+.dark .union-btn[aria-expanded="true"] { border-color: #6ee7b7; box-shadow: 0 0 0 2px #6ee7b7; }
+#village-panel { background: rgba(209, 240, 224, 0.75); border: 1px solid rgba(11, 122, 83, 0.35); }
+.dark #village-panel { background: rgba(10, 50, 37, 0.85); border-color: rgba(110, 231, 183, 0.35); }
+.village-link { border-bottom: 1px solid rgba(11, 122, 83, 0.16); }
+
+/* Popular searches: a tap fills the search box, then the search button shows where to press */
+.search-chip { min-height: 38px; padding: 6px 13px; border-radius: 999px; font-size: 13px; font-weight: 600; background: #fff; border: 1px solid #cbd8d1; color: #1f3a30; transition: border-color 0.2s, color 0.2s; }
+.search-chip-small { min-height: 34px; padding: 4px 11px; font-size: 12px; }
+.search-chip:hover, .search-chip[aria-pressed="true"] { border-color: #0b7a53; color: #0b6646; }
+.search-chip[aria-pressed="true"] { box-shadow: 0 0 0 1px #0b7a53; }
+.dark .search-chip { background: rgba(32, 83, 65, 0.85); border-color: rgba(148, 163, 184, 0.35); color: #f0f7f3; }
+.dark .search-chip:hover, .dark .search-chip[aria-pressed="true"] { border-color: #6ee7b7; color: #a7f3d0; }
+.search-ready { animation: searchReady 0.7s ease-in-out 2; }
+@keyframes searchReady { 50% { transform: scale(1.1); box-shadow: 0 0 0 6px rgba(250, 84, 28, 0.25); } }
+@media (prefers-reduced-motion: reduce) { .search-ready { animation: none; } }
 
 /* The card a search result points at */
 .is-found { animation: found 0.9s ease-in-out 4 !important; }
