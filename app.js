@@ -1650,6 +1650,11 @@ window.switchGISweetTab = function(tabName) {
 };
 
 function renderGISweetModalBody() {
+    // Keep the chosen shop in view in the sideways list
+    requestAnimationFrame(() => {
+        const chip = document.querySelector(".sweet-shop-chip.active");
+        if (chip) chip.parentElement.scrollLeft = chip.offsetLeft - chip.parentElement.offsetLeft - 12;
+    });
     const isEn = (currentLang === "en");
     const state = window.currentGISweetState;
     const isSondesh = (state.sweetId === "jamurkir-sondesh");
