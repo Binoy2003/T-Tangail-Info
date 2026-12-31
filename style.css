@@ -240,7 +240,7 @@ button, a, input, select {
     box-shadow: 0 6px 20px -10px rgba(0, 0, 0, 0.6), inset 0 1px 0 rgba(255, 255, 255, 0.06);
 }
 .glass-modal {
-    background: linear-gradient(150deg, rgba(255, 255, 255, 0.92), rgba(236, 253, 245, 0.84));
+    background: linear-gradient(150deg, rgba(255, 255, 255, 0.92), rgba(237, 244, 239, 0.84));
     backdrop-filter: blur(24px) saturate(160%);
     -webkit-backdrop-filter: blur(24px) saturate(160%);
     border: 1px solid rgba(255, 255, 255, 0.7);
@@ -425,3 +425,15 @@ footer { padding-bottom: calc(2rem + var(--safe-bottom)); }
 @media (max-height: 600px) {
     .chat-box { height: max(17rem, calc(100vh - 6rem)); height: max(17rem, calc(100svh - 6rem)); }
 }
+
+/* Colour details of the green, off-white and orange palette (the palette itself is in tailwind.config.js) */
+.gradient-text-green { background: none; -webkit-text-fill-color: currentColor; color: #e8440f; }
+.dark .gradient-text-green { color: #ff6a35; }
+#home [data-i18n^="stat_"][data-i18n$="_num"] { color: #e8440f; }
+.dark #home [data-i18n^="stat_"][data-i18n$="_num"] { color: #ff6a35; }
+html:not(.dark) section .text-slate-400 { color: #587064; }
+footer :is(.text-slate-500, .text-slate-600) { color: #8fa396; }
+.dark :is(.text-emerald-500, .text-emerald-600, .text-emerald-700, .text-teal-600):not([class*="dark:text"]) { color: #5cbb8c; }
+.dark :is(.text-amber-500, .text-amber-600, .text-orange-500):not([class*="dark:text"]) { color: #ff7f4d; }
+.font-mono { font-variant-numeric: tabular-nums; }
+::selection { background: #fa541c; color: #fff; }
