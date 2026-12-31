@@ -447,8 +447,13 @@ function initTheme() {
         sunIcon?.classList.remove("hidden");
     }
 
+    // The phone's status bar takes the colour of the strip under it
+    const paintBrowser = dark => document.querySelector('meta[name="theme-color"]').setAttribute("content", dark ? "#363636" : "#00241a");
+    paintBrowser(savedTheme === "dark");
+
     themeToggleBtn?.addEventListener("click", () => {
         const isDark = document.documentElement.classList.toggle("dark");
+        paintBrowser(isDark);
         localStorage.setItem("tangailbot_theme", isDark ? "dark" : "light");
         if (isDark) {
             moonIcon?.classList.remove("hidden");
