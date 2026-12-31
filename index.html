@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-    <meta name="theme-color" content="#047857">
+    <meta name="theme-color" content="#00241a">
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
     <title>T-Tangail Info | টাঙ্গাইল জেলার ডিজিটাল তথ্য বাতায়ন</title>
@@ -26,8 +26,8 @@
     <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
 
     <!-- Tailwind CSS (built with: npm run build:css) -->
-    <link rel="preload" href="fonts/hind-siliguri-bengali-400.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="preload" href="fonts/hind-siliguri-bengali-700.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="fonts/anek-bangla.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="fonts/outfit-latin.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="fonts.css">
     <link rel="stylesheet" href="tailwind.css">
 
@@ -37,11 +37,16 @@
     <!-- Custom CSS -->
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="motion.css">
+    <link rel="stylesheet" href="theme.css">
+    <script>try { if (!sessionStorage.seen) { sessionStorage.seen = 1; document.documentElement.classList.add("is-intro"); } } catch {}</script>
 </head>
 <body class="bg-slate-50 dark:bg-slate-950 text-slate-800 dark:text-slate-100 font-siliguri antialiased transition-colors duration-200">
 
+    <!-- Opening curtain, once per visit -->
+    <div class="intro" aria-hidden="true"><b>T-Tangail Info</b></div>
+
     <!-- TOP ANNOUNCEMENT BANNER -->
-    <div id="site-strip" class="bg-gradient-to-r from-emerald-700 via-teal-700 to-emerald-800 text-white text-xs md:text-sm py-1.5 px-4">
+    <div id="site-strip" class="bg-emerald-950 text-white text-xs md:text-sm py-1.5 px-4">
         <div class="max-w-7xl mx-auto flex items-center justify-between">
             <div class="flex items-center gap-2 overflow-hidden text-ellipsis whitespace-nowrap">
                 <span class="bg-amber-400 text-emerald-950 text-[11px] font-bold px-2 py-0.5 rounded-full uppercase tracking-wider" data-i18n="top_badge">ঐতিহ্য</span>
@@ -131,27 +136,30 @@
     </header>
 
     <!-- HERO SECTION -->
-    <section id="home" class="relative overflow-hidden pt-8 pb-16 md:pt-16 md:pb-24 bg-gradient-to-b from-emerald-50/60 via-slate-50 to-slate-50 dark:from-slate-900/50 dark:via-slate-950 dark:to-slate-950">
-        <!-- BACKGROUND DECORATIONS -->
-        <div class="absolute top-0 left-1/2 -translate-x-1/2 w-full max-w-7xl h-96 bg-gradient-to-tr from-emerald-400/10 via-teal-400/10 to-amber-400/10 blur-3xl pointer-events-none -z-10"></div>
+    <section id="home">
+        <svg class="absolute doodle doodle-boat" viewBox="0 0 100 100" aria-hidden="true"><path pathLength="1" d="M10 62Q50 88 90 60Q80 78 50 80Q22 80 10 62"/><path pathLength="1" d="M50 66V18"/><path pathLength="1" d="M50 22Q80 34 78 56Q62 52 50 58"/><path pathLength="1" d="M8 92q8-7 16 0t16 0t16 0t16 0t16 0"/></svg>
+        <svg class="absolute doodle doodle-kolka" viewBox="0 0 100 100" aria-hidden="true"><path pathLength="1" d="M62 12C96 30 94 86 52 90C18 92 12 50 40 43C57 40 64 54 55 63C67 44 54 27 62 12"/><path pathLength="1" d="M52 78C33 80 31 58 44 56"/><path pathLength="1" d="M74 44l1 1M77 56l1 1M75 68l1 1M68 78l1 1"/></svg>
+        <svg class="absolute doodle doodle-pine" viewBox="0 0 100 100" aria-hidden="true"><path pathLength="1" d="M50 40C70 40 74 60 70 76C66 92 34 92 30 76C26 60 30 40 50 40"/><path pathLength="1" d="M34 50L64 86M28 64L52 90M66 50L36 86M72 64L48 90"/><path pathLength="1" d="M46 40C42 34 38 28 34 18C42 22 47 30 50 40M50 40C46 26 48 14 52 5C58 16 57 30 53 40M54 40C58 32 64 24 73 20C69 30 63 37 57 41"/></svg>
 
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <div class="hero-panel">
+            <div class="hero-grid">
+            <div class="hero-copy">
             <!-- PILL BADGE -->
-            <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-emerald-100/80 dark:bg-emerald-950/70 border border-emerald-200 dark:border-emerald-800 text-emerald-800 dark:text-emerald-300 text-xs sm:text-sm font-medium mb-6 backdrop-blur">
-                <span class="w-2 h-2 rounded-full bg-emerald-500 animate-ping"></span>
+            <div class="hero-pill">
+                <span class="w-2 h-2 rounded-full bg-amber-500"></span>
                 <span data-i18n="hero_pill">টাঙ্গাইল জেলার ডিজিটাল তথ্য বাতায়ন</span>
             </div>
 
             <!-- MAIN TITLE -->
-            <h1 class="text-3xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-slate-900 dark:text-white leading-tight mb-4" data-i18n="hero_title">
+            <h1 class="hero-title" data-i18n="hero_title">
                 ঐতিহ্যের টাঙ্গাইল জেলার সকল তথ্য<br>
-                এখন <span class="gradient-text-green">T-Tangail Info</span>-তে এক ক্লিকে!
+                এখন <span class="whitespace-nowrap"><span class="gradient-text-green">T-Tangail Info</span>-তে</span> এক ক্লিকে!
             </h1>
 
-            <p class="max-w-3xl mx-auto text-base sm:text-lg text-slate-600 dark:text-slate-300 mb-8 leading-relaxed" data-i18n="hero_subtitle">১২টি উপজেলা, দর্শনীয় স্থান, জিআই পণ্য, শিক্ষা প্রতিষ্ঠান, চাকরির খবর, জেলা প্রশাসন ও জরুরি সেবা। টাঙ্গাইলের দরকারি তথ্য বাংলা ও ইংরেজিতে, এক জায়গায়।</p>
+            <p class="hero-lead" data-i18n="hero_subtitle">১২টি উপজেলা, দর্শনীয় স্থান, জিআই পণ্য, শিক্ষা প্রতিষ্ঠান, চাকরির খবর, জেলা প্রশাসন ও জরুরি সেবা। টাঙ্গাইলের দরকারি তথ্য বাংলা ও ইংরেজিতে, এক জায়গায়।</p>
 
             <!-- UNIFIED INSTANT SEARCH COMPONENT -->
-            <form id="global-search-form" role="search" class="max-w-3xl mx-auto relative mb-6">
+            <form id="global-search-form" role="search" class="relative mb-5 z-10">
                 <div class="relative flex items-center shadow-xl shadow-emerald-900/5 dark:shadow-black/40 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 focus-within:border-emerald-500 focus-within:ring-4 focus-within:ring-emerald-500/10 transition">
                     <div class="pl-4 text-emerald-600 dark:text-emerald-400">
                         <i data-lucide="search" class="w-6 h-6"></i>
@@ -167,7 +175,7 @@
                     <button type="button" id="clear-search-btn" aria-label="মুছুন" class="hidden w-10 h-11 shrink-0 grid place-items-center text-slate-400 hover:text-slate-600 dark:hover:text-slate-200">
                         <i data-lucide="x" class="w-5 h-5"></i>
                     </button>
-                    <button type="submit" class="shrink-0 min-h-[44px] mr-2 px-4 rounded-xl bg-emerald-700 hover:bg-emerald-800 text-white text-sm font-semibold" data-i18n="search_btn">খুঁজুন</button>
+                    <button type="submit" class="shrink-0 min-h-[44px] mr-2 px-4 rounded-xl bg-amber-600 hover:bg-amber-700 text-white text-sm font-semibold" data-i18n="search_btn">খুঁজুন</button>
                 </div>
 
                 <!-- LIVE AUTOCOMPLETE DROPDOWN -->
@@ -177,7 +185,7 @@
             </form>
 
             <!-- SEARCH TAG SUGGESTIONS -->
-            <div class="flex flex-wrap items-center justify-center gap-2 text-xs text-slate-500 dark:text-slate-400">
+            <div class="hero-chips flex flex-wrap items-center gap-2 text-xs text-slate-500 dark:text-slate-400">
                 <span class="font-medium text-slate-700 dark:text-slate-300" data-i18n="search_popular_label">জনপ্রিয় অনুসন্ধান:</span>
                 <button onclick="quickSearch('পোড়াবাড়ির চমচম')" class="px-2.5 py-1 rounded-full bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 hover:border-emerald-500 hover:text-emerald-600 transition" data-i18n="chip_chomchom">🍬 পোড়াবাড়ির চমচম</button>
                 <button onclick="quickSearch('জয়কালী মিষ্টান্ন')" class="px-2.5 py-1 rounded-full bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 hover:border-emerald-500 hover:text-emerald-600 transition" data-i18n="chip_joykali">🏪 জয়কালী মিষ্টান্ন</button>
@@ -189,8 +197,20 @@
                 <button onclick="quickSearch('অ্যাম্বুলেন্স')" class="px-2.5 py-1 rounded-full bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 hover:border-emerald-500 hover:text-emerald-600 transition" data-i18n="chip_ambulance">🚑 অ্যাম্বুলেন্স</button>
             </div>
 
+            </div>
+
+            <!-- Photos in cut-paper shapes -->
+            <div class="hero-art" aria-hidden="true">
+                <img class="shape shape-bean" src="images/mohera_palace.webp" srcset="images/small/mohera_palace.webp 560w, images/mohera_palace.webp 960w" sizes="(min-width: 1024px) 520px, 90vw" alt="" width="960" height="614" fetchpriority="high">
+                <img class="shape shape-flower" src="images/small/tangail_saree.webp" alt="" width="560" height="751">
+                <img class="shape shape-scallop" src="images/small/porabari_chomchom.webp" alt="" width="560" height="560">
+                <div class="hero-badge"><span><b data-i18n="hero_gi_num">৪টি</b><span data-i18n="hero_gi_text">জিআই পণ্য</span></span></div>
+                <svg class="absolute doodle doodle-rays" viewBox="0 0 100 100" aria-hidden="true"><path pathLength="1" d="M10 50L42 38"/><path pathLength="1" d="M18 82L48 56"/><path pathLength="1" d="M52 94L62 64"/></svg>
+            </div>
+            </div>
+
             <!-- KEY STATS CARDS (4 INTERACTIVE GLASS CARDS WITH HOVER LIFT & POPUPS) -->
-            <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4 max-w-5xl mx-auto mt-12 text-left">
+            <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4 hero-stats text-left">
                 <!-- CARD 1: 12 UPAZILAS -->
                 <div onclick="openUpazilasOverviewModal()" role="button" tabindex="0" class="glass-stat-card p-4 sm:p-5 rounded-2xl sm:rounded-3xl border border-slate-200/90 dark:border-slate-800/90 hover:border-emerald-500/80 shadow-sm hover:shadow-xl flex flex-col justify-between cursor-pointer group select-none relative transition-all duration-300">
                     <!-- HOVER PREVIEW POPUP -->
@@ -302,6 +322,8 @@
         </div>
     </section>
 
+    <div class="band " aria-hidden="true"><div class="band-track"><span data-i18n="band_products">টাঙ্গাইল শাড়ি <i class="band-mark"></i> পোড়াবাড়ির চমচম <i class="band-mark"></i> মধুপুরের আনারস <i class="band-mark"></i> জামুর্কির সন্দেশ <i class="band-mark"></i> </span><span data-i18n="band_products">টাঙ্গাইল শাড়ি <i class="band-mark"></i> পোড়াবাড়ির চমচম <i class="band-mark"></i> মধুপুরের আনারস <i class="band-mark"></i> জামুর্কির সন্দেশ <i class="band-mark"></i> </span></div></div>
+
     <!-- SECTION: HERITAGE & GI PRODUCTS -->
     <section id="heritage" class="py-16 bg-white dark:bg-slate-900 border-t border-slate-200 dark:border-slate-800">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -345,13 +367,15 @@
     </section>
 
     <!-- SECTION: TOURIST SPOTS -->
-    <section id="tourist" class="py-16 bg-white dark:bg-slate-900 border-t border-slate-200 dark:border-slate-800">
+    <div class="band band-back" aria-hidden="true"><div class="band-track"><span data-i18n="band_places">মহেরা জমিদার বাড়ি <i class="band-mark"></i> ২০১ গম্বুজ মসজিদ <i class="band-mark"></i> যমুনা সেতু <i class="band-mark"></i> আতিয়া মসজিদ <i class="band-mark"></i> </span><span data-i18n="band_places">মহেরা জমিদার বাড়ি <i class="band-mark"></i> ২০১ গম্বুজ মসজিদ <i class="band-mark"></i> যমুনা সেতু <i class="band-mark"></i> আতিয়া মসজিদ <i class="band-mark"></i> </span></div></div>
+
+    <section id="tourist" class="showcase py-16 bg-emerald-950">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-4 mb-8">
                 <div>
-                    <span class="text-emerald-600 dark:text-emerald-400 font-semibold text-sm uppercase tracking-wider" data-i18n="sec_tourist_tag">পর্যটন ও ভ্রমণ গাইড</span>
-                    <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 dark:text-white mt-1" data-i18n="sec_tourist_title">টাঙ্গাইলের সেরা দর্শনীয় ও প্রত্নতাত্ত্বিক স্থান</h2>
-                    <p class="text-sm sm:text-base text-slate-600 dark:text-slate-300 mt-2 max-w-3xl leading-relaxed" data-i18n="sec_tourist_desc">জমিদার বাড়ি, ঐতিহাসিক মসজিদ, যমুনা সেতু, বিল ও শালবন। ধরন বেছে নিন, তারপর ছবিতে ক্লিক করে পরিচিতি, যাতায়াত ও ম্যাপ দেখুন।</p>
+                    <span class="text-amber-400 font-semibold text-sm uppercase tracking-wider" data-i18n="sec_tourist_tag">পর্যটন ও ভ্রমণ গাইড</span>
+                    <h2 class="text-2xl sm:text-3xl font-bold text-white mt-1" data-i18n="sec_tourist_title">টাঙ্গাইলের সেরা দর্শনীয় ও প্রত্নতাত্ত্বিক স্থান</h2>
+                    <p class="text-sm sm:text-base text-emerald-100 mt-2 max-w-3xl leading-relaxed" data-i18n="sec_tourist_desc">জমিদার বাড়ি, ঐতিহাসিক মসজিদ, যমুনা সেতু, বিল ও শালবন। ধরন বেছে নিন, তারপর ছবিতে ক্লিক করে পরিচিতি, যাতায়াত ও ম্যাপ দেখুন।</p>
                 </div>
                 <!-- Category Filter Buttons -->
                 <div class="flex flex-wrap gap-2 shrink-0" id="tourist-category-filters">
@@ -420,7 +444,7 @@
                     </div>
                 </div>
                 <div class="flex items-center gap-2 shrink-0 w-full lg:w-auto">
-                    <button onclick="event.stopPropagation(); openDCOfficeModal()" class="w-full lg:w-auto px-4 py-2.5 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold text-xs sm:text-sm flex items-center justify-center gap-2 shadow-lg transition active:scale-95">
+                    <button onclick="event.stopPropagation(); openDCOfficeModal()" class="w-full lg:w-auto px-4 py-2.5 rounded-xl bg-amber-400 hover:bg-amber-300 text-emerald-950 font-bold text-xs sm:text-sm flex items-center justify-center gap-2 shadow-lg transition active:scale-95">
                         <i data-lucide="folder-open" class="w-4 h-4"></i>
                         <span data-i18n="admin_banner_btn">ডিসি অফিসের সব তথ্য দেখুন</span>
                         <i data-lucide="arrow-right" class="w-4 h-4"></i>
@@ -449,7 +473,7 @@
                         <button onclick="exportOrPrintAdminDirectory()" class="px-3 py-1.5 rounded-xl bg-white/10 hover:bg-white/20 text-white text-xs font-medium flex items-center gap-1.5 transition backdrop-blur border border-white/10" data-i18n="admin_print_btn">
                             <i data-lucide="printer" class="w-3.5 h-3.5"></i> <span>প্রিন্ট / ভিউ</span>
                         </button>
-                        <a href="https://tangail.gov.bd" target="_blank" class="px-3 py-1.5 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-emerald-950 font-bold text-xs flex items-center gap-1 transition shadow-sm" data-i18n="admin_portal_btn">
+                        <a href="https://tangail.gov.bd" target="_blank" class="px-3 py-1.5 rounded-xl bg-amber-400 hover:bg-amber-300 text-emerald-950 font-bold text-xs flex items-center gap-1 transition shadow-sm" data-i18n="admin_portal_btn">
                             <span>অফিসিয়াল পোর্টাল</span> <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
                         </a>
                     </div>

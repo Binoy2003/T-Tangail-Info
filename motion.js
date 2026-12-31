@@ -189,6 +189,41 @@
         document.querySelectorAll("section[id]").forEach(section => observer.observe(section));
     }
 
+    // The four headline numbers count up once, in the digits of the current language
+    function setupCounters() {
+        const bangla = "০১২৩৪৫৬৭৮৯";
+        const observer = new IntersectionObserver(entries => entries.filter(entry => entry.isIntersecting).forEach(({ target }) => {
+            observer.unobserve(target);
+            const full = target.textContent;
+            const isBangla = /[০-৯]/.test(full);
+            const plain = full.replace(/[০-৯]/g, digit => bangla.indexOf(digit));
+            const found = plain.match(/[\d,.]*\d/);
+            if (!found) return;
+            const places = (found[0].split(".")[1] || "").length;
+            const goal = parseFloat(found[0].replace(/,/g, ""));
+            const started = performance.now();
+            let shown = full;
+            const step = now => {
+                if (target.textContent !== shown) return; // the language changed meanwhile
+                const part = Math.min(1, (now - started) / 1200);
+                if (part === 1) { target.textContent = full; return; }
+                const value = (goal * (1 - (1 - part) ** 3)).toFixed(places).replace(/\B(?=(\d{3})+$)/g, found[0].includes(",") ? "," : "");
+                const text = plain.replace(found[0], value);
+                shown = isBangla ? text.replace(/\d/g, digit => bangla[digit]) : text;
+                target.textContent = shown;
+                requestAnimationFrame(step);
+            };
+            requestAnimationFrame(step);
+        }), { threshold: 0.6 });
+        document.querySelectorAll('.hero-stats [data-i18n$="_num"]').forEach(number => observer.observe(number));
+    }
+
+    // Moving bands and doodles rest while they are off screen
+    function setupPauses() {
+        const observer = new IntersectionObserver(entries => entries.forEach(({ isIntersecting, target }) => target.classList.toggle("is-off", !isIntersecting)));
+        document.querySelectorAll(".band, #home").forEach(element => observer.observe(element));
+    }
+
     document.addEventListener("DOMContentLoaded", () => {
         setupDepth();
         setupTilt();
@@ -197,5 +232,7 @@
         if (calm) return;
         setupDepthFallback();
         setupEntrances();
+        setupCounters();
+        setupPauses();
     });
 })();
