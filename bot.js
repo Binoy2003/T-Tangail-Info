@@ -100,9 +100,10 @@ const generateBotReply = (() => {
         "porabari-chomchom-origin": "চমচম|পোড়াবাড়ি|পোড়াবাড়ির চমচম|chomchom|chamcham|porabari|porabarir chomchom",
         "joykali-mishtanna-bhandar": "জয়কালী|জয়কালী মিষ্টান্ন|joykali|joykali mishtanna|joykali sweets",
         "gopal-mishtanna-bhandar": "গোপাল|গোপাল মিষ্টান্ন|gopal|gopal mishtanna|gopal sweets",
-        "phoni-mishtanna-bhandar": "ফণী|ফণী মিষ্টান্ন|phoni|foni|phani",
+        "phoni-mishtanna-bhandar": "ফনিন্দ্র|ফণীন্দ্র|ফনিন্দ্র মিষ্টান্ন|ফণী|ফনি|ফণী মিষ্টান্ন|phonindra|fonindra|phoni|foni|phani",
         "indutir-doi": "ইন্দুটির দই|ইন্দুটি|দই|ইনটু|ইনটুর দই|টিউব দই|indutir doi|induti|doi|yogurt|yoghurt|curd|intu",
-        "misti-mela-nirala": "মিষ্টি মেলা|খোকা মিষ্টান্ন|misti mela|khoka",
+        "karatia-dhoni-doi": "ধনী দই|ধনী দধি|ধনীর দই|ধনী মিষ্টান্ন|করটিয়া ধনী|করটিয়ার দই|করটিয়া দই|dhoni doi|dhoni|karatia doi|korotia doi",
+        "gour-ghosh-doi": "গৌর ঘোষ|গৌড় ঘোষ|গৌর ঘোষের দই|গৌর ঘোষ দধি|পার্ক বাজারের দই|gour ghosh|gouro ghosh|gaur ghosh",
         "jamurkir-sondesh-sweet": "জামুর্কি|জামুর্কির সন্দেশ|সন্দেশ|jamurki|sondesh|sandesh"
     };
     const HERITAGE = {
@@ -309,9 +310,10 @@ const generateBotReply = (() => {
                 founded: pick(s, "history", en)
             };
             text.howto = text.location;
+            text.phone = s.phone && `${en ? "Phone" : "ফোন"}: **${s.phone}**`;
             if (facet) return text[facet] || null;
             return lines(pick(s, "speciality", en), "", list([
-                `${en ? "Popular items" : "জনপ্রিয় আইটেম"}: ${pick(s, "famousItems", en).join(", ")}`, text.price, text.location
+                `${en ? "Popular items" : "জনপ্রিয় আইটেম"}: ${pick(s, "famousItems", en).join(", ")}`, text.price, text.location, text.phone
             ]));
         },
         heritage(h, facet, en) {
