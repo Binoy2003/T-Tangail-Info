@@ -1081,6 +1081,27 @@ const TANGAIL_DATA = {
     ],
 
     // Pages and news sites that post regular updates about Tangail
+    landServices: [
+        { icon: "scroll-text", name: "পর্চা ও খতিয়ান", enName: "Porcha and Khatian", note: "খতিয়ান খোঁজা, সার্টিফাইড কপি ও মৌজা ম্যাপের আবেদন", enNote: "Find a khatian, apply for certified copies and mouza maps", link: "https://dlrms.land.gov.bd" },
+        { icon: "file-pen-line", name: "মিউটেশন (নামজারি)", enName: "Mutation (Namjari)", note: "অনলাইনে নামজারির আবেদন ও আবেদনের অবস্থা", enNote: "Apply for mutation online and track it", link: "https://mutation.land.gov.bd" },
+        { icon: "receipt", name: "ভূমি উন্নয়ন কর (খাজনা)", enName: "Land Development Tax", note: "ঘরে বসে খাজনা পরিশোধ", enNote: "Pay land tax online", link: "https://ldtax.gov.bd" },
+        { icon: "globe", name: "ভূমি তথ্য বাতায়ন", enName: "Land Information Portal", note: "ভূমি মন্ত্রণালয়ের সব সেবা এক জায়গায়", enNote: "All services of the Ministry of Land", link: "https://land.gov.bd" }
+    ],
+    // One website for each upazila land office (AC Land), by upazila id
+    landOffices: {
+        "tangail-sadar": "https://acl.tangailsadar.tangail.gov.bd/",
+        mirzapur: "https://acl.mirzapur.tangail.gov.bd/",
+        modhupur: "https://acl.madhupur.tangail.gov.bd/",
+        dhanbari: "https://acl.dhanbari.tangail.gov.bd/",
+        gopalpur: "https://acl.gopalpur.tangail.gov.bd/",
+        bhuapur: "https://acl.bhuapur.tangail.gov.bd/",
+        ghatail: "https://acl.ghatail.tangail.gov.bd/",
+        kalihati: "https://acl.kalihati.tangail.gov.bd/",
+        nagarpur: "https://acl.nagarpur.tangail.gov.bd/",
+        delduar: "https://acl.delduar.tangail.gov.bd/",
+        basail: "https://acl.basail.tangail.gov.bd/",
+        sakhipur: "https://acl.sakhipur.tangail.gov.bd/"
+    },
     mediaLinks: {
         social: [
             { icon: "landmark", name: "জেলা প্রশাসক, টাঙ্গাইল", enName: "Deputy Commissioner, Tangail", note: "ফেসবুক পেজ", enNote: "Facebook page", link: "https://www.facebook.com/dc.tangail" },
