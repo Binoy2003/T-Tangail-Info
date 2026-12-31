@@ -1331,7 +1331,7 @@ const TANGAIL_DATA = {
             bestPlaces: "পাঁচআনি বাজার মিষ্টি পট্টি, টাঙ্গাইল",
             enBestPlaces: "Panchani Bazar Sweet Street, Tangail",
             image: "images/joykali_mishtanna.webp",
-            mapQuery: "Joykali Mishtanna Bhandar, Pachani Bazar, Tangail"
+            mapQuery: "JoyKali Mistanna Bhandar, Pachani Bazar Rd"
         },
         {
             id: "gopal-mishtanna-bhandar",
@@ -1412,8 +1412,8 @@ const TANGAIL_DATA = {
             enFamousItems: ["Dhoni Special Doi", "Sweet Yogurt", "Sweets"],
             priceRange: "দোকানে বর্তমান দাম জেনে নিন",
             enPriceRange: "Ask the shop for the current price",
-            bestPlaces: "করটিয়া, টাঙ্গাইল",
-            enBestPlaces: "Karatia, Tangail",
+            bestPlaces: "করটিয়া সড়ক",
+            enBestPlaces: "Karatia Road",
             phone: "01711787059",
             image: "images/karatia_doi.webp",
             credit: "Billjones94, CC BY-SA 4.0, Wikimedia Commons (প্রতীকী ছবি)",
@@ -1437,8 +1437,8 @@ const TANGAIL_DATA = {
             enFamousItems: ["Sweet Yogurt", "Special Doi", "Chomchom"],
             priceRange: "দোকানে বর্তমান দাম জেনে নিন",
             enPriceRange: "Ask the shop for the current price",
-            bestPlaces: "পার্ক বাজার, টাঙ্গাইল",
-            enBestPlaces: "Park Bazar, Tangail",
+            bestPlaces: "পার্ক বাজার রোড",
+            enBestPlaces: "Park Bazar Road",
             phone: "01711140520",
             image: "images/gour_ghosh_doi.webp",
             mapQuery: "গৌড় ঘোষ দধি ও মিষ্টান্ন ভান্ডার, টাঙ্গাইল"
