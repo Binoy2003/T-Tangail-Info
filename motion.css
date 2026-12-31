@@ -6,7 +6,7 @@ span.m-head { display: inline-block; }
 /* A line draws itself under each section title */
 h2.m-head::after {
     content: ""; display: block; width: 5.5rem; height: 4px; margin-top: 0.6rem; transform-origin: 0 50%; border-radius: 4px;
-    background: linear-gradient(90deg, #059669, #14b8a6, #f59e0b); transition: scale 0.9s cubic-bezier(0.16, 1, 0.3, 1) 0.25s;
+    background: linear-gradient(90deg, #0b5d3c, #1f8a5b, #fa541c); transition: scale 0.9s cubic-bezier(0.16, 1, 0.3, 1) 0.25s;
 }
 h2.m-center::after { margin-inline: auto; transform-origin: 50% 50%; }
 h2.m-head.m-wait::after { scale: 0 1; transition: none; }
@@ -20,11 +20,11 @@ h2.m-head.m-wait::after { scale: 0 1; transition: none; }
 .m-depth { position: absolute; inset: 0; pointer-events: none; }
 .m-light {
     position: absolute; top: 4%; left: -9rem; width: 26rem; height: 26rem; border-radius: 50%;
-    background: radial-gradient(circle, rgba(16, 185, 129, 0.2), transparent 68%);
+    background: radial-gradient(circle, rgba(31, 138, 91, 0.2), transparent 68%);
 }
 .m-light-2 {
     top: auto; bottom: 4%; left: auto; right: -9rem;
-    background: radial-gradient(circle, rgba(245, 158, 11, 0.17), transparent 68%);
+    background: radial-gradient(circle, rgba(250, 84, 28, 0.17), transparent 68%);
 }
 .m-token {
     position: absolute; top: 1.1rem; right: 1rem; width: 2.5rem; height: 2.5rem;
@@ -32,11 +32,11 @@ h2.m-head.m-wait::after { scale: 0 1; transition: none; }
     transform: perspective(500px) rotateY(-16deg) rotateX(10deg); transform-style: preserve-3d;
     background: linear-gradient(135deg, #fff, #ecfdf5);
     border: 1px solid rgba(255, 255, 255, 0.9);
-    box-shadow: 0 0 0 1px rgba(5, 150, 105, 0.12), 0 14px 28px -12px rgba(6, 95, 70, 0.45), inset 0 1px 0 #fff;
+    box-shadow: 0 0 0 1px rgba(11, 93, 60, 0.12), 0 14px 28px -12px rgba(4, 58, 38, 0.45), inset 0 1px 0 #fff;
 }
 .m-token::before {
     content: ""; position: absolute; inset: 0; border-radius: inherit; transform: translateZ(-9px);
-    background: rgba(16, 185, 129, 0.28);
+    background: rgba(31, 138, 91, 0.28);
 }
 /* The plate stays light in dark mode, so dark drawings remain visible */
 .dark .m-token { box-shadow: 0 14px 28px -12px rgba(0, 0, 0, 0.8); }
@@ -84,29 +84,29 @@ h2.m-head.m-wait::after { scale: 0 1; transition: none; }
 }
 :is(#home .glass-stat-card, #administration [role="button"][onclick^="openDCOfficeModal"], .edu-banner, #heritage-grid > *, #upazila-grid > *, #tourist-grid > *, #emergency-container > *, #personalities-list > *, #jobs-grid > *, #media-social > *, #media-news > *)::after {
     content: ""; position: absolute; inset: 0; z-index: 1; border-radius: inherit; pointer-events: none; opacity: 0;
-    background: radial-gradient(16rem circle at var(--m-x, 50%) var(--m-y, 50%), rgba(255, 255, 255, 0.2), rgba(110, 231, 183, 0.1) 45%, transparent 70%);
+    background: radial-gradient(16rem circle at var(--m-x, 50%) var(--m-y, 50%), rgba(255, 255, 255, 0.2), rgba(140, 202, 168, 0.1) 45%, transparent 70%);
     box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.55), inset 0 1px 14px rgba(255, 255, 255, 0.35);
     transition: opacity 0.35s ease;
 }
 .dark :is(#home .glass-stat-card, #administration [role="button"][onclick^="openDCOfficeModal"], .edu-banner, #heritage-grid > *, #upazila-grid > *, #tourist-grid > *, #emergency-container > *, #personalities-list > *, #jobs-grid > *, #media-social > *, #media-news > *)::after {
-    background: radial-gradient(16rem circle at var(--m-x, 50%) var(--m-y, 50%), rgba(167, 243, 208, 0.12), transparent 70%);
-    box-shadow: inset 0 0 0 1px rgba(167, 243, 208, 0.22);
+    background: radial-gradient(16rem circle at var(--m-x, 50%) var(--m-y, 50%), rgba(140, 202, 168, 0.12), transparent 70%);
+    box-shadow: inset 0 0 0 1px rgba(140, 202, 168, 0.22);
 }
 :is(#home .glass-stat-card, #administration [role="button"][onclick^="openDCOfficeModal"], .edu-banner, #heritage-grid > *, #upazila-grid > *, #tourist-grid > *, #emergency-container > *, #personalities-list > *, #jobs-grid > *, #media-social > *, #media-news > *).m-tilt {
     transform: perspective(900px) rotateX(var(--m-rx, 0deg)) rotateY(var(--m-ry, 0deg)) translateY(-4px) scale(1.015);
     transition-duration: 0.18s, 0.35s, 0.35s, 0.35s;
-    box-shadow: 0 26px 44px -20px rgba(6, 95, 70, 0.45), 0 8px 18px -10px rgba(15, 23, 42, 0.25);
+    box-shadow: 0 26px 44px -20px rgba(4, 58, 38, 0.45), 0 8px 18px -10px rgba(7, 45, 32, 0.25);
     z-index: 2;
 }
 :is(#home .glass-stat-card, #administration [role="button"][onclick^="openDCOfficeModal"], .edu-banner, #heritage-grid > *, #upazila-grid > *, #tourist-grid > *, #emergency-container > *, #personalities-list > *, #jobs-grid > *, #media-social > *, #media-news > *).m-tilt::after { opacity: 1; }
 /* Only the card under the pointer blurs what is behind it, which keeps scrolling light */
 :is(#home .glass-stat-card, #heritage-grid > *, #upazila-grid > *, #tourist-grid > *, #emergency-container > *, #personalities-list > *, #jobs-grid > *, #media-social > *, #media-news > *).m-tilt {
     background-color: rgba(255, 255, 255, 0.55);
-    border-color: rgba(16, 185, 129, 0.45);
+    border-color: rgba(31, 138, 91, 0.45);
     backdrop-filter: blur(14px) saturate(170%);
     -webkit-backdrop-filter: blur(14px) saturate(170%);
 }
-.dark :is(#home .glass-stat-card, #heritage-grid > *, #upazila-grid > *, #tourist-grid > *, #emergency-container > *, #personalities-list > *, #jobs-grid > *, #media-social > *, #media-news > *).m-tilt { background-color: rgba(30, 41, 59, 0.6); }
+.dark :is(#home .glass-stat-card, #heritage-grid > *, #upazila-grid > *, #tourist-grid > *, #emergency-container > *, #personalities-list > *, #jobs-grid > *, #media-social > *, #media-news > *).m-tilt { background-color: rgba(18, 56, 42, 0.6); }
 
 /* Blurring what is behind is the heaviest effect on a phone, so there these stay plain */
 @media (max-width: 767px) {
@@ -115,7 +115,7 @@ h2.m-head.m-wait::after { scale: 0 1; transition: none; }
 /* Phones and tablets: a solid header, which iOS Safari extends up behind the clock and camera */
 @media (max-width: 767px), (pointer: coarse) {
     header.sticky { background-color: #fff; backdrop-filter: none; -webkit-backdrop-filter: none; }
-    .dark header.sticky { background-color: #0f172a; }
+    .dark header.sticky { background-color: #072d20; }
 }
 
 /* Buttons and small links answer a hover or a press */
@@ -125,23 +125,23 @@ button:active, .mobile-link:active, .admin-table tr:active { transform: scale(0.
 @media (hover: hover) and (pointer: fine) {
     #home button[onclick^="quickSearch"]:hover, .tourist-filter-btn:hover, .admin-tab-btn:hover, .jobs-tab:hover, button[onclick^="sendSmartPrompt"]:hover {
         transform: translateY(-2px);
-        box-shadow: 0 10px 18px -10px rgba(6, 95, 70, 0.5), inset 0 1px 0 rgba(255, 255, 255, 0.7);
+        box-shadow: 0 10px 18px -10px rgba(4, 58, 38, 0.5), inset 0 1px 0 rgba(255, 255, 255, 0.7);
     }
 }
 
 /* Header: reading progress and the current section */
-.m-progress { position: absolute; left: 0; right: 0; bottom: -2px; height: 3px; transform: scaleX(0); transform-origin: 0 50%; background: linear-gradient(90deg, #059669, #14b8a6, #f59e0b); }
+.m-progress { position: absolute; left: 0; right: 0; bottom: -2px; height: 3px; transform: scaleX(0); transform-origin: 0 50%; background: linear-gradient(90deg, #0b5d3c, #1f8a5b, #fa541c); }
 @supports (animation-timeline: scroll()) {
     .m-progress { animation: mProgress linear both; animation-duration: auto !important; animation-timeline: scroll(root); }
 }
 @keyframes mProgress { to { transform: scaleX(1); } }
 .nav-link[aria-current], .mobile-link[aria-current] {
-    color: #047857; border-radius: 0.75rem;
+    color: #00241a; border-radius: 0.75rem;
     background: linear-gradient(135deg, rgba(209, 250, 229, 0.9), rgba(204, 251, 241, 0.5));
-    box-shadow: inset 0 0 0 1px rgba(5, 150, 105, 0.18), inset 0 1px 0 rgba(255, 255, 255, 0.8);
+    box-shadow: inset 0 0 0 1px rgba(11, 93, 60, 0.18), inset 0 1px 0 rgba(255, 255, 255, 0.8);
 }
 .dark .nav-link[aria-current], .dark .mobile-link[aria-current] {
-    color: #6ee7b7; background: rgba(6, 78, 59, 0.55); box-shadow: inset 0 0 0 1px rgba(110, 231, 183, 0.2);
+    color: #8ccaa8; background: rgba(6, 78, 59, 0.55); box-shadow: inset 0 0 0 1px rgba(140, 202, 168, 0.2);
 }
 
 /* Details open with the same depth */
