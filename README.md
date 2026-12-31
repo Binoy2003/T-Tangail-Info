@@ -7,11 +7,11 @@
 **টাঙ্গাইল জেলার ডিজিটাল তথ্য বাতায়ন**<br>
 The digital information portal of Tangail District, Bangladesh
 
-[![Website](https://img.shields.io/badge/Website-Live-047857)](https://t-tangail-info-39hy.vercel.app)
+[![Website](https://img.shields.io/badge/Website-Live-064a30)](https://t-tangail-info.vercel.app)
 ![Version](https://img.shields.io/badge/Version-1.1.0-d97706)
 ![Language](https://img.shields.io/badge/Language-বাংলা%20%7C%20English-0f766e)
 
-[Vercel-এ দেখুন](https://t-tangail-info-39hy.vercel.app) · [GitHub Pages-এ দেখুন](https://binoy2003.github.io/T-Tangail-Info/) · [English](#english)
+[Vercel-এ দেখুন](https://t-tangail-info.vercel.app) · [GitHub Pages-এ দেখুন](https://binoy2003.github.io/T-Tangail-Info/) · [English](#english)
 
 <img src="images/mohera_palace.jpg" alt="মহেরা জমিদার বাড়ি, টাঙ্গাইল" width="640">
 
@@ -80,7 +80,7 @@ node serve.js
 
 ### Vercel-এ হোস্ট করা
 
-লাইভ লিংক: https://t-tangail-info-39hy.vercel.app
+লাইভ লিংক: https://t-tangail-info.vercel.app
 
 নিজের অ্যাকাউন্টে আলাদা করে হোস্ট করতে চাইলে [Vercel-এ রিপোটি ইমপোর্ট করুন](https://vercel.com/new/import?s=https://github.com/Binoy2003/T-Tangail-Info)। **Root Directory** যেন `./` থাকে সেটা দেখে **Deploy** চাপুন। এরপর `main`-এ প্রতিটি পুশে সাইট নিজে থেকে আপডেট হবে।
 
