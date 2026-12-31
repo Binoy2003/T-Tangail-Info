@@ -31,9 +31,11 @@ const siteSearch = (() => {
         document.getElementById(section).scrollIntoView({ behavior: "instant" });
         open();
     }
-    function openUpazila(id, { list, index, place } = {}) {
+    function openUpazila(id, { list, index, place, village } = {}) {
         openOver("upazila", () => openUpazilaModal(id, Boolean(list)));
-        if (list) pointAt(document.querySelectorAll(`#upazila-unions [data-list="${list}"] li`)[index], { inModal: true });
+        if (list) toggleVillages(id, list, index, { keepOpen: true });
+        if (village !== undefined) return pointAt(document.querySelectorAll("#village-panel ol > li")[village], { inModal: true });
+        if (list) pointAt(document.querySelectorAll(`#upazila-unions [data-list="${list}"] .union-btn`)[index], { inModal: true });
         if (place) pointAt([...document.querySelectorAll("#modal-content button, #modal-content a")].find(e => place.includes(e.textContent.trim())), { inModal: true });
     }
     function goSpot(id) {
@@ -48,31 +50,54 @@ const siteSearch = (() => {
         pointAt(card("#admin-table-body", id));
     }
 
+    // English spellings of Bangla names vary (Korotia/Karatia, Silimpur/Shilimpur), so compare a simplified form
+    const simple = text => /[a-z]/.test(text) ? text
+        .replace(/ee|y/g, "i").replace(/oo|ou/g, "u").replace(/sh/g, "s").replace(/ph/g, "f").replace(/v/g, "bh").replace(/z/g, "j").replace(/o/g, "a").replace(/([a-z])\1+/g, "$1") : text;
+    // Everything a comparison needs, worked out once so typing stays quick on phones
+    const prepare = text => ({ text, words: text.split(" "), plain: simple(text) });
+
     // ---------- What can be found ----------
     // rank breaks ties between results that match equally well
     let index = null;
     function buildIndex() {
         const list = [];
-        const add = (type, rank, title, sub, names, go, { more = "", item = null } = {}) =>
-            list.push({ type, rank, title, sub, go, item, names: [...new Set(names.filter(Boolean).map(fold))], more: fold(more) });
+        const add = (type, rank, title, sub, names, go, { more = "", item = null, minor = false } = {}) =>
+            list.push({ type, rank, title, sub, go, item, minor, names: [...new Set(names.filter(Boolean).map(fold))].map(prepare), more: fold(more) });
 
         const section = (id, icon, title, names) => add(["সেগমেন্ট", "Section"], 10, title, [`${icon} এই অংশে যান`, `${icon} Go to this section`], [...title, ...names.split("|")], () => goSection(id));
-        section("administration", "🏛️", ["জেলা প্রশাসন (ডিসি অফিস)", "District Administration (DC Office)"], "ডিসি|ডিসি অফিস|ডিসি অফিস টাঙ্গাইল|জেলা প্রশাসক|জেলা প্রশাসকের কার্যালয়|dc|dc office|deputy commissioner|office");
+        section("administration", "🏛️", ["জেলা প্রশাসন (ডিসি অফিস)", "District Administration (DC Office)"], "জেলা প্রশাসন|ডিসি|ডিসি অফিস|ডিসি অফিস টাঙ্গাইল|জেলা প্রশাসক|জেলা প্রশাসকের কার্যালয়|dc|dc office|deputy commissioner|office");
         section("emergency", "🚨", ["জরুরি সেবা", "Emergency Services"], "জরুরি|জরুরি নম্বর|হটলাইন|হেল্পলাইন|emergency|hotline|helpline|police|পুলিশ|থানা|হাসপাতাল|hospital");
+        section("land", "📜", ["উপজেলা ভূমি অফিস", "Upazila Land Offices"], "ভূমি অফিস|ভুমি অফিস|ভূমি|জমি|জমির কাগজ|ভূমি সেবা|এসিল্যান্ড|এসি ল্যান্ড|সহকারী কমিশনার (ভূমি)|তহশিল অফিস|land|land office|upazila land office|land offices|acland|ac land|bhumi office|vumi office");
         section("jobs", "💼", ["জব পোর্টাল", "Job Portal"], "চাকরি|চাকরির খবর|চাকুরি|জব|নিয়োগ|job|jobs|chakri|career|circular");
-        section("media", "📣", ["সামাজিক যোগাযোগ মাধ্যম ও সংবাদ", "Social Media and News"], "সামাজিক মাধ্যম|ফেসবুক|ফেসবুক গ্রুপ|সংবাদ|খবর|পত্রিকা|নিউজ|facebook|social|social media|news|newspaper");
+        section("media", "📣", ["সামাজিক যোগাযোগ মাধ্যম ও সংবাদ", "Social Media and News"], "সামাজিক মাধ্যম ও পত্রিকা|social media and news|সামাজিক মাধ্যম|ফেসবুক|ফেসবুক গ্রুপ|সংবাদ|খবর|পত্রিকা|নিউজ|facebook|social|social media|news|newspaper");
         section("tourist", "🕌", ["দর্শনীয় স্থান", "Tourist Places"], "ভ্রমণ|পর্যটন|ঘোরার জায়গা|জমিদার বাড়ি|tourist|tourism|places|tour|visit");
-        section("upazila", "🗺️", ["১২টি উপজেলা", "12 Upazilas"], "উপজেলা|ইউনিয়ন|পৌরসভা|upazila|upazilas|union|unions|municipality");
+        section("upazila", "🗺️", ["১২টি উপজেলা", "12 Upazilas"], "উপজেলা|উপজেলা সমূহ|ইউনিয়ন|পৌরসভা|গ্রাম|গ্রামের তালিকা|সব গ্রাম|village|villages|upazila|upazilas|union|unions|municipality");
         section("heritage", "🏅", ["ঐতিহ্য ও জিআই পণ্য", "Heritage and GI Products"], "জিআই|জিআই পণ্য|ঐতিহ্য|gi|gi product|heritage|মিষ্টি|sweet|sweets|misti");
         section("people", "🌟", ["বিখ্যাত ব্যক্তি", "Famous People"], "বিখ্যাত|সূর্যসন্তান|গুণীজন|famous|people|famous people|personalities");
         section("bot-section", "💬", ["অ্যাসিস্ট্যান্ট", "Assistant"], "বট|চ্যাট|সহকারী|এআই|bot|chat|ai|assistant");
         add(["সেগমেন্ট", "Section"], 10, ["শিক্ষা প্রতিষ্ঠান", "Educational Institutions"], ["🎓 সব প্রতিষ্ঠানের তালিকা", "🎓 The full list"],
-            ["শিক্ষা", "শিক্ষা প্রতিষ্ঠান", "স্কুল", "কলেজ", "বিশ্ববিদ্যালয়", "education", "school", "college", "university"], () => openOver("education", openEducationModal));
+            ["শিক্ষা", "শিক্ষা প্রতিষ্ঠান", "স্কুল", "কলেজ", "বিশ্ববিদ্যালয়", "education", "educational institutions", "institution", "school", "college", "university"], () => openOver("education", openEducationModal));
         add(["জনশুমারি ২০২২", "Census 2022"], 5, ["জনসংখ্যা ও শিক্ষার হার", "Population and Literacy"], ["বিবিএস জনশুমারির তথ্য", "BBS census data"],
             ["জনসংখ্যা", "শুমারি", "জনশুমারি", "লোকসংখ্যা", "শিক্ষার হার", "মুসলিম", "হিন্দু", "নারী", "পুরুষ", "population", "census", "literacy", "demographics", "muslim", "hindu"], () => openOver("home", openDemographicsModal));
         add(["মানচিত্র", "Map"], 5, ["টাঙ্গাইল জেলার মানচিত্র ও সীমানা", "Map and Boundaries of Tangail"], ["আয়তন ৩,৪১৪.৩৫ বর্গ কিমি", "3,414.35 sq km"],
-            ["ম্যাপ", "মানচিত্র", "সীমানা", "আয়তন", "নদী", "টাঙ্গাইল", "টাঙ্গাইল জেলা", "map", "boundary", "area", "river", "tangail", "tangail district"], () => openOver("home", openTangailMapModal));
+            ["ম্যাপ", "মানচিত্র", "জেলার মানচিত্র", "district map", "জেলার ম্যাপ", "সীমানা", "আয়তন", "নদী", "টাঙ্গাইল", "টাঙ্গাইল জেলা", "map", "boundary", "area", "river", "tangail", "tangail district"], () => openOver("home", openTangailMapModal));
 
+        const LAND_NAMES = [
+            "পর্চা|ই পর্চা|খতিয়ান|জমির পর্চা|নকল|মৌজা ম্যাপ|দাগ নম্বর|porcha|eporcha|e porcha|khatian|khotian|dlrms|mouza map",
+            "মিউটেশন|নামজারি|ই নামজারি|খারিজ|জমা খারিজ|mutation|e mutation|namjari|kharij",
+            "খাজনা|ভূমি উন্নয়ন কর|জমির খাজনা|ভূমি কর|land tax|khajna|ldtax",
+            "ভূমি মন্ত্রণালয়|ভূমি তথ্য|ministry of land|land portal"
+        ];
+        data.landServices.forEach((s, i) => add(["ভূমি সেবা", "Land Service"], 9, [s.name, s.enName], [s.note, s.enNote],
+            [s.name, s.enName, ...LAND_NAMES[i].split("|")], () => pointAt($("#land-services").children[i]), { more: `${s.note} ${s.enNote}` }));
+        data.upazilas.forEach((u, i) => {
+            const office = landOfficeOf(u);
+            add(["ভূমি অফিস", "Land Office"], 7, [office.name, office.enName], [office.note, office.enNote],
+                [office.name, office.enName, `${u.name} ভূমি অফিস`, `${u.enName} land office`, `${u.name} এসিল্যান্ড`, `${u.enName} acland`, `ভূমি অফিস ${u.name}`], () => pointAt($("#land-offices").children[i]));
+        });
+
+        // Older spellings of union names that people still use
+        const OTHER_SPELLINGS = { Silimpur: ["ছিলিমপুর"], Warshi: ["উয়ার্শী", "উয়ার্শী"], Bharra: ["ভাররা"], Salimabad: ["সেলিমাবাদ"] };
         const HERITAGE_NAMES = {
             "tangail-sari": "শাড়ি|তাঁতের শাড়ি|টাঙ্গাইল শাড়ি|saree|sari|tangail saree",
             "porabari-chomchom": "চমচম|পোড়াবাড়ির চমচম|chomchom|chamcham|porabari chomchom",
@@ -88,9 +113,17 @@ const siteSearch = (() => {
             add(["উপজেলা", "Upazila"], 8, inUpazila, [`${u.area} • ${u.unions}`, `${u.enArea} • ${u.enUnions}`],
                 [u.name, u.enName, ...inUpazila], () => openUpazila(u.id), { item: u, more: `${u.highlights} ${u.enHighlights}` });
             u.unionNames.forEach(([bn, en], i) => add(["ইউনিয়ন", "Union"], 7, [`${bn} ইউনিয়ন`, `${en} Union`], inUpazila,
-                [bn, en, `${bn} ইউনিয়ন`, `${en} Union`, `${bn} ${u.name}`, `${en} ${u.enName}`], () => openUpazila(u.id, { list: "unions", index: i })));
+                [bn, en, `${bn} ইউনিয়ন`, `${en} Union`, `${bn} ${u.name}`, `${en} ${u.enName}`, `${bn} গ্রাম`, `${en} village`, `${en} villages`, ...(OTHER_SPELLINGS[en] || [])], () => openUpazila(u.id, { list: "unions", index: i })));
             u.municipalityNames.forEach(([bn, en], i) => add(["পৌরসভা", "Municipality"], 4, [`${bn} পৌরসভা`, `${en} Municipality`], inUpazila,
                 [`${bn} পৌরসভা`, `${en} Municipality`, `${en} Pourashava`, ...(bn === u.name ? [] : [bn, en])], () => openUpazila(u.id, { list: "municipalities", index: i })));
+            [["unions", u.unionNames, "ইউনিয়ন", "Union"], ["municipalities", u.municipalityNames, "পৌরসভা", "Municipality"]].forEach(([kind, names, bnKind, enKind]) =>
+                names.forEach(([bn, en], i) => villagesOf(u.id, kind, i).forEach((village, v) => {
+                    const short = village.replace(/\s*\(.*/, "");
+                    const english = villageInEnglish(short);
+                    add(["গ্রাম", "Village"], 3, [village, villageInEnglish(village)], [`${bn} ${bnKind}, ${u.name}`, `${en} ${enKind}, ${u.enName}`],
+                        [village, short, english, `${short} গ্রাম`, `${english} village`, `${short} ${bn}`, `${short} ${u.name}`, `${english} ${u.enName}`],
+                        () => openUpazila(u.id, { list: kind, index: i, village: v }), { minor: true });
+                })));
             u.attractions.filter(([, , target]) => ![...data.touristSpots, ...data.temples].some(p => p.id === target))
                 .forEach(([bn, en]) => add(["আকর্ষণ", "Attraction"], 6, [bn, en], inUpazila, [bn, en], () => openUpazila(u.id, { place: [bn, en] })));
         });
@@ -106,7 +139,7 @@ const siteSearch = (() => {
             [p.name, p.enName], () => pointAt(card("#personalities-list", p.id)), { item: p, more: `${p.desc} ${p.enDesc}` }));
         data.education.forEach((e, i) => add(["শিক্ষা প্রতিষ্ঠান", "Institution"], 6, [e.name, e.enName], [e.location, e.enLocation], [e.name, e.enName],
             () => { openOver("education", openEducationModal); pointAt(document.querySelectorAll("#modal-content article")[i], { inModal: true }); }, { item: e }));
-        data.emergencyServices.forEach((group, g) => group.items.forEach((e, i) => add(["জরুরি সেবা", "Emergency"], 5, [e.title, e.enTitle], [`${e.number} • ${e.desc}`, `${e.number} • ${e.enDesc || e.desc}`],
+        data.emergencyServices.forEach((group, g) => group.items.forEach((e, i) => add(["জরুরি সেবা", "Emergency"], 7, [e.title, e.enTitle], [`${e.number} • ${e.desc}`, `${e.number} • ${e.enDesc || e.desc}`],
             [e.title, e.enTitle, e.number, group.category, group.enCategory], () => pointAt($("#emergency-container").children[g].querySelectorAll("h4")[i].parentElement.parentElement), { more: `${e.desc} ${e.enDesc}` })));
         data.districtAdministration.branches.forEach(b => add(["ডিসি অফিসের শাখা", "DC Office Branch"], 5, [b.branch, b.enBranch], [`${b.room} • ${b.phone}`, `${b.enRoom} • ${b.phone}`],
             [b.branch, b.enBranch], () => goBranch(b.id), { item: b, more: `${b.officer} ${b.enOfficer} ${b.services} ${b.enServices} ${b.room} ${b.enRoom}` }));
@@ -117,11 +150,21 @@ const siteSearch = (() => {
         return list;
     }
 
-    // ---------- Matching ----------
-    // English spellings of Bangla names vary (Korotia/Karatia, Silimpur/Shilimpur), so compare a simplified form
-    const simple = text => /[a-z]/.test(text) ? text
-        .replace(/ee|y/g, "i").replace(/oo|ou/g, "u").replace(/sh/g, "s").replace(/ph/g, "f").replace(/v/g, "bh").replace(/z/g, "j").replace(/o/g, "a").replace(/([a-z])\1+/g, "$1") : text;
+    // Open jobs change while the page is in use, so they are read at the time of the search
+    function jobEntries() {
+        return ["tangail", "government"].flatMap(tab => openJobs(jobsFeed?.[tab]).map((job, i) => ({
+            type: ["চাকরি", "Job"], rank: 4, title: [job.titleBn || job.title, job.title], sub: [job.companyBn || job.company, job.company],
+            names: [job.titleBn, job.title, job.companyBn, job.company].filter(Boolean).map(fold).map(prepare), more: fold(`${job.location || ""}`), minor: true,
+            go: () => {
+                setJobsTab(tab);
+                jobsShown = Math.max(jobsShown, i + 1);
+                renderJobs();
+                pointAt($("#jobs-grid").children[i]);
+            }
+        })));
+    }
 
+    // ---------- Matching ----------
     function distance(a, b, limit) {
         if (Math.abs(a.length - b.length) > limit) return limit + 1;
         let row = Array.from({ length: b.length + 1 }, (_, i) => i);
@@ -129,18 +172,18 @@ const siteSearch = (() => {
             const next = [i];
             for (let j = 1; j <= b.length; j++) next[j] = Math.min(row[j] + 1, next[j - 1] + 1, row[j - 1] + (a[i - 1] !== b[j - 1]));
             row = next;
+            if (Math.min(...row) > limit) return limit + 1;
         }
         return row[b.length];
     }
 
-    function scoreName(name, query, words) {
+    function scoreName({ text: name, words: nameWords, plain }, query, words, plainQuery) {
         if (name === query) return 100;
         if (name.startsWith(`${query} `)) return 84;
-        const nameWords = name.split(" ");
         if (name.startsWith(query)) return 80;
         if (words.every(word => nameWords.some(other => other === word))) return 76;
         if (words.every(word => nameWords.some(other => other.startsWith(word)))) return 70;
-        if (/^[a-z ]{5,}$/.test(query) && simple(name) === simple(query)) return 74;
+        if (plainQuery && plain === plainQuery) return 74;
         if (name.length > 2 && ` ${query} `.includes(` ${name} `)) return 60;
         return query.length > 2 && name.includes(query) ? 50 : 0;
     }
@@ -150,24 +193,27 @@ const siteSearch = (() => {
         if (!query) return [];
         index ??= buildIndex();
         const words = query.split(" ");
+        const plainQuery = /^[a-z ]{5,}$/.test(query) ? simple(query) : "";
         const known = new Map(find(text).map(({ item, score, whole }) => [item, (whole ? 85 : 60) + Math.min(10, score / 2)]));
         const rate = entry => {
-            const best = Math.max(known.get(entry.item) || 0, ...entry.names.map(name => scoreName(name, query, words)));
-            if (best) return best;
+            const best = Math.max(known.get(entry.item) || 0, ...entry.names.map(name => scoreName(name, query, words, plainQuery)));
+            if (best) return entry.minor && best < 100 ? best - 25 : best; // the 2,700 villages must not crowd out the rest
             if (query.length > 2 && words.every(word => entry.more.includes(word))) return 20;
             return 0;
         };
-        let found = index.map(entry => ({ entry, score: rate(entry) }));
+        let found = [...index, ...jobEntries()].map(entry => ({ entry, score: rate(entry) }));
         if (!found.some(f => f.score >= 50) && query.length > 3) {
             const plain = simple(query);
             const limit = plain.length > 6 ? 2 : 1;
             found = found.map(({ entry, score }) => {
-                const gap = Math.min(...entry.names.map(name => distance(simple(name), plain, limit)));
+                const gap = Math.min(...entry.names.map(name => distance(name.plain, plain, limit)));
                 return { entry, score: gap <= limit ? 48 - gap * 5 : score };
             });
         }
         return found.filter(f => f.score).sort((a, b) => b.score - a.score || b.entry.rank - a.entry.rank).map(f => f.entry);
     }
+    // Prepared while the page rests, so the first letter typed is as quick as the rest
+    (window.requestIdleCallback || (run => setTimeout(run, 1500)))(() => index ??= buildIndex(), { timeout: 4000 });
     return { search };
 })();
 
@@ -181,6 +227,7 @@ function setupSearch() {
     const clearBtn = document.getElementById("clear-search-btn");
 
     const update = () => {
+        document.querySelector('.search-chip[aria-pressed="true"]')?.removeAttribute("aria-pressed");
         const query = input.value.trim();
         clearBtn.classList.toggle("hidden", !query);
         if (!query) return closeSearch();
@@ -223,10 +270,23 @@ function closeSearch() {
     document.getElementById("global-search-input").setAttribute("aria-expanded", "false");
 }
 
-// Popular searches go straight to the best match
-function quickSearch(term) {
-    searchResults = siteSearch.search(term);
-    if (searchResults.length) handleSearchSelect(0);
+// A popular search puts its words in the box; the search button then goes to the exact place.
+// The button gets the focus, not the box, so no keyboard covers a phone's screen.
+function pickSearch(chip) {
+    const input = document.getElementById("global-search-input");
+    const button = document.getElementById("search-submit-btn");
+    input.value = chip.textContent.replace(/^[^\p{L}\p{N}]+/u, "").trim();
+    searchActive = 0;
+    closeSearch();
+    document.getElementById("clear-search-btn").classList.remove("hidden");
+    document.querySelectorAll('.search-chip[aria-pressed="true"]').forEach(old => old.removeAttribute("aria-pressed"));
+    chip.setAttribute("aria-pressed", "true");
+    button.classList.remove("search-ready");
+    void button.offsetWidth; // restarts the animation
+    button.classList.add("search-ready");
+    button.focus({ preventScroll: true });
+    const top = input.getBoundingClientRect().top;
+    if (top < 80 || top > innerHeight - 80) input.scrollIntoView({ block: "center" });
 }
 
 function handleSearchSelect(position) {

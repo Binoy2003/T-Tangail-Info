@@ -117,6 +117,7 @@
             <a href="#heritage" class="mobile-link block px-3 py-2 rounded-lg text-base font-medium hover:bg-slate-100 dark:hover:bg-slate-800" data-i18n="mobile_nav_heritage">🍬 ঐতিহ্য ও জিআই পণ্য</a>
             <a href="#upazila" class="mobile-link block px-3 py-2 rounded-lg text-base font-medium hover:bg-slate-100 dark:hover:bg-slate-800" data-i18n="mobile_nav_upazila">🗺️ ১২টি উপজেলা</a>
             <a href="#administration" class="mobile-link block px-3 py-2 rounded-lg text-base font-medium hover:bg-slate-100 dark:hover:bg-slate-800" data-i18n="mobile_nav_admin">🏛️ জেলা প্রশাসন (ডিসি অফিস)</a>
+            <a href="#land" class="mobile-link block px-3 py-2 rounded-lg text-base font-medium hover:bg-slate-100 dark:hover:bg-slate-800" data-i18n="mobile_nav_land">📜 উপজেলা ভূমি অফিস</a>
             <a href="#tourist" class="mobile-link block px-3 py-2 rounded-lg text-base font-medium hover:bg-slate-100 dark:hover:bg-slate-800" data-i18n="mobile_nav_tourist">🕌 দর্শনীয় স্থান</a>
             <a href="#emergency" class="mobile-link block px-3 py-2 rounded-lg text-base font-medium hover:bg-slate-100 dark:hover:bg-slate-800" data-i18n="mobile_nav_emergency">☎️ জরুরি সেবা ডিরেক্টরি</a>
             <a href="#education" class="mobile-link block px-3 py-2 rounded-lg text-base font-medium hover:bg-slate-100 dark:hover:bg-slate-800" data-i18n="mobile_nav_education">🎓 শিক্ষা প্রতিষ্ঠান</a>
@@ -167,7 +168,7 @@
                     <button type="button" id="clear-search-btn" aria-label="মুছুন" class="hidden w-10 h-11 shrink-0 grid place-items-center text-slate-400 hover:text-slate-600 dark:hover:text-slate-200">
                         <i data-lucide="x" class="w-5 h-5"></i>
                     </button>
-                    <button type="submit" class="shrink-0 min-h-[44px] mr-2 px-4 rounded-xl bg-amber-600 hover:bg-amber-700 text-white text-sm font-semibold" data-i18n="search_btn">খুঁজুন</button>
+                    <button type="submit" class="shrink-0 min-h-[44px] mr-2 px-4 rounded-xl bg-amber-600 hover:bg-amber-700 text-white text-sm font-semibold" id="search-submit-btn" data-i18n="search_btn">খুঁজুন</button>
                 </div>
 
                 <!-- LIVE AUTOCOMPLETE DROPDOWN -->
@@ -179,14 +180,24 @@
             <!-- SEARCH TAG SUGGESTIONS -->
             <div class="flex flex-wrap items-center justify-center gap-2 text-xs text-slate-500 dark:text-slate-400">
                 <span class="font-medium text-slate-700 dark:text-slate-300" data-i18n="search_popular_label">জনপ্রিয় অনুসন্ধান:</span>
-                <button onclick="quickSearch('পোড়াবাড়ির চমচম')" class="px-2.5 py-1 rounded-full bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 hover:border-emerald-500 hover:text-emerald-600 transition" data-i18n="chip_chomchom">🍬 পোড়াবাড়ির চমচম</button>
-                <button onclick="quickSearch('জয়কালী মিষ্টান্ন')" class="px-2.5 py-1 rounded-full bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 hover:border-emerald-500 hover:text-emerald-600 transition" data-i18n="chip_joykali">🏪 জয়কালী মিষ্টান্ন</button>
-                <button onclick="quickSearch('ইন্দুটির দই')" class="px-2.5 py-1 rounded-full bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 hover:border-emerald-500 hover:text-emerald-600 transition" data-i18n="chip_tube_doi">🥛 ইন্দুটির দই</button>
-                <button onclick="quickSearch('যমুনা সেতু')" class="px-2.5 py-1 rounded-full bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 hover:border-emerald-500 hover:text-emerald-600 transition" data-i18n="chip_bridge">🌉 যমুনা সেতু</button>
-                <button onclick="quickSearch('মহেরা জমিদার বাড়ি')" class="px-2.5 py-1 rounded-full bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 hover:border-emerald-500 hover:text-emerald-600 transition" data-i18n="chip_mohera">🏛️ মহেরা জমিদার বাড়ি</button>
-                <button onclick="quickSearch('২০১ গম্বুজ মসজিদ')" class="px-2.5 py-1 rounded-full bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 hover:border-emerald-500 hover:text-emerald-600 transition" data-i18n="chip_mosque_201">🕌 ২০১ গম্বুজ মসজিদ</button>
-                <button onclick="quickSearch('টাঙ্গাইল শাড়ি')" class="px-2.5 py-1 rounded-full bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 hover:border-emerald-500 hover:text-emerald-600 transition" data-i18n="chip_saree">🥻 তাঁতের শাড়ি</button>
-                <button onclick="quickSearch('অ্যাম্বুলেন্স')" class="px-2.5 py-1 rounded-full bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 hover:border-emerald-500 hover:text-emerald-600 transition" data-i18n="chip_ambulance">🚑 অ্যাম্বুলেন্স</button>
+                <button type="button" onclick="pickSearch(this)" class="search-chip" data-i18n="chip_joykali">🏪 জয়কালী মিষ্টান্ন ভান্ডার</button>
+                <button type="button" onclick="pickSearch(this)" class="search-chip" data-i18n="chip_dc">🏛️ ডিসি অফিস</button>
+                <button type="button" onclick="pickSearch(this)" class="search-chip" data-i18n="chip_land">📜 উপজেলা ভূমি অফিস</button>
+                <button type="button" onclick="pickSearch(this)" class="search-chip" data-i18n="chip_chomchom">🍬 পোড়াবাড়ির চমচম</button>
+                <button type="button" onclick="pickSearch(this)" class="search-chip" data-i18n="chip_ambulance">🚑 জরুরি অ্যাম্বুলেন্স</button>
+                <button type="button" onclick="pickSearch(this)" class="search-chip" data-i18n="chip_jobs">💼 জব পোর্টাল</button>
+                <button type="button" onclick="pickSearch(this)" class="search-chip search-chip-small" data-i18n="chip_heritage">🏅 ঐতিহ্য ও জিআই পণ্য</button>
+                <button type="button" onclick="pickSearch(this)" class="search-chip search-chip-small" data-i18n="chip_upazila">🗺️ ১২টি উপজেলা</button>
+                <button type="button" onclick="pickSearch(this)" class="search-chip search-chip-small" data-i18n="chip_tourist">🕌 দর্শনীয় স্থান</button>
+                <button type="button" onclick="pickSearch(this)" class="search-chip search-chip-small" data-i18n="chip_emergency">☎️ জরুরি সেবা</button>
+                <button type="button" onclick="pickSearch(this)" class="search-chip search-chip-small" data-i18n="chip_education">🎓 শিক্ষা প্রতিষ্ঠান</button>
+                <button type="button" onclick="pickSearch(this)" class="search-chip search-chip-small" data-i18n="chip_people">🌟 বিখ্যাত ব্যক্তি</button>
+                <button type="button" onclick="pickSearch(this)" class="search-chip search-chip-small" data-i18n="chip_porcha">🧾 পর্চা ও খতিয়ান</button>
+                <button type="button" onclick="pickSearch(this)" class="search-chip search-chip-small" data-i18n="chip_mutation">✍️ মিউটেশন (নামজারি)</button>
+                <button type="button" onclick="pickSearch(this)" class="search-chip search-chip-small" data-i18n="chip_media">📰 সামাজিক মাধ্যম ও পত্রিকা</button>
+                <button type="button" onclick="pickSearch(this)" class="search-chip search-chip-small" data-i18n="chip_population">👥 জনসংখ্যা</button>
+                <button type="button" onclick="pickSearch(this)" class="search-chip search-chip-small" data-i18n="chip_map">🧭 জেলার মানচিত্র</button>
+                <button type="button" onclick="pickSearch(this)" class="search-chip search-chip-small" data-i18n="chip_bot">💬 অ্যাসিস্ট্যান্ট</button>
             </div>
 
             <!-- KEY STATS CARDS (4 INTERACTIVE GLASS CARDS WITH HOVER LIFT & POPUPS) -->
@@ -519,6 +530,19 @@
         </div>
     </section>
 
+    <!-- SECTION: UPAZILA LAND OFFICES -->
+    <section id="land" class="py-16 bg-white dark:bg-slate-900 border-t border-slate-200 dark:border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <span class="text-emerald-600 dark:text-emerald-400 font-semibold text-sm uppercase tracking-wider" data-i18n="sec_land_tag">ভূমি সেবা</span>
+            <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 dark:text-white mt-1" data-i18n="sec_land_title">উপজেলা ভূমি অফিস</h2>
+            <p class="text-sm sm:text-base text-slate-600 dark:text-slate-300 mt-2 mb-6 max-w-3xl leading-relaxed" data-i18n="sec_land_desc">টাঙ্গাইলের ১২টি উপজেলা ভূমি অফিসের সরকারি ওয়েবসাইট, সঙ্গে পর্চা, মিউটেশন ও খাজনার অনলাইন সেবা। নামে ক্লিক করলে সরাসরি সেই ওয়েবসাইট খুলবে।</p>
+            <h3 class="font-bold text-base text-slate-800 dark:text-slate-100 mb-3" data-i18n="land_services_title">অনলাইন ভূমি সেবা</h3>
+            <div id="land-services" class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-3 sm:gap-4"></div>
+            <h3 class="font-bold text-base text-slate-800 dark:text-slate-100 mt-8 mb-3" data-i18n="land_offices_title">১২টি উপজেলা ভূমি অফিসের ওয়েবসাইট</h3>
+            <div id="land-offices" class="grid grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-3 sm:gap-4"></div>
+        </div>
+    </section>
+
     <!-- SECTION: EDUCATION (name only; details open in the modal) -->
     <section id="education" class="py-16 bg-slate-50 dark:bg-slate-950 border-t border-slate-200 dark:border-slate-800">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -679,6 +703,7 @@
                     <h3 class="text-white font-semibold mb-3 text-sm" data-i18n="footer_links_title">গুরুত্বপূর্ণ লিংক</h3>
                     <ul class="space-y-2 text-xs">
                         <li><a href="https://tangail.gov.bd" target="_blank" class="hover:text-emerald-400 transition" data-i18n="footer_link_admin">জেলা প্রশাসন টাঙ্গাইল</a></li>
+                        <li><a href="#land" class="hover:text-emerald-400 transition" data-i18n="footer_link_land">উপজেলা ভূমি অফিস</a></li>
                         <li><a href="https://mbstu.ac.bd" target="_blank" class="hover:text-emerald-400 transition" data-i18n="footer_link_mbstu">মাওলানা ভাসানী বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়</a></li>
                         <li><a href="https://bangladesh.gov.bd" target="_blank" class="hover:text-emerald-400 transition" data-i18n="footer_link_gov">জাতীয় তথ্য বাতায়ন</a></li>
                         <li><a href="tel:999" class="hover:text-emerald-400 transition text-red-400 dark:text-red-300 font-semibold" data-i18n="footer_link_999">জাতীয় জরুরি সেবা (৯৯৯)</a></li>
@@ -735,6 +760,7 @@
     <script src="data.js" defer></script>
     <script src="app.js" defer></script>
     <script src="bot.js" defer></script>
+    <script src="villages.js" defer></script>
     <script src="search.js" defer></script>
     <script src="chat.js" defer></script>
     <script src="motion.js" defer></script>

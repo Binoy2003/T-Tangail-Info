@@ -70,14 +70,31 @@ const TRANSLATIONS = {
         search_placeholder: "যেকোনো তথ্য খুঁজুন (যেমন: চমচম, মহেরা জমিদার বাড়ি, অ্যাম্বুলেন্স, সদর উপজেলা)...",
         search_btn: "খুঁজুন",
         search_popular_label: "জনপ্রিয় অনুসন্ধান:",
-        chip_chomchom: "🍬 পোড়াবাড়ির চমচম",
-        chip_joykali: "🏪 জয়কালী মিষ্টান্ন",
-        chip_tube_doi: "🥛 ইন্দুটির দই",
-        chip_bridge: "🌉 যমুনা সেতু",
-        chip_mohera: "🏛️ মহেরা জমিদার বাড়ি",
-        chip_mosque_201: "🕌 ২০১ গম্বুজ মসজিদ",
-        chip_saree: "🥻 তাঁতের শাড়ি",
-        chip_ambulance: "🚑 অ্যাম্বুলেন্স",
+        chip_joykali: "🏪 জয়কালী মিষ্টান্ন ভান্ডার",
+        chip_dc: "🏛️ ডিসি অফিস",
+        chip_land: "📜 উপজেলা ভূমি অফিস",
+        chip_chomchom: "🍬 পোড়াবাড়ির চমচম",
+        chip_ambulance: "🚑 জরুরি অ্যাম্বুলেন্স",
+        chip_jobs: "💼 জব পোর্টাল",
+        chip_heritage: "🏅 ঐতিহ্য ও জিআই পণ্য",
+        chip_upazila: "🗺️ ১২টি উপজেলা",
+        chip_tourist: "🕌 দর্শনীয় স্থান",
+        chip_emergency: "☎️ জরুরি সেবা",
+        chip_education: "🎓 শিক্ষা প্রতিষ্ঠান",
+        chip_people: "🌟 বিখ্যাত ব্যক্তি",
+        chip_porcha: "🧾 পর্চা ও খতিয়ান",
+        chip_mutation: "✍️ মিউটেশন (নামজারি)",
+        chip_media: "📰 সামাজিক মাধ্যম ও পত্রিকা",
+        chip_population: "👥 জনসংখ্যা",
+        chip_map: "🧭 জেলার মানচিত্র",
+        chip_bot: "💬 অ্যাসিস্ট্যান্ট",
+        mobile_nav_land: "📜 উপজেলা ভূমি অফিস",
+        footer_link_land: "উপজেলা ভূমি অফিস",
+        sec_land_tag: "ভূমি সেবা",
+        sec_land_title: "উপজেলা ভূমি অফিস",
+        sec_land_desc: "টাঙ্গাইলের ১২টি উপজেলা ভূমি অফিসের সরকারি ওয়েবসাইট, সঙ্গে পর্চা, মিউটেশন ও খাজনার অনলাইন সেবা। নামে ক্লিক করলে সরাসরি সেই ওয়েবসাইট খুলবে।",
+        land_services_title: "অনলাইন ভূমি সেবা",
+        land_offices_title: "১২টি উপজেলা ভূমি অফিসের ওয়েবসাইট",
         stat_upazilas_num: "১২টি",
         stat_upazilas_label: "ঐতিহাসিক উপজেলা",
         stat_upazilas_sub: "সব উপজেলার তালিকা ও তথ্য",
@@ -228,14 +245,31 @@ const TRANSLATIONS = {
         search_placeholder: "Search anything (e.g., Chomchom, Mohera Zamindar Bari, Ambulance, Sadar Upazila)...",
         search_btn: "Search",
         search_popular_label: "Popular Searches:",
+        chip_joykali: "🏪 Joykali Mistanna Bhandar",
+        chip_dc: "🏛️ DC Office",
+        chip_land: "📜 Upazila Land Office",
         chip_chomchom: "🍬 Porabari Chomchom",
-        chip_joykali: "🏪 Joykali Sweets",
-        chip_tube_doi: "🥛 Indutir Doi",
-        chip_bridge: "🌉 Jamuna Bridge",
-        chip_mohera: "🏛️ Mohera Zamindar Bari",
-        chip_mosque_201: "🕌 201 Dome Mosque",
-        chip_saree: "🥻 Handloom Saree",
-        chip_ambulance: "🚑 Ambulance Hotline",
+        chip_ambulance: "🚑 Emergency Ambulance",
+        chip_jobs: "💼 Job Portal",
+        chip_heritage: "🏅 Heritage and GI Products",
+        chip_upazila: "🗺️ 12 Upazilas",
+        chip_tourist: "🕌 Tourist Places",
+        chip_emergency: "☎️ Emergency Services",
+        chip_education: "🎓 Educational Institutions",
+        chip_people: "🌟 Famous People",
+        chip_porcha: "🧾 Porcha and Khatian",
+        chip_mutation: "✍️ Mutation (Namjari)",
+        chip_media: "📰 Social Media and News",
+        chip_population: "👥 Population",
+        chip_map: "🧭 District Map",
+        chip_bot: "💬 Assistant",
+        mobile_nav_land: "📜 Upazila Land Offices",
+        footer_link_land: "Upazila Land Offices",
+        sec_land_tag: "Land Services",
+        sec_land_title: "Upazila Land Offices",
+        sec_land_desc: "Government websites of the 12 upazila land offices of Tangail, with online services for porcha, mutation and land tax. Choose a name to open its website.",
+        land_services_title: "Online land services",
+        land_offices_title: "Websites of the 12 upazila land offices",
         stat_upazilas_num: "12",
         stat_upazilas_label: "Historic Upazilas",
         stat_upazilas_sub: "Full directory & profiles",
@@ -460,6 +494,7 @@ function renderAllSections() {
     renderPersonalities();
     renderJobs();
     renderMediaLinks();
+    renderLandOffices();
 }
 
 // 1. Heritage Cards (4 Recognized GI Products)
@@ -968,21 +1003,37 @@ function renderJobs() {
     lucide.createIcons();
 }
 
+// A tile that opens another website
+function linkTile(item, isEn) {
+    return `
+            <a href="${item.link}" target="_blank" rel="noopener" class="glass-tile card-hover p-3 sm:p-4 rounded-2xl flex items-center gap-2.5 sm:gap-3">
+                <i data-lucide="${item.icon}" class="w-5 h-5 sm:w-6 sm:h-6 text-emerald-600 dark:text-emerald-400 shrink-0"></i>
+                <span class="flex-1 min-w-0">
+                    <span class="block font-bold text-sm leading-snug text-slate-900 dark:text-white">${isEn ? item.enName : item.name}</span>
+                    <span class="block text-xs text-slate-500 dark:text-slate-400 mt-0.5">${isEn ? item.enNote : item.note}</span>
+                </span>
+                <i data-lucide="arrow-up-right" class="hidden sm:block w-4 h-4 text-slate-400 shrink-0"></i>
+            </a>`;
+}
+
 function renderMediaLinks() {
     const isEn = (currentLang === "en");
     Object.entries(TANGAIL_DATA.mediaLinks).forEach(([group, links]) => {
         const container = document.getElementById(`media-${group}`);
-        if (!container) return;
-        container.innerHTML = links.map(m => `
-            <a href="${m.link}" target="_blank" rel="noopener" class="glass-tile card-hover p-3 sm:p-4 rounded-2xl flex items-center gap-2.5 sm:gap-3">
-                <i data-lucide="${m.icon}" class="w-5 h-5 sm:w-6 sm:h-6 text-emerald-600 dark:text-emerald-400 shrink-0"></i>
-                <span class="flex-1 min-w-0">
-                    <span class="block font-bold text-sm leading-snug text-slate-900 dark:text-white">${isEn ? m.enName : m.name}</span>
-                    <span class="block text-xs text-slate-500 dark:text-slate-400 mt-0.5">${isEn ? m.enNote : m.note}</span>
-                </span>
-                <i data-lucide="arrow-up-right" class="hidden sm:block w-4 h-4 text-slate-400 shrink-0"></i>
-            </a>`).join("");
+        if (container) container.innerHTML = links.map(m => linkTile(m, isEn)).join("");
     });
+    lucide.createIcons();
+}
+
+const landOfficeOf = u => ({
+    icon: "landmark", link: TANGAIL_DATA.landOffices[u.id],
+    name: `${u.name} উপজেলা ভূমি অফিস`, enName: `${u.enName} Upazila Land Office`, note: "সরকারি ওয়েবসাইট", enNote: "Government website"
+});
+
+function renderLandOffices() {
+    const isEn = (currentLang === "en");
+    document.getElementById("land-services").innerHTML = TANGAIL_DATA.landServices.map(s => linkTile(s, isEn)).join("");
+    document.getElementById("land-offices").innerHTML = TANGAIL_DATA.upazilas.map(u => linkTile(landOfficeOf(u), isEn)).join("");
     lucide.createIcons();
 }
 
@@ -1467,6 +1518,45 @@ function openGIProductsOverviewModal() {
     lucide.createIcons();
 }
 
+const localDigits = (n, isEn) => isEn ? String(n) : String(n).replace(/\d/g, d => "০১২৩৪৫৬৭৮৯"[d]);
+const villageCount = (n, isEn) => isEn ? `${n} villages` : `${localDigits(n)}টি গ্রাম`;
+
+// The villages of one union or municipality, opened right under its name. One list is open at a time.
+function toggleVillages(upazilaId, kind, index, { keepOpen = false } = {}) {
+    const isEn = (currentLang === "en");
+    const u = TANGAIL_DATA.upazilas.find(item => item.id === upazilaId);
+    const button = document.querySelectorAll(`#upazila-unions [data-list="${kind}"] .union-btn`)[index];
+    const wasOpen = button.getAttribute("aria-expanded") === "true";
+    if (wasOpen && keepOpen) return;
+    const top = button.getBoundingClientRect().top;
+    document.getElementById("village-panel")?.remove();
+    document.querySelectorAll('.union-btn[aria-expanded="true"]').forEach(open => open.setAttribute("aria-expanded", "false"));
+    const box = document.getElementById("detail-modal-box");
+    if (!wasOpen) {
+        const [bnName, enName] = u[kind === "unions" ? "unionNames" : "municipalityNames"][index];
+        const villages = villagesOf(upazilaId, kind, index);
+        const partial = PARTIAL_VILLAGES[`${upazilaId}/${bnName}`];
+        const kindName = kind === "unions" ? (isEn ? "Union" : "ইউনিয়ন") : (isEn ? "Municipality" : "পৌরসভা");
+        const map = query => `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(query)}`;
+        const panel = document.createElement("li");
+        panel.id = "village-panel";
+        panel.className = "col-span-full rounded-xl p-3 sm:p-4";
+        panel.innerHTML = `
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                <h5 class="text-sm font-bold text-slate-900 dark:text-white">${isEn ? `${enName} ${kindName}` : `${bnName} ${kindName}`}: ${villageCount(villages.length, isEn)}</h5>
+                <a href="${map(`${enName} ${kind === "unions" ? "Union" : "Municipality"}, ${u.enName}, Tangail`)}" target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 min-h-[40px] px-3 rounded-full bg-emerald-700 hover:bg-emerald-800 text-white text-xs font-bold transition-colors"><i data-lucide="map-pin" class="w-4 h-4"></i>${isEn ? "Open map" : "ম্যাপে দেখুন"}</a>
+            </div>
+            ${partial ? `<p class="text-xs text-slate-700 dark:text-slate-200 mb-3">${isEn ? `This new union has ${partial[1]} villages; its official website names ${partial[0]} of them so far.` : `নতুন এই ইউনিয়নে মোট ${localDigits(partial[1])}টি গ্রাম। সরকারি ওয়েবসাইটে এখন পর্যন্ত ${localDigits(partial[0])}টির নাম দেওয়া আছে।`}</p>` : ""}
+            <ol class="grid grid-cols-2 sm:grid-cols-3 gap-x-3">${villages.map((name, i) => `
+                <li><a href="${map(`${name}, ${bnName}, ${u.name}, টাঙ্গাইল`)}" target="_blank" rel="noopener" class="village-link flex items-baseline gap-1.5 min-h-[40px] py-2 text-sm font-semibold text-slate-800 dark:text-slate-100 hover:text-emerald-700 dark:hover:text-emerald-300 transition-colors"><span class="shrink-0 text-xs text-emerald-800 dark:text-emerald-300">${localDigits(i + 1, isEn)}.</span><span class="min-w-0 break-words">${isEn ? villageInEnglish(name) : name}</span></a></li>`).join("")}</ol>`;
+        button.parentElement.after(panel);
+        button.setAttribute("aria-expanded", "true");
+        lucide.createIcons();
+    }
+    // A longer list closing above must not move the name that was just tapped
+    box.scrollBy({ top: button.getBoundingClientRect().top - top, behavior: "instant" });
+}
+
 // UPAZILA DETAIL MODAL
 function openUpazilaModal(id, showUnions = false) {
     const u = TANGAIL_DATA.upazilas.find(item => item.id === id);
@@ -1487,13 +1577,15 @@ function openUpazilaModal(id, showUnions = false) {
         ...TANGAIL_DATA.touristSpots.filter(s => inUpazila(s) && !listed.has(s.id)).map(s => ({ name: isEn ? s.enName : s.name, click: `openTouristModal('${s.id}')` })),
         ...TANGAIL_DATA.temples.filter(t => inUpazila(t) && !listed.has(t.id)).map(t => ({ name: isEn ? t.enName : t.name, map: t.mapQuery }))
     ];
-    const digits = n => isEn ? String(n) : String(n).replace(/\d/g, d => "০১২৩৪৫৬৭৮৯"[d]);
-    const nameList = (title, names, kind, id) => `
+    const digits = n => localDigits(n, isEn);
+    const nameList = (title, names, id) => `
         <h4 class="text-xs font-bold text-emerald-800 dark:text-emerald-300 mt-3 mb-2">${title}</h4>
-        ${names.length ? `<ol data-list="${id}" class="grid grid-cols-2 sm:grid-cols-3 gap-2">${names.map(([bnName, enName], i) => `
-            <li><a href="${mapUrl(`${enName} ${kind}, ${u.enName}, Tangail`)}" target="_blank" rel="noopener" class="glass-tile flex items-center gap-2 h-full min-h-[44px] px-2.5 py-1.5 rounded-xl text-sm font-semibold text-slate-800 dark:text-slate-100 hover:text-emerald-700 dark:hover:text-emerald-300 transition-colors">
+        ${names.length ? `<ol data-list="${id}" class="grid grid-cols-2 sm:grid-cols-3 gap-2 grid-flow-row-dense">${names.map(([bnName, enName], i) => `
+            <li><button type="button" onclick="toggleVillages('${u.id}', '${id}', ${i})" aria-expanded="false" class="union-btn glass-tile w-full text-left flex items-center gap-2 h-full min-h-[52px] px-2.5 py-1.5 rounded-xl text-sm font-semibold text-slate-800 dark:text-slate-100 hover:text-emerald-700 dark:hover:text-emerald-300 transition-colors">
                 <span class="w-6 h-6 shrink-0 rounded-full bg-emerald-100 dark:bg-emerald-900/70 text-emerald-800 dark:text-emerald-200 text-xs flex items-center justify-center">${digits(i + 1)}</span>
-                <span class="min-w-0 break-words">${isEn ? enName : bnName}</span></a></li>`).join("")}</ol>`
+                <span class="flex-1 min-w-0 break-words leading-snug">${isEn ? enName : bnName}
+                    <span class="block text-xs font-medium text-slate-600 dark:text-slate-300">${villageCount(villagesOf(u.id, id, i).length, isEn)}</span></span>
+                <i data-lucide="chevron-down" class="union-arrow w-4 h-4 shrink-0 text-emerald-700 dark:text-emerald-300"></i></button></li>`).join("")}</ol>`
             : `<p class="text-sm text-slate-600 dark:text-slate-300">${isEn ? "This upazila has no municipality." : "এই উপজেলায় কোনো পৌরসভা নেই।"}</p>`}`;
     const chip = "inline-flex items-center gap-1.5 min-h-[40px] px-3 rounded-full glass-tile text-xs font-semibold text-slate-800 dark:text-slate-100 hover:text-emerald-700 dark:hover:text-emerald-300 transition-colors";
     const row = (icon, label, value) => `
@@ -1516,8 +1608,9 @@ function openUpazilaModal(id, showUnions = false) {
                 <i data-lucide="chevron-down" class="union-arrow w-5 h-5 text-emerald-700 dark:text-emerald-300 shrink-0"></i>
             </summary>
             <div class="px-3.5 pb-4">
-                ${nameList(isEn ? `Municipalities: ${u.municipalityNames.length}` : `পৌরসভা: ${digits(u.municipalityNames.length)}টি`, u.municipalityNames, "Municipality", "municipalities")}
-                ${nameList(isEn ? `Unions: ${u.unionNames.length}` : `ইউনিয়ন: ${digits(u.unionNames.length)}টি`, u.unionNames, "Union", "unions")}
+                ${nameList(isEn ? `Municipalities: ${u.municipalityNames.length}` : `পৌরসভা: ${digits(u.municipalityNames.length)}টি`, u.municipalityNames, "municipalities")}
+                ${nameList(isEn ? `Unions: ${u.unionNames.length}` : `ইউনিয়ন: ${digits(u.unionNames.length)}টি`, u.unionNames, "unions")}
+                <p class="text-xs text-slate-600 dark:text-slate-300 mt-3">${isEn ? "Choose a union or municipality to see its villages." : "ইউনিয়ন বা পৌরসভার নামে ক্লিক করলে সেখানকার সব গ্রাম দেখা যাবে।"}</p>
             </div>
         </details>
 
