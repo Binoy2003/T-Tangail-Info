@@ -211,6 +211,7 @@ const generateBotReply = (() => {
         emergency: "জরুরি|জরুরি নম্বর|জরুরি সেবা|৯৯৯|emergency|999|joruri",
         info: "৩৩৩|সরকারি সেবা|333",
         dcoffice: "ডিসি|ডিসি অফিস|জেলা প্রশাসক|জেলা প্রশাসন|জেলা প্রশাসকের কার্যালয়|dc|dc office|deputy commissioner|district administration",
+        land: "ভূমি অফিস|উপজেলা ভূমি অফিস|ভূমি|জমি|জমির কাগজ|এসিল্যান্ড|এসি ল্যান্ড|সহকারী কমিশনার ভূমি|তহশিল|পর্চা|ই পর্চা|খতিয়ান|মিউটেশন|নামজারি|খাজনা|ভূমি উন্নয়ন কর|মৌজা ম্যাপ|land|land office|upazila land office|acland|ac land|porcha|khatian|mutation|namjari|land tax|khajna|bhumi office|vumi office",
         uno: "ইউএনও|উপজেলা নির্বাহী|uno",
         social: "ফেসবুক|ফেসবুক গ্রুপ|ফেসবুক পেজ|সামাজিক যোগাযোগ|সামাজিক যোগাযোগ মাধ্যম|facebook|facebook group|facebook page|social media",
         news: "পত্রিকা|সংবাদপত্র|সংবাদ|খবর|আজকের খবর|নিউজ|নিউজ পোর্টাল|news|newspaper|news portal",
@@ -409,6 +410,7 @@ const generateBotReply = (() => {
             case "police": return lines(head("🚓", `${title}: ${en ? "police station" : "থানা"}`), pick(u, "police", en), en ? "Emergency: **999**" : "জরুরি প্রয়োজনে: **৯৯৯**");
             case "hospital": return lines(head("🏥", `${title}: ${en ? "health care" : "স্বাস্থ্যসেবা"}`), pick(u, "hospital", en), en ? "Doctor's advice, 24/7: **16263**" : "২৪ ঘণ্টা ডাক্তারের পরামর্শ: **১৬২৬৩**", "", mapLink(`hospital, ${u.enName}, Tangail`, en));
             case "general": case "kumudini": return topicAnswer(topic, facet, en);
+            case "land": return lines(head("📜", en ? `${u.enName} Upazila Land Office` : `${u.name} উপজেলা ভূমি অফিস`), en ? "Website:" : "ওয়েবসাইট:", data.landOffices[u.id], "", list(data.landServices.map(s => `[${nameOf(s, en)}](${s.link})`)));
             case "uno": return lines(head("🏢", title), pick(u, "officers", en), "", mapLink(`${u.enName} Upazila Parishad, Tangail`, en));
             case "temples": return section(en ? "temples" : "মন্দির", found(data.temples));
             case "mosques": return section(en ? "mosques" : "মসজিদ", found(data.touristSpots.filter(s => /mosque/i.test(s.enName))));
@@ -484,6 +486,9 @@ const generateBotReply = (() => {
                     `${en ? "Phone" : "ফোন"}: **${admin.phone}**`,
                     `${en ? "Email" : "ইমেইল"}: ${admin.email}`,
                     `${en ? "Current officers and notices" : "বর্তমান কর্মকর্তা ও নোটিশ"}: ${admin.website}`]), "", mapLink("DC Office, Tangail", en));
+            case "land": return lines(head("📜", en ? "Upazila land offices and land services" : "উপজেলা ভূমি অফিস ও ভূমি সেবা"),
+                list(data.landServices.map(s => `[${nameOf(s, en)}](${s.link}): ${pick(s, "note", en)}`)), "",
+                en ? "**Land office websites:**" : "**ভূমি অফিসের ওয়েবসাইট:**", list(data.upazilas.map(u => `[${nameOf(u, en)}](${data.landOffices[u.id]})`)));
             case "uno": return en ? "🏢 Which upazila's UNO office do you need? Please write the upazila name too." : "🏢 কোন উপজেলার ইউএনও অফিস জানতে চান? উপজেলার নামসহ লিখুন।";
             case "social": return lines(head("👥", en ? "Tangail on Facebook" : "টাঙ্গাইলের ফেসবুক পেজ ও গ্রুপ"), list(data.mediaLinks.social.map(m => `[${nameOf(m, en)}](${m.link})`)));
             case "news": return lines(head("📰", en ? "Tangail news" : "টাঙ্গাইলের পত্রিকা ও নিউজ পোর্টাল"), list(data.mediaLinks.news.map(m => `[${nameOf(m, en)}](${m.link})`)));
