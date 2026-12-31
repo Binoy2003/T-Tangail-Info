@@ -448,7 +448,7 @@ function initTheme() {
     }
 
     // The phone's status bar takes the colour of the strip under it
-    const paintBrowser = dark => document.querySelector('meta[name="theme-color"]').setAttribute("content", dark ? "#363636" : "#00241a");
+    const paintBrowser = dark => document.querySelector('meta[name="theme-color"]').setAttribute("content", dark ? "#1e4b38" : "#00241a");
     paintBrowser(savedTheme === "dark");
 
     themeToggleBtn?.addEventListener("click", () => {
