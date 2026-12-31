@@ -104,7 +104,7 @@ const TRANSLATIONS = {
         gi_sweet_tab_maps: "📍 সকল ম্যাপ ডিরেক্টরি",
         sec_sweets_tag: "মিষ্টির স্বর্গরাজ্য • টাঙ্গাইল",
         sec_sweets_title: "টাঙ্গাইলের ঐতিহ্যবাহী মিষ্টান্ন ও বিখ্যাত চমচমের দোকান",
-        sec_sweets_desc: "পোড়াবাড়ির আসল চমচম, জয়কালী, গোপাল, ফণী মিষ্টান্ন ভান্ডার এবং ইন্দুটির দইয়ের নির্ভরযোগ্য তথ্য ও গাইড।",
+        sec_sweets_desc: "পোড়াবাড়ির আসল চমচম, জয়কালী, গোপাল, ফনিন্দ্র, গৌর ঘোষ, করটিয়ার ধনী দধি ভান্ডার এবং ইন্দুটির দইয়ের নির্ভরযোগ্য তথ্য ও গাইড।",
         sec_upazila_tag: "উপজেলা পরিচিতি",
         sec_upazila_title: "টাঙ্গাইল জেলার ১২টি উপজেলা নির্দেশিকা",
         sec_upazila_desc: "টাঙ্গাইলের ১২টি উপজেলার আয়তন, ইউনিয়ন, পৌরসভা ও দর্শনীয় স্থান। যেকোনো উপজেলায় ক্লিক করলে বিস্তারিত তথ্য ও ম্যাপ খুলবে।",
@@ -262,7 +262,7 @@ const TRANSLATIONS = {
         gi_sweet_tab_maps: "📍 All Maps Directory",
         sec_sweets_tag: "Sweet Paradise • Tangail",
         sec_sweets_title: "Tangail\'s Traditional Confectioneries & Famous Chomchom Shops",
-        sec_sweets_desc: "Reliable guide to authentic Porabari Chomchom, Joykali, Gopal, Phani Confectionery, and Indutir Doi.",
+        sec_sweets_desc: "Reliable guide to authentic Porabari Chomchom, Joykali, Gopal, Phonindra, Gour Ghosh, Karatia Dhoni Doi, and Indutir Doi.",
         sec_upazila_tag: "Upazila Directory",
         sec_upazila_title: "Tangail District 12 Upazilas Guide",
         sec_upazila_desc: "Area, unions, municipalities and attractions of all 12 upazilas. Select an upazila to open its details and map.",
@@ -478,14 +478,14 @@ function renderHeritage() {
         const isSweet = (item.id === "porabari-chomchom" || item.id === "jamurkir-sondesh");
         const btnText = isSweet 
             ? (item.id === "porabari-chomchom" 
-                ? (isEn ? "🍬 7 Famous Shops & Google Maps →" : "🍬 ৭টি বিখ্যাত মিষ্টির দোকান ও গুগল ম্যাপ →")
+                ? (isEn ? "🍬 8 Famous Shops & Google Maps →" : "🍬 ৮টি বিখ্যাত মিষ্টির দোকান ও গুগল ম্যাপ →")
                 : (isEn ? "🍯 Sondesh Shops & Google Maps →" : "🍯 সন্দেশের দোকানসমূহ ও গুগল ম্যাপ →"))
             : (isEn ? "History & Full Details →" : "বিস্তারিত ইতিহাস ও তথ্য →");
 
         const sweetPill = isSweet ? `
             <div class="mb-2 inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-amber-100 text-amber-900 border border-amber-300 dark:bg-amber-950 dark:text-amber-200 dark:border-amber-800">
                 <i data-lucide="store" class="w-3 h-3 text-amber-600"></i>
-                <span>${item.id === "porabari-chomchom" ? (isEn ? "7 Famous Shops & Live GPS" : "৭টি বিখ্যাত দোকান ও গুগল ম্যাপ") : (isEn ? "Mirzapur Modak Heritage & Map" : "মির্জাপুর মোদক মিষ্টি ও ম্যাপ")}</span>
+                <span>${item.id === "porabari-chomchom" ? (isEn ? "8 Famous Shops & Live GPS" : "৮টি বিখ্যাত দোকান ও গুগল ম্যাপ") : (isEn ? "Mirzapur Modak Heritage & Map" : "মির্জাপুর মোদক মিষ্টি ও ম্যাপ")}</span>
             </div>
         ` : '';
 
@@ -1680,7 +1680,7 @@ function renderGISweetModalBody() {
                 <p class="text-xs text-amber-200/90 mt-0.5 line-clamp-1">
                     ${isEn 
                         ? "Dhaleshwari river water & pure cow-milk chhana — century-old culinary treasure of Tangail" 
-                        : "ধলেশ্বরী নদীর মিষ্টি পানি ও খাঁটি গাভীর দুধের ছানার দুইশত বছরের ঐতিহ্য • ৭টি বিখ্যাত প্রতিষ্ঠান ও লাইভ ম্যাপ"}
+                        : "ধলেশ্বরী নদীর মিষ্টি পানি ও খাঁটি গাভীর দুধের ছানার দুইশত বছরের ঐতিহ্য • ৮টি বিখ্যাত প্রতিষ্ঠান ও লাইভ ম্যাপ"}
                 </p>
             </div>
         </div>
@@ -1731,7 +1731,7 @@ function renderShopsTab(shops, activeShop, isEn) {
                     ${isEn ? "Select Sweet Shop to View Details & Live Map:" : "যেকোনো দোকানে ক্লিক করে বিবরণ ও গুগল ম্যাপ দেখুন:"}
                 </span>
                 <span class="text-[11px] text-slate-400 font-medium">
-                    ${shops.length} ${isEn ? "Establishments" : "টি প্রতিষ্ঠান"}
+                    ${isEn ? `${shops.length} Establishments` : `${shops.length.toLocaleString("bn-BD")}টি প্রতিষ্ঠান`}
                 </span>
             </div>
 
@@ -1792,6 +1792,10 @@ function renderShopsTab(shops, activeShop, isEn) {
             <div class="grid grid-cols-1 lg:grid-cols-2 gap-4">
                 <!-- LEFT COLUMN: History, Speciality, Items, Price -->
                 <div class="space-y-3.5 text-xs text-slate-700 dark:text-slate-300">
+                    <figure>
+                        <img src="${activeShop.image}" alt="${isEn ? (activeShop.enName || activeShop.name) : activeShop.name}" class="w-full h-44 sm:h-52 rounded-xl object-cover border border-slate-200 dark:border-slate-700">
+                        ${activeShop.credit ? `<figcaption class="text-[11px] text-slate-500 dark:text-slate-400 mt-1">${isEn ? "Photo" : "ছবি"}: <a href="${activeShop.creditLink}" target="_blank" rel="noopener noreferrer" class="underline">${isEn ? activeShop.enCredit : activeShop.credit}</a></figcaption>` : ""}
+                    </figure>
                     <div>
                         <h4 class="font-bold text-slate-900 dark:text-white text-xs uppercase tracking-wider mb-1 flex items-center gap-1">
                             <i data-lucide="sparkles" class="w-3.5 h-3.5 text-amber-500"></i>
@@ -1969,7 +1973,7 @@ function renderHistoryTab(isSondesh, isEn) {
 
             <button onclick="window.switchGISweetTab('shops')" class="w-full py-2.5 bg-amber-500 hover:bg-amber-600 text-white font-bold text-xs rounded-xl shadow transition flex items-center justify-center gap-1.5">
                 <i data-lucide="store" class="w-3.5 h-3.5"></i>
-                <span>${isEn ? "Explore 7 Famous Sweet Shops & Maps →" : "৭টি বিখ্যাত মিষ্টির দোকান ও লাইভ ম্যাপ দেখুন →"}</span>
+                <span>${isEn ? "Explore 8 Famous Sweet Shops & Maps →" : "৮টি বিখ্যাত মিষ্টির দোকান ও লাইভ ম্যাপ দেখুন →"}</span>
             </button>
         </div>
     `;
@@ -1986,7 +1990,7 @@ function renderMapsDirectoryTab(shops, isEn) {
                 <p class="text-[11px] text-slate-600 dark:text-slate-300 mt-1 leading-relaxed">
                     ${isEn 
                         ? "From Tangail New Bus Terminal, take a local rickshaw or auto to Panchani Bazar (10-15 mins, 20-30 BDT) for century-old sweet shops. For Porabari Ghat origin, travel 6 km southwest via Santosh." 
-                        : "টাঙ্গাইল নতুন বাসস্ট্যান্ড থেকে অটোরিকশা বা রিকশায় পাঁচআনি বাজার যেতে ১০-১৫ মিনিট লাগে (ভাড়া ২০-৩০ টাকা)। সেখানে শ্রী শ্রী জয়কালী, গোপাল ও ফণী মিষ্টান্ন ভান্ডার অবস্থিত। পোড়াবাড়ির মূল ঘাটে যেতে সন্তোষ হয়ে ৬ কিমি পশ্চিমে যেতে হয়।"}
+                        : "টাঙ্গাইল নতুন বাসস্ট্যান্ড থেকে অটোরিকশা বা রিকশায় পাঁচআনি বাজার যেতে ১০-১৫ মিনিট লাগে (ভাড়া ২০-৩০ টাকা)। সেখানে শ্রী শ্রী জয়কালী ও গোপাল মিষ্টান্ন ভান্ডার অবস্থিত। পোড়াবাড়ির মূল ঘাটে যেতে সন্তোষ হয়ে ৬ কিমি পশ্চিমে যেতে হয়।"}
                 </p>
             </div>
 
