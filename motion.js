@@ -11,13 +11,14 @@
         tourist: () => "translateZ(-260px) rotateX(14deg) translateY(40px)",
         emergency: i => `rotateY(${i % 2 ? -18 : 18}deg) translateX(${i % 2 ? 40 : -40}px)`,
         administration: () => "rotateX(18deg) translateY(50px) scale(0.96)",
+        land: i => `rotateZ(${i % 2 ? 4 : -4}deg) translateZ(-200px) translateY(24px)`,
         education: () => "rotateX(-40deg) translateY(40px) scale(0.92)",
         people: i => `rotateY(${i % 2 ? 30 : -30}deg) translateZ(-120px)`,
         jobs: () => "rotateX(28deg) translateY(50px) scale(0.94)",
         media: i => `rotateZ(${i % 2 ? 4 : -4}deg) translateZ(-200px) translateY(24px)`,
         "bot-section": () => "rotateX(16deg) translateY(60px) scale(0.95)"
     };
-    const GRIDS = "#heritage-grid, #upazila-grid, #tourist-grid, #emergency-container, #personalities-list, #jobs-grid, #media-social, #media-news";
+    const GRIDS = "#heritage-grid, #upazila-grid, #tourist-grid, #emergency-container, #personalities-list, #jobs-grid, #land-services, #land-offices, #media-social, #media-news";
     const SINGLES = '#administration [role="button"][onclick^="openDCOfficeModal"], .edu-banner';
     const PANELS = "#administration .rounded-3xl.overflow-hidden, #bot-section .rounded-3xl";
 
@@ -88,7 +89,7 @@
     const TOKENS = {
         heritage: "gi.webp", upazila: "tangail-land.webp", people: "crown.webp",
         tourist: "tangail-art.webp", emergency: "siren.webp", administration: "bangladesh-seal.webp",
-        jobs: "jobs.webp", media: "social.webp", "bot-section": "assistant.webp"
+        land: "tangail-land.webp", jobs: "jobs.webp", media: "social.webp", "bot-section": "assistant.webp"
     };
     function setupDepth() {
         document.querySelectorAll("section[id]").forEach(section => {
